@@ -29,8 +29,10 @@ jobs:
           name: test
           command: npm test
       - run:
-          name: check the schema matches the builders
-          command: npm run check
+          # Reports only: the pinned versions follow the releases (nightly), and the gate is in
+          # cardscript-schema and cardscript-to-quasar, which check against each other's latest release
+          name: report where the pinned schema and builders differ
+          command: npm run check || true
       - run:
           name: check the attribute reference is up to date
           command: npm run build -- --check

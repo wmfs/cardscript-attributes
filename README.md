@@ -44,18 +44,20 @@ npm run build -- --check # exit 1 if out of date
 ## Keep the schema and builders in step
 
 ```bash
-npm run check                 # exit 1 if the schema and builders disagree (CI)
+npm run check                 # exit 1 if the pinned schema and builders disagree (reported in CI, doesn't fail it)
 npm run sync-schema           # dry run: what the schema needs; add --apply to write it
 scripts/nightly.sh            # dry run of the nightly job; CI runs it with --apply
 ```
 
 - The check fails on: attributes builders read that the schema lacks, schema attributes no builder reads, and attributes with no description, no allowed values (when the builder only accepts some) or a default that differs from the builder's
-- cardscript-schema runs it with `--mode schema` and cardscript-to-quasar with `--mode builders`, so neither blocks the other:
+- cardscript-schema runs it with `--mode schema` and cardscript-to-quasar with `--mode builders`, both with `--against latest`, so each is checked against the other's latest release (not the version pinned here) and neither blocks the other:
   - New attribute: release the schema first, then the builder change
-  - Removed attribute: release the builder first; the nightly schema PR removes it
+  - Removed attribute: release the builder first, then the schema change (or let the nightly schema PR remove it)
+  - Both repos pin this package's major version (`@wmfs/cardscript-attributes@1`), so a new major release can't turn their PRs red
 - Nightly (CircleCI schedule named `nightly` on master):
-  - Regenerates this reference from the latest releases; commits and releases it when the schema and builders match
-  - Otherwise opens or updates one PR on cardscript-schema (branch `nightly/schema-sync`); it never writes to master
+  - Regenerates this reference from the latest releases, commits and releases it, even if the schema and builders don't fully match yet (the reference shows each attribute's status)
+  - Opens or updates one PR on cardscript-schema (branch `nightly/schema-sync`) when the schema needs changes, and closes it once master matches; it never writes to cardscript-schema master
+  - Pushes the regenerated reference straight to this repo's master, so the `github-app` token must be allowed to bypass branch protection here
 
 ## License
 

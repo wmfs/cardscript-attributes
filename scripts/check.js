@@ -7,10 +7,12 @@
  *   --mode full|schema|builders  which problems fail (default: full). See lib/check.js.
  *   --schema <file>              schema.json to check (default: installed @wmfs/cardscript-schema)
  *   --builders <dir>             cardscript-to-quasar lib/builders folder (default: installed package)
+ *   --against latest             take whichever of --schema and --builders isn't given from its latest npm
+ *                                release, not the version this package pins (default: installed)
  *
- * In cardscript-schema:      npx cardscript-check --mode schema --schema lib/schema.json
- * In cardscript-to-quasar:   npx cardscript-check --mode builders --builders lib/builders
- * In cardscript-attributes:  npm run check
+ * In cardscript-schema:      npx -p @wmfs/cardscript-attributes@1 cardscript-check --mode schema --schema lib/schema.json --against latest
+ * In cardscript-to-quasar:   npx -p @wmfs/cardscript-attributes@1 cardscript-check --mode builders --builders lib/builders --against latest
+ * In cardscript-attributes:  npm run check (the pinned versions; the nightly job reports it)
  */
 
 const fs = require('fs')
@@ -20,8 +22,24 @@ const check = require('../lib/check')
 const args = process.argv.slice(2)
 const opt = name => { const i = args.indexOf(name); return i > -1 ? args[i + 1] : undefined }
 
-const schema = opt('--schema') && JSON.parse(fs.readFileSync(path.resolve(opt('--schema')), 'utf8'))
-const builderDir = opt('--builders') && path.resolve(opt('--builders'))
+let schema = opt('--schema') && JSON.parse(fs.readFileSync(path.resolve(opt('--schema')), 'utf8'))
+let builderDir = opt('--builders') && path.resolve(opt('--builders'))
+
+const against = opt('--against') || 'installed'
+if (!['installed', 'latest'].includes(against)) throw new Error(`Unknown --against '${against}': use installed or latest`)
+if (against === 'latest') {
+  const { latestSchema, latestBuilders } = require('../lib/latest')
+  if (!schema) {
+    const latest = latestSchema()
+    schema = latest.schema
+    console.log(`Checking against @wmfs/cardscript-schema ${latest.version} (latest).`)
+  }
+  if (!builderDir) {
+    const latest = latestBuilders()
+    builderDir = latest.builderDir
+    console.log(`Checking against @wmfs/cardscript-to-quasar ${latest.version} (latest).`)
+  }
+}
 const { problems, mode } = check({ schema, builderDir, mode: opt('--mode') })
 
 if (!problems.length) {

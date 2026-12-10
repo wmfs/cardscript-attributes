@@ -66,10 +66,6 @@ describe('cardscript-attributes', function () {
   })
 
   describe('check', () => {
-    it('finds no problems with the installed schema and builders', () => {
-      expect(check().problems).to.eql([])
-    })
-
     it('finds attributes builders read that the schema lacks, in every mode', () => {
       const s = cloneDeep(schema)
       delete s.definitions.TextBlock.properties.wrap
