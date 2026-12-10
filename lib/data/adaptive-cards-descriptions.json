@@ -1,0 +1,22 @@
+{
+"isVisible": "Hide the element at first (Cardscript uses showWhen).", "height": "auto or stretch.", "fallback": "What to show when the host doesn't support this element.",
+"requires": "Host features this element needs.", "lang": "Language of this element.", "fontType": "default or monospace (Cardscript has preformat).",
+"style": "Adaptive Cards style for this element (heading on TextBlock; good, attention, warning, accent on containers).", "selectAction": "Action run when the element is clicked.",
+"bleed": "Let the background run to the edge of the parent.", "minHeight": "Minimum height in pixels.", "rtl": "Right-to-left layout.",
+"verticalContentAlignment": "top, center or bottom.", "backgroundColor": "Colour behind the image.", "width": "Width in pixels.",
+"captionSources": "Caption files for the video (needed for accessibility).", "imageSize": "Size of every image in the set.",
+"label": "Visible label (Cardscript uses title).", "isRequired": "Required field (Cardscript uses validation.required).", "errorMessage": "Error text (Cardscript uses validation.message).",
+"regex": "Pattern the value must match (Cardscript uses validation.regex).", "inlineAction": "A button inside the input, for example a search icon.",
+"valueOff": "Value saved when off.", "valueOn": "Value saved when on.", "wrap": "Let long labels wrap.", "placeholder": "Hint shown in the empty field.",
+"choices.data": "Load choices as the user types (Data.Query).", "iconUrl": "Icon on the button.", "tooltip": "Tooltip on the button.",
+"isEnabled": "Disable the button (Cardscript uses disableWhen).", "mode": "primary, or secondary to move it into an overflow menu.",
+"associatedInputs": "auto or none: whether inputs are validated and sent.", "fallbackText": "Text for hosts that can't show the card.",
+"metadata": "Card metadata such as webUrl.", "speak": "Text read out by voice assistants.", "refresh": "Refresh the card automatically.",
+"authentication": "Sign-in details for Action.Execute.", "version": "Schema version.", "gridStyle": "Style of the grid lines.",
+"firstRowAsHeader": "Treat the first row as the header.", "showGridLines": "Show lines between cells.",
+"horizontalCellContentAlignment": "Horizontal alignment in cells.", "verticalCellContentAlignment": "Vertical alignment in cells.",
+"rows": "Table rows of cells.", "inlines": "Text runs, each with its own formatting (bold, italic, highlight, link).",
+"verb": "Name of the operation for the bot.", "targetElements": "Ids of elements to show or hide.", "backgroundImage": "Image behind the content.",
+"separator": "Draw a line above.", "horizontalAlignment": "left, center or right.", "id": "Unique id.", "spacing": "Space above the element.",
+"maxLength": "Most characters allowed.", "value": "Starting value.", "max": "Highest value.", "min": "Lowest value.", "title": "Label on the element."
+}

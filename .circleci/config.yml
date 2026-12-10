@@ -1,0 +1,101 @@
+version: 2.1
+orbs:
+  gh-app: wmfs/github-app-token@1.0.0
+  tymly: wmfs/tymly-ci@1
+jobs:
+  unit-test:
+    docker:
+      - image: cimg/node:lts
+        auth:
+          username: $DOCKERHUB_USERNAME
+          password: $DOCKERHUB_PASSWORD
+        environment:
+           TZ: "Europe/London"
+    working_directory: ~/repo
+    steps:
+      - checkout
+      - restore_cache:
+          keys:
+            - v1-deps-{{ checksum "package.json" }}
+            - v1-deps-
+      - run:
+          name: install
+          command: npm install
+      - save_cache:
+          key: v1-deps-{{ checksum "package.json" }}
+          paths:
+            - node_modules
+      - run:
+          name: test
+          command: npm test
+      - run:
+          name: codecov
+          command: npm run coverage
+  lint:
+    docker:
+      - image: cimg/node:lts
+        auth:
+          username: $DOCKERHUB_USERNAME
+          password: $DOCKERHUB_PASSWORD
+    working_directory: ~/repo
+    steps:
+      - checkout
+      - run:
+          name: install standard
+          command: npm install
+      - run:
+          name: lint
+          command: npm run lint
+  release:
+    docker:
+      - image: cimg/node:lts
+        auth:
+          username: $DOCKERHUB_USERNAME
+          password: $DOCKERHUB_PASSWORD
+        environment:
+          TZ: "Europe/London"
+    working_directory: ~/repo
+    steps:
+      - checkout
+      - restore_cache:
+          keys:
+            - v1-deps-{{ checksum "package.json" }}
+            - v1-deps-
+      - run:
+          name: install
+          command: npm install
+      - save_cache:
+          key: v1-deps-{{ checksum "package.json" }}
+          paths:
+            - node_modules
+      - gh-app/mint
+      - run:
+          name: release
+          command: npx semantic-release
+workflows:
+  test_and_release:
+    jobs:
+    - tymly/commit-check:
+        context:
+          - docker-hub-creds
+        filters:
+          branches:
+            ignore: master
+    - unit-test:
+        context:
+          - docker-hub-creds
+          - build-env-vars
+    - lint:
+        context:
+          - docker-hub-creds
+    - release:
+        context:
+          - docker-hub-creds
+          - build-env-vars
+          - github-app
+        requires:
+        - unit-test
+        - lint
+        filters:
+          branches:
+            only: master
