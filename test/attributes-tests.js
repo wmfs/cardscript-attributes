@@ -99,6 +99,39 @@ describe('cardscript-attributes', function () {
     })
   })
 
+  describe('plugins', () => {
+    const { registerPlugin, unregisterPlugin } = require('@wmfs/cardscript-schema')
+    const widget = {
+      name: 'test-widget-plugin',
+      elements: {
+        'Test.Widget': {
+          schema: {
+            type: 'object',
+            description: 'A test widget.',
+            properties: { type: { type: 'string', enum: ['Test.Widget'] }, size: { type: 'number', description: 'How big.' } }
+          },
+          builder: (definition, options, { ComponentBuilder }) => {
+            const b = new ComponentBuilder(definition)
+            b.addTag('test-widget').addAttribute('size', definition.size).addAttribute('colour', definition.colour)
+            return b.compile()
+          }
+        }
+      }
+    }
+    before(() => registerPlugin(widget))
+    after(() => unregisterPlugin(widget.name))
+
+    it('documents registered plugin elements, with the plugin name', () => {
+      const c = generate().attributes.components['Test.Widget']
+      expect(c.plugin).to.equal('test-widget-plugin')
+      expect(c.attributes.find(r => r.name === 'size').status).to.equal('works')
+    })
+
+    it('checks plugin elements against their own schema', () => {
+      expect(check().problems).to.deep.include({ kind: 'notInSchema', component: 'Test.Widget', attribute: 'colour' })
+    })
+  })
+
   describe('check', () => {
     it('finds attributes builders read that the schema lacks, in every mode', () => {
       const s = cloneDeep(schema)

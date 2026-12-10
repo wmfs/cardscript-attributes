@@ -10,10 +10,12 @@
  *   --report-only                print the problems but exit 0 (errors still exit 1)
  *   --against latest             take whichever of --schema and --builders isn't given from its latest npm
  *                                release, not the version this package pins (default: installed)
+ *   --plugin <module>            register a cardscript plugin first and check only its elements (repeatable)
  *
  * In cardscript-schema:      npx -p @wmfs/cardscript-attributes@1 cardscript-check --mode schema --schema lib/schema.json --against latest
  * In cardscript-to-quasar:   npx -p @wmfs/cardscript-attributes@1 cardscript-check --mode builders --builders lib/builders --against latest
  * In cardscript-attributes:  npm run check -- --report-only (the pinned versions; reported, not a gate)
+ * In a plugin package:       npx -p @wmfs/cardscript-attributes@1 cardscript-check --mode schema --plugin ./lib/plugin
  */
 
 const fs = require('fs')
@@ -22,6 +24,17 @@ const check = require('../lib/check')
 
 const args = process.argv.slice(2)
 const opt = name => { const i = args.indexOf(name); return i > -1 ? args[i + 1] : undefined }
+
+const all = name => args.flatMap((a, i) => a === name && args[i + 1] ? [args[i + 1]] : [])
+
+// Plugins: a path (./lib/plugin) or an installed module name
+const plugins = all('--plugin').map(p => require(p.startsWith('.') || path.isAbsolute(p) ? path.resolve(p) : p))
+if (plugins.length) {
+  const { registerPlugin } = require('@wmfs/cardscript-schema')
+  if (!registerPlugin) throw new Error('The installed @wmfs/cardscript-schema does not support plugins yet')
+  plugins.forEach(registerPlugin)
+}
+const pluginTypes = new Set(plugins.flatMap(p => Object.keys(p.elements)))
 
 let schema = opt('--schema') && JSON.parse(fs.readFileSync(path.resolve(opt('--schema')), 'utf8'))
 let builderDir = opt('--builders') && path.resolve(opt('--builders'))
@@ -41,10 +54,12 @@ if (against === 'latest') {
     console.log(`Checking against @wmfs/cardscript-to-quasar ${latest.version} (latest).`)
   }
 }
-const { problems, mode } = check({ schema, builderDir, mode: opt('--mode') })
+const result = check({ schema, builderDir, mode: opt('--mode') })
+const mode = result.mode
+const problems = plugins.length ? result.problems.filter(p => pluginTypes.has(p.component)) : result.problems
 
 if (!problems.length) {
-  console.log(`Cardscript schema and builders match (${mode} check).`)
+  console.log(`Cardscript schema and builders match (${mode} check${plugins.length ? `, plugin elements: ${[...pluginTypes].join(', ')}` : ''}).`)
   process.exit(0)
 }
 
