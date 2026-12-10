@@ -4718,42 +4718,6 @@
     }
    ]
   },
-  "MediaSource": {
-   "group": "Maps, graphs and media",
-   "origin": "Cardscript",
-   "inSchema": true,
-   "hasBuilder": true,
-   "description": "Not supported yet. Defines a source for a Media element",
-   "attributes": [
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "mimeType",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Mime type of associated media (e.g. \"video/mp4\").",
-     "status": "schemaOnly",
-     "adaptiveCards": false
-    },
-    {
-     "name": "url",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "URL to media.",
-     "status": "schemaOnly",
-     "adaptiveCards": false
-    }
-   ]
-  },
   "Input.Text": {
    "group": "Inputs",
    "origin": "Adaptive Cards",

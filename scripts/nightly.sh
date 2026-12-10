@@ -7,7 +7,8 @@
 #    could block it for good (sc-34750 review). Any mismatch is printed and step 2 raises the schema PR for it.
 # 2. Schema: run sync-schema.js on cardscript-schema master. If anything differs, open or update one PR
 #    (branch nightly/schema-sync). If nothing differs, close that PR if it is still open.
-#    Never writes to cardscript-schema master.
+#    Never writes to cardscript-schema master. Once someone else has pushed to that PR (e.g. to fill in descriptions),
+#    it is left alone, so their commits aren't overwritten: merge or close it and the next run raises a fresh one.
 #
 # Dry run by default: prints what it would do, commits nothing, opens no PR and installs nothing.
 #   --apply   install the latest releases, commit, push and open/update the PR (needs GH_TOKEN or GITHUB_TOKEN)
@@ -46,9 +47,11 @@ else
 fi
 
 node scripts/build.js --apply > /dev/null
-if ! node scripts/check.js > "$WORK/check.txt"; then
+# --report-only: a mismatch is expected here (it's printed), but a crash still fails the job
+node scripts/check.js --report-only > "$WORK/check.txt"
+if ! grep -q '^Cardscript schema and builders match' "$WORK/check.txt"; then
   cat "$WORK/check.txt"
-  echo "The released schema and builders don't fully match: step 2 raises the schema PR. The reference still follows the releases."
+  echo "The released schema and builders don't fully match: step 2 raises the schema PR for attributes to add. The reference still follows the releases."
 fi
 if git diff --quiet -- package.json lib docs; then
   echo "Attribute reference is up to date."
@@ -75,11 +78,16 @@ AUTH=(-H "Authorization: Bearer ${TOKEN}" -H "Accept: application/vnd.github+jso
 open_pr () { curl -fsS "${AUTH[@]}" "${API}?head=${OWNER}:${BRANCH}&state=open" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const p=JSON.parse(s);console.log(p.length?p[0].number:"")})'; }
 
 if git diff --quiet; then
-  echo "cardscript-schema matches the builders: no PR needed."
+  echo "cardscript-schema has every attribute the builders read: no PR needed."
+  # Attributes no builder reads are never removed automatically (see sync-schema.js), so list them here
+  if ! sed -n '/^### Check before merging/,$p' "$WORK/report.md" | grep -q '^- None'; then
+    echo
+    sed -n '/^### Check before merging/,$p' "$WORK/report.md"
+  fi
   if $APPLY; then
     STALE=$(open_pr)
     if [[ -n "$STALE" ]]; then
-      curl -fsS -X POST "${AUTH[@]}" "https://api.github.com/repos/${OWNER}/${SCHEMA_REPO}/issues/${STALE}/comments" -d '{"body":"Closed by the nightly job: cardscript-schema master now matches the builders."}' > /dev/null
+      curl -fsS -X POST "${AUTH[@]}" "https://api.github.com/repos/${OWNER}/${SCHEMA_REPO}/issues/${STALE}/comments" -d '{"body":"Closed by the nightly job: cardscript-schema master now has every attribute the builders read."}' > /dev/null
       curl -fsS -X PATCH "${AUTH[@]}" "${API}/${STALE}" -d '{"state":"closed"}' > /dev/null
       echo "Closed stale PR #${STALE}."
     fi
@@ -92,11 +100,20 @@ if ! $APPLY; then
   exit 0
 fi
 
+EXISTING=$(open_pr)
+if [[ -n "$EXISTING" ]]; then
+  # Don't force-push over commits someone else added to the PR
+  OTHERS=$(curl -fsS "${AUTH[@]}" "${API}/${EXISTING}/commits?per_page=100" | GIT_EMAIL="$GIT_EMAIL" node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.parse(s).filter(c=>c.commit.author.email!==process.env.GIT_EMAIL).length))')
+  if [[ "$OTHERS" != "0" ]]; then
+    echo "PR #${EXISTING} has ${OTHERS} commit(s) from someone else: left as it is. Merge or close it and the next run raises a fresh one."
+    exit 0
+  fi
+fi
+
 git checkout -q -b "$BRANCH"
 commit -am "feat: sync schema with the cardscript-to-quasar builders"
 git push -q --force "$(remote "$SCHEMA_REPO")" "$BRANCH"
 
-EXISTING=$(open_pr)
 pr_json () { REPORT="$WORK/report.md" node -e 'const pr = { title: "feat: sync schema with the cardscript-to-quasar builders", body: require("fs").readFileSync(process.env.REPORT, "utf8") }; if (process.argv[1]) Object.assign(pr, { head: process.argv[1], base: "master" }); console.log(JSON.stringify(pr))' "$@"; }
 if [[ -n "$EXISTING" ]]; then
   curl -fsS -X PATCH "${AUTH[@]}" "${API}/${EXISTING}" -d "$(pr_json)" > /dev/null

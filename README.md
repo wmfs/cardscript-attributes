@@ -56,7 +56,8 @@ scripts/nightly.sh            # dry run of the nightly job; CI runs it with --ap
   - Both repos pin this package's major version (`@wmfs/cardscript-attributes@1`), so a new major release can't turn their PRs red
 - Nightly (CircleCI schedule named `nightly` on master):
   - Regenerates this reference from the latest releases, commits and releases it, even if the schema and builders don't fully match yet (the reference shows each attribute's status)
-  - Opens or updates one PR on cardscript-schema (branch `nightly/schema-sync`) when the schema needs attributes added, and closes it once master matches; it never writes to cardscript-schema master
+  - Opens or updates one PR on cardscript-schema (branch `nightly/schema-sync`) when the schema needs attributes added, and closes it once master has them all; it never writes to cardscript-schema master
+  - Once someone else pushes to that PR (e.g. to replace "TODO description"), the job stops updating it so their commits aren't overwritten: merge or close it and the next run raises a fresh one
   - Never removes attributes: ones no builder reads are listed under "Check before merging", because a new attribute goes into the schema before its builder change. Remove leftovers by hand with `npm run sync-schema -- --remove`
   - Pushes the regenerated reference straight to this repo's master, so the `github-app` token must be allowed to bypass branch protection here
 
