@@ -14,7 +14,7 @@
 
 const fs = require('fs')
 const path = require('path')
-const { generate, renderDocs } = require('../lib')
+const { generate, renderDocs, OTHER } = require('../lib')
 
 const args = process.argv.slice(2)
 const flag = name => args.includes(name)
@@ -30,7 +30,9 @@ const examples = examplesFile ? JSON.parse(fs.readFileSync(path.resolve(examples
 const builderDir = opt('--builders') && path.resolve(opt('--builders'))
 const schema = opt('--schema') && JSON.parse(fs.readFileSync(path.resolve(opt('--schema')), 'utf8'))
 
-const { attributes, failures } = generate({ builderDir, schema, examples: examples ? [examples] : [] })
+// --examples replaces the bundled examples, so generate from that card alone: the result then matches what the
+// staleness test generates from the new examples.json after --apply
+const { attributes, failures } = generate({ builderDir, schema, examples: examples ? [examples] : [], replaceExamples: !!examples })
 const files = [
   [ATTRS, JSON.stringify(attributes, null, 1) + '\n'],
   [DOCS, renderDocs(attributes) + '\n']
@@ -43,6 +45,8 @@ const counts = {}
 for (const c of Object.values(C)) for (const r of c.attributes) counts[r.status] = (counts[r.status] || 0) + 1
 console.log(`${Object.keys(C).length} components:`, counts)
 console.log('Adaptive Cards only (missing):', Object.entries(C).filter(([, c]) => c.origin.startsWith('Adaptive Cards only')).map(([t]) => t).join(', '))
+const other = Object.entries(C).filter(([, c]) => c.group === OTHER).map(([t]) => t)
+if (other.length) console.log(`Not in a group (add to GROUPS in lib/attributes.js): ${other.join(', ')}`)
 if (Object.keys(failures).length) console.log('Builders that threw while probing (expected for some):', Object.keys(failures).join(', '))
 
 const changed = files.filter(([file, text]) => !fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== text)

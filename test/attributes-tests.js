@@ -3,6 +3,7 @@
 'use strict'
 
 const { expect } = require('chai')
+const path = require('path')
 const { generate, renderDocs, usedAttributes, attributes: published } = require('../lib')
 
 describe('cardscript-attributes', function () {
@@ -15,6 +16,20 @@ describe('cardscript-attributes', function () {
 
   it('groups every component', () => {
     for (const c of Object.values(attributes.components)) expect(attributes.groups).to.include(c.group)
+  })
+
+  it('includes every component with a builder or in the schema', () => {
+    const builderDir = path.join(path.dirname(require.resolve('@wmfs/cardscript-to-quasar')), 'builders')
+    const { reads } = require('../lib/probe')({ builderDir, examples: [require('../lib/data/examples.json')] })
+    const inv = require('../lib/inventory')({ schema: require('@wmfs/cardscript-schema').schema, reads, builderDir })
+    expect(Object.keys(attributes.components)).to.include.members(Object.keys(inv))
+  })
+
+  it('puts components missing from GROUPS in a catch-all group', () => {
+    const inv = { NewThing: { description: '', inSchema: false, hasBuilder: true, attributes: [] } }
+    const out = require('../lib/attributes')(inv, { builderDir: __dirname })
+    expect(out.components.NewThing.group).to.equal('Other')
+    expect(out.groups).to.include('Other')
   })
 
   it('gives every attribute a known status', () => {
