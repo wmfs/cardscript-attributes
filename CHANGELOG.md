@@ -1,3 +1,9 @@
+## [1.1.0](https://github.com/wmfs/cardscript-attributes/compare/v1.0.0...v1.1.0) (2026-12-10)
+
+### New Feature(s) :rocket:
+
+* [sc-34747] Shared schema definitions for common attributes (showWhen, validation, tooltip, title, icon...) ([#2](https://github.com/wmfs/cardscript-attributes/issues/2)) ([31982d9](https://github.com/wmfs/cardscript-attributes/commit/31982d9a2b0e662b1cfc1dad53054d959408fcc1))
+
 ## 1.0.0 (2026-12-10)
 
 ### New Feature(s) :rocket:
