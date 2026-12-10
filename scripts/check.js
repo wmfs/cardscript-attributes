@@ -7,12 +7,13 @@
  *   --mode full|schema|builders  which problems fail (default: full). See lib/check.js.
  *   --schema <file>              schema.json to check (default: installed @wmfs/cardscript-schema)
  *   --builders <dir>             cardscript-to-quasar lib/builders folder (default: installed package)
+ *   --report-only                print the problems but exit 0 (errors still exit 1)
  *   --against latest             take whichever of --schema and --builders isn't given from its latest npm
  *                                release, not the version this package pins (default: installed)
  *
  * In cardscript-schema:      npx -p @wmfs/cardscript-attributes@1 cardscript-check --mode schema --schema lib/schema.json --against latest
  * In cardscript-to-quasar:   npx -p @wmfs/cardscript-attributes@1 cardscript-check --mode builders --builders lib/builders --against latest
- * In cardscript-attributes:  npm run check (the pinned versions; the nightly job reports it)
+ * In cardscript-attributes:  npm run check -- --report-only (the pinned versions; reported, not a gate)
  */
 
 const fs = require('fs')
@@ -55,4 +56,4 @@ for (const [kind, meaning] of Object.entries(check.PROBLEMS)) {
 }
 console.log(`\n${problems.length} problem(s) (${mode} check).`)
 console.log('Fix the schema or the builder. To bring the schema in line: node scripts/sync-schema.js in cardscript-attributes.')
-process.exit(1)
+process.exit(args.includes('--report-only') ? 0 : 1)

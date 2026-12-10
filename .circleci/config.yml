@@ -32,7 +32,7 @@ jobs:
           # Reports only: the pinned versions follow the releases (nightly), and the gate is in
           # cardscript-schema and cardscript-to-quasar, which check against each other's latest release
           name: report where the pinned schema and builders differ
-          command: npm run check || true
+          command: npm run check -- --report-only
       - run:
           name: check the attribute reference is up to date
           command: npm run build -- --check

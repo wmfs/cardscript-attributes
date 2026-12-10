@@ -9,11 +9,14 @@
  *   --schema <file>    schema.json to update (default: installed @wmfs/cardscript-schema)
  *   --builders <dir>   cardscript-to-quasar lib/builders folder (default: installed package)
  *   --report <file>    also write the markdown report to this file
+ *   --remove           also remove attributes no builder reads (the nightly job doesn't: see below)
  *
  * - Adds attributes builders read but the schema lacks ("not in schema"), with the reference's
  *   type, allowed values, default and description ("TODO description" when there isn't one)
  * - Adds a definition for element types that have a builder but no schema definition
- * - Removes attributes no builder reads ("does nothing"), and ones commented out in the builders
+ * - Lists attributes no builder reads ("does nothing") and ones commented out in the builders. Only removes them
+ *   with --remove: a new attribute is added to the schema before a builder reads it, so it looks unused until the
+ *   builder change is released, and removing it automatically would undo that (sc-34750 review)
  * - Shared attributes (attribute.*) are added as a $ref, never copied
  */
 
@@ -38,6 +41,7 @@ const { attributes } = generate({ builderDir, schema, examples: [] })
 
 const added = []
 const removed = []
+const unused = []
 const newTypes = []
 const todo = []
 
@@ -115,9 +119,13 @@ for (const [t, c] of Object.entries(attributes.components)) {
     if (doesNothing && D[t]) {
       const holder = segments.length ? holderFor(D[t], segments, false) : D[t]
       if (holder && holder.properties && leaf in holder.properties) {
-        delete holder.properties[leaf]
-        if (Array.isArray(holder.required)) holder.required = holder.required.filter(k => k !== leaf)
-        removed.push(`${t}.${row.name}`)
+        if (flag('--remove')) {
+          delete holder.properties[leaf]
+          if (Array.isArray(holder.required)) holder.required = holder.required.filter(k => k !== leaf)
+          removed.push(`${t}.${row.name}`)
+        } else {
+          unused.push(`${t}.${row.name}`)
+        }
       }
     }
   }
@@ -133,7 +141,10 @@ const report = [
   `### New element types (${newTypes.length})`, list(newTypes), '',
   `### Added (${added.length})`, list(added), '',
   `### Need a description (${todo.length})`, list(todo), '',
-  `### Removed: no builder reads them (${removed.length})`, list(removed), ''
+  ...(flag('--remove') ? [`### Removed: no builder reads them (${removed.length})`, list(removed), ''] : []),
+  `### Check before merging: in the schema, but no builder reads them (${unused.length})`,
+  'Not changed here. Remove any that are leftovers (`node scripts/sync-schema.js --remove` in cardscript-attributes). Keep any that are new and waiting for their builder change.',
+  list(unused), ''
 ].join('\n')
 
 console.log(report)

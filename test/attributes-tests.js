@@ -78,8 +78,28 @@ describe('cardscript-attributes', function () {
       const s = cloneDeep(schema)
       s.definitions.TextBlock.properties.sparkle = { type: 'boolean', description: 'Not real.' }
       expect(check({ schema: s }).problems).to.deep.include({ kind: 'doesNothing', component: 'TextBlock', attribute: 'sparkle' })
-      expect(check({ schema: s, mode: 'schema' }).problems).to.eql([])
-      expect(check({ schema: s, mode: 'builders' }).problems).to.eql([])
+      // Only that it isn't reported: the pinned schema and builders can disagree in other ways (the nightly job follows releases)
+      for (const mode of ['schema', 'builders']) {
+        expect(check({ schema: s, mode }).problems.filter(p => p.kind === 'doesNothing'), mode).to.eql([])
+      }
+    })
+
+    it('sync-schema keeps attributes no builder reads unless --remove is given', () => {
+      const fs = require('fs')
+      const os = require('os')
+      const { execFileSync } = require('child_process')
+      const s = cloneDeep(schema)
+      s.definitions.TextBlock.properties.sparkle = { type: 'boolean', description: 'New, builder change to follow.' }
+      const file = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'sync-schema-')), 'schema.json')
+      const sync = (...extra) => {
+        fs.writeFileSync(file, JSON.stringify(s))
+        const out = execFileSync('node', [path.join(__dirname, '../scripts/sync-schema.js'), '--schema', file, '--apply', ...extra], { encoding: 'utf8' })
+        return { out, props: JSON.parse(fs.readFileSync(file, 'utf8')).definitions.TextBlock.properties }
+      }
+      const kept = sync()
+      expect(kept.props).to.have.property('sparkle')
+      expect(kept.out).to.include('`TextBlock.sparkle`')
+      expect(sync('--remove').props).not.to.have.property('sparkle')
     })
 
     it('finds missing descriptions, allowed values and wrong defaults', () => {
