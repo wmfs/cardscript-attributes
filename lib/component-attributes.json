@@ -53,7 +53,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "A unique identifier associated with the element.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": true
     },
@@ -83,6 +83,15 @@
      "description": "When true, draw a separating line at the top of the element.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "size",
@@ -126,6 +135,15 @@
      "adaptiveCards": true
     },
     {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text shown on an info icon.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "weight",
      "values": [
       "lighter",
@@ -162,24 +180,6 @@
      "default": null,
      "type": "boolean",
      "description": "Show text in monospace with spacing kept.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "tooltip",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Help text shown on an info icon.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -355,21 +355,12 @@
      "adaptiveCards": false
     },
     {
-     "name": "text",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Text to be displayed in chip.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
      "name": "icon",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name.",
-     "status": "undocumented",
+     "description": "Material icon name, for example home.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -378,7 +369,16 @@
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "text",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Text to be displayed in chip.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -437,7 +437,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name.",
+     "description": "Material icon name, for example home.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -482,7 +482,7 @@
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -490,7 +490,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "A unique identifier associated with the element.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "schemaOnly",
      "adaptiveCards": false
     },
@@ -561,6 +561,15 @@
      "adaptiveCards": true
     },
     {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "size",
      "values": [
       "auto",
@@ -624,15 +633,6 @@
      "adaptiveCards": false
     },
     {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "urlBind",
      "values": [],
      "default": null,
@@ -646,7 +646,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "A unique identifier associated with the element.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "schemaOnly",
      "adaptiveCards": true
     },
@@ -736,7 +736,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "A unique identifier associated with the element.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "schemaOnly",
      "adaptiveCards": true
     },
@@ -845,11 +845,20 @@
      "adaptiveCards": false
     },
     {
-     "name": "subtitle",
+     "name": "showWhen",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Text to be displayed as subheading.",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "subtitle",
+     "values": [],
+     "default": null,
+     "type": "string or array",
+     "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -858,7 +867,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Text to be displayed as heading.",
+     "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -872,15 +881,6 @@
      "type": "string",
      "description": "Type of wash to have over the background.",
      "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
      "adaptiveCards": false
     }
    ]
@@ -920,6 +920,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "spacing",
      "values": [
       "none",
@@ -946,20 +955,11 @@
      "adaptiveCards": false
     },
     {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "id",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "A unique identifier associated with the element.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "schemaOnly",
      "adaptiveCards": true
     },
@@ -1112,20 +1112,29 @@
      "adaptiveCards": true
     },
     {
-     "name": "arrayPath",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Path to the array in card data, for example data.items.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "id",
      "values": [],
      "default": null,
      "type": "string",
      "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "arrayPath",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Path to the array in card data, for example data.items.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -1167,15 +1176,6 @@
      "default": null,
      "type": "boolean",
      "description": "Show each item's launches as a menu or buttons.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -1320,7 +1320,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "A unique identifier associated with the element.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": true
     },
@@ -1341,6 +1341,15 @@
      "description": "When true, draw a separating line at the top of the element.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "spacing",
@@ -1426,15 +1435,6 @@
      "default": null,
      "type": "boolean",
      "description": "Add a shadow.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -1563,6 +1563,15 @@
      "adaptiveCards": true
     },
     {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "spacing",
      "values": [
       "none",
@@ -1580,20 +1589,11 @@
      "adaptiveCards": true
     },
     {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "id",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "A unique identifier associated with the element.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "schemaOnly",
      "adaptiveCards": true
     },
@@ -1692,7 +1692,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "A unique identifier associated with the element.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": true
     },
@@ -1713,6 +1713,15 @@
      "description": "When true, draw a separating line at the top of the element.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "spacing",
@@ -1750,19 +1759,10 @@
       "stretch"
      ],
      "default": null,
-     "type": "object",
+     "type": "string or number",
      "description": "\"auto\", \"stretch\", or a number representing relative width of the column in the column group.",
      "status": "works",
      "adaptiveCards": true
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
     },
     {
      "name": "selectAction",
@@ -1855,11 +1855,29 @@
      "adaptiveCards": false
     },
     {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "subtitle",
+     "values": [],
+     "default": null,
+     "type": "string or array",
+     "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "title",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Text to be displayed as label.",
+     "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -1889,24 +1907,6 @@
      "description": "Colour of the badge.",
      "status": "undocumented",
      "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "subtitle",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Hint text under the title.",
-     "status": "undocumented",
-     "adaptiveCards": false
     }
    ]
   },
@@ -1922,7 +1922,16 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "A unique identifier associated with the element.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -1983,15 +1992,6 @@
      "adaptiveCards": false
     },
     {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "separator",
      "values": [],
      "default": false,
@@ -2031,7 +2031,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "A unique identifier associated with the element.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -2045,21 +2045,21 @@
      "adaptiveCards": false
     },
     {
-     "name": "title",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "The title of the Tab.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
      "name": "showWhen",
      "values": [],
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "title",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Label shown above or on the element. On actions it's the button text.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -2140,7 +2140,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name.",
+     "description": "Material icon name, for example home.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -2149,7 +2149,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Label shown above or on the element.",
+     "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -2194,7 +2194,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "A unique identifier associated with the element.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -2204,6 +2204,15 @@
      "default": "0 results found",
      "type": "string",
      "description": "Text to display if nothing to display in the list",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "onSelectionEndpoint",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "State machine called when a value is chosen; its output is merged into the card data.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -2248,6 +2257,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "spacing",
      "values": [
       "none",
@@ -2270,6 +2288,15 @@
      "default": null,
      "type": "object",
      "description": "Templates to render when displaying the list items",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "validation",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -2299,15 +2326,6 @@
      "default": null,
      "type": "string",
      "description": "list or card.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "onSelectionEndpoint",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "State machine called when a selection is made.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -2375,24 +2393,6 @@
      "adaptiveCards": false
     },
     {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "validation",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Rules: required, requiredIf, minLength, maxLength, minimum, maximum, between, regex, postcode, email, telephoneNumber, message.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "separator",
      "values": [],
      "default": false,
@@ -2406,7 +2406,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Title displayed for the List.",
+     "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "schemaOnly",
      "adaptiveCards": false
     },
@@ -2546,11 +2546,20 @@
      "adaptiveCards": true
     },
     {
+     "name": "icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "id",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "A unique identifier associated with the element.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": true
     },
@@ -2586,6 +2595,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "spacing",
      "values": [
       "none",
@@ -2603,11 +2621,29 @@
      "adaptiveCards": true
     },
     {
+     "name": "subtitle",
+     "values": [],
+     "default": null,
+     "type": "string or array",
+     "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "title",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Title displayed for the Table.",
+     "description": "Label shown above or on the element. On actions it's the button text.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text shown on an info icon.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -2639,15 +2675,6 @@
      "adaptiveCards": false
     },
     {
-     "name": "icon",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Material icon name.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "notFoundText",
      "values": [],
      "default": null,
@@ -2662,33 +2689,6 @@
      "default": null,
      "type": "boolean",
      "description": "Show a button to remove each row.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "subtitle",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Hint text under the title.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "tooltip",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Help text shown on an info icon.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -2882,11 +2882,20 @@
      "adaptiveCards": false
     },
     {
+     "name": "icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "id",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "A unique identifier associated with the element.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -2939,6 +2948,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "spacing",
      "values": [
       "none",
@@ -2956,11 +2974,29 @@
      "adaptiveCards": false
     },
     {
+     "name": "subtitle",
+     "values": [],
+     "default": null,
+     "type": "string or array",
+     "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "title",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Title displayed for the MarkupTable.",
+     "description": "Label shown above or on the element. On actions it's the button text.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text shown on an info icon.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -3037,15 +3073,6 @@
      "adaptiveCards": false
     },
     {
-     "name": "icon",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Material icon name.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "notFoundText",
      "values": [],
      "default": null,
@@ -3109,38 +3136,11 @@
      "adaptiveCards": false
     },
     {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "square",
      "values": [],
      "default": null,
      "type": "boolean",
      "description": "Square corners.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "subtitle",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Hint text under the title.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "tooltip",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Help text shown on an info icon.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -3337,7 +3337,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name.",
+     "description": "Material icon name, for example home.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -3363,8 +3363,8 @@
      "name": "subtitle",
      "values": [],
      "default": null,
-     "type": "string",
-     "description": "Hint text under the title.",
+     "type": "string or array",
+     "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -3373,7 +3373,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Label shown above or on the element.",
+     "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "undocumented",
      "adaptiveCards": false
     }
@@ -3391,7 +3391,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "A unique identifier associated with the element.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -3407,6 +3407,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "selectionType",
      "values": [
       "multi",
@@ -3415,15 +3424,6 @@
      "default": null,
      "type": "string",
      "description": "single or multi.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -3481,11 +3481,20 @@
      "adaptiveCards": false
     },
     {
+     "name": "icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "id",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "A unique identifier associated with the element.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -3508,12 +3517,39 @@
      "adaptiveCards": false
     },
     {
-     "name": "icon",
+     "name": "showWhen",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name.",
-     "status": "undocumented",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "subtitle",
+     "values": [],
+     "default": null,
+     "type": "string or array",
+     "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "title",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Label shown above or on the element. On actions it's the button text.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text shown on an info icon.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3531,42 +3567,6 @@
      "default": null,
      "type": "string",
      "description": "Template for how each record is shown.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "subtitle",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Hint text under the title.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "title",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Label shown above or on the element.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "tooltip",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Help text shown on an info icon.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -3812,7 +3812,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "A unique identifier associated with the element.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -3823,7 +3823,7 @@
       "Open Sans Semibold",
       "Arial Unicode MS Bold"
      ],
-     "type": "object",
+     "type": "array or string",
      "description": "Font stack for text drawn on the map (labels, counts), from the map style's fonts.",
      "status": "works",
      "adaptiveCards": false
@@ -3961,6 +3961,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "tooltipMaxWidth",
      "values": [],
      "default": "260px",
@@ -4029,15 +4038,6 @@
      "default": null,
      "type": "boolean",
      "description": "List marker labels below the map.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -4432,7 +4432,7 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "Rules: required, requiredIf, minLength, maxLength, minimum, maximum, between, regex, postcode, email, telephoneNumber, message.",
+     "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -4549,7 +4549,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Unique identifier for the value. Used to identify collected input when the Submit action is performed.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -4559,6 +4559,15 @@
      "default": false,
      "type": "boolean",
      "description": "When true, draw a separating line at the top of the element.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -4577,15 +4586,6 @@
      "type": "string",
      "description": "Controls the amount of spacing between this element and the preceding element.",
      "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
      "adaptiveCards": false
     }
    ]
@@ -4607,6 +4607,15 @@
      "adaptiveCards": true
     },
     {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "sources",
      "values": [],
      "default": null,
@@ -4614,15 +4623,6 @@
      "description": "Array of media sources to attempt to play.",
      "status": "works",
      "adaptiveCards": true
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
     },
     {
      "name": "sourceType",
@@ -4647,7 +4647,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "A unique identifier associated with the element.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "schemaOnly",
      "adaptiveCards": true
     },
@@ -4777,11 +4777,20 @@
      "adaptiveCards": false
     },
     {
+     "name": "icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "id",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Unique identifier for the value. Used to identify collected input when the Submit action is performed.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": true
     },
@@ -4804,6 +4813,15 @@
      "adaptiveCards": true
     },
     {
+     "name": "onChangeResetDataPaths",
+     "values": [],
+     "default": null,
+     "type": "array",
+     "description": "Data to reset when this value changes, as [path, value] pairs, for example [[\"data.priority\", null]].",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "placeholder",
      "values": [],
      "default": null,
@@ -4822,6 +4840,15 @@
      "adaptiveCards": true
     },
     {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "spacing",
      "values": [
       "none",
@@ -4837,6 +4864,42 @@
      "description": "Controls the amount of spacing between this element and the preceding element.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "subtitle",
+     "values": [],
+     "default": null,
+     "type": "string or array",
+     "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "title",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Label shown above or on the element. On actions it's the button text.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text shown on an info icon.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "validation",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "value",
@@ -4857,74 +4920,11 @@
      "adaptiveCards": false
     },
     {
-     "name": "icon",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Material icon name.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "mask",
      "values": [],
      "default": null,
      "type": "string",
      "description": "Input mask, for example ##-##-##.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "onChangeResetDataPaths",
-     "values": [],
-     "default": null,
-     "type": "array",
-     "description": "Data paths to clear when this value changes.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "subtitle",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Hint text under the title.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "title",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Label shown above or on the element.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "tooltip",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Help text shown on an info icon.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "validation",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Rules: required, requiredIf, minLength, maxLength, minimum, maximum, between, regex, postcode, email, telephoneNumber, message.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -4997,11 +4997,20 @@
    "description": "Allows a user to enter a number.",
    "attributes": [
     {
+     "name": "icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "id",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Unique identifier for the value. Used to identify collected input when the Submit action is performed.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": true
     },
@@ -5042,6 +5051,15 @@
      "adaptiveCards": true
     },
     {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "spacing",
      "values": [
       "none",
@@ -5057,6 +5075,42 @@
      "description": "Controls the amount of spacing between this element and the preceding element.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "subtitle",
+     "values": [],
+     "default": null,
+     "type": "string or array",
+     "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "title",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Label shown above or on the element. On actions it's the button text.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text shown on an info icon.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "validation",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "value",
@@ -5077,65 +5131,11 @@
      "adaptiveCards": false
     },
     {
-     "name": "icon",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Material icon name.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "prefix",
      "values": [],
      "default": null,
      "type": "string",
      "description": "Text shown before the value.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "subtitle",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Hint text under the title.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "title",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Label shown above or on the element.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "tooltip",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Help text shown on an info icon.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "validation",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Rules: required, requiredIf, minLength, maxLength, minimum, maximum, between, regex, postcode, email, telephoneNumber, message.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -5189,7 +5189,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Name of an icon to prefix email input with.",
+     "description": "Material icon name, for example home.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5198,7 +5198,16 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Unique identifier for the value. Used to identify collected input when the Submit action is performed.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "onChangeResetDataPaths",
+     "values": [],
+     "default": null,
+     "type": "array",
+     "description": "Data to reset when this value changes, as [path, value] pairs, for example [[\"data.priority\", null]].",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5208,6 +5217,15 @@
      "default": false,
      "type": "boolean",
      "description": "When true, draw a separating line at the top of the element.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5229,11 +5247,38 @@
      "adaptiveCards": false
     },
     {
+     "name": "subtitle",
+     "values": [],
+     "default": null,
+     "type": "string or array",
+     "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "title",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Strong text to clearly identify the intent of the element.",
+     "description": "Label shown above or on the element. On actions it's the button text.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text shown on an info icon.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "validation",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5274,56 +5319,11 @@
      "adaptiveCards": false
     },
     {
-     "name": "onChangeResetDataPaths",
-     "values": [],
-     "default": null,
-     "type": "array",
-     "description": "Data paths to clear when this value changes.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "placeholder",
      "values": [],
      "default": null,
      "type": "string",
      "description": "Hint shown in the empty field.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "subtitle",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Hint text under the title.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "tooltip",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Help text shown on an info icon.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "validation",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Rules: required, requiredIf, minLength, maxLength, minimum, maximum, between, regex, postcode, email, telephoneNumber, message.",
      "status": "undocumented",
      "adaptiveCards": false
     }
@@ -5353,7 +5353,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Name of an icon to prefix telephone-number input with.",
+     "description": "Material icon name, for example home.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5362,7 +5362,16 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Unique identifier for the value. Used to identify collected input when the Submit action is performed.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "onChangeResetDataPaths",
+     "values": [],
+     "default": null,
+     "type": "array",
+     "description": "Data to reset when this value changes, as [path, value] pairs, for example [[\"data.priority\", null]].",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5372,6 +5381,15 @@
      "default": false,
      "type": "boolean",
      "description": "When true, draw a separating line at the top of the element.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5389,6 +5407,42 @@
      "default": null,
      "type": "string",
      "description": "Controls the amount of spacing between this element and the preceding element.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "subtitle",
+     "values": [],
+     "default": null,
+     "type": "string or array",
+     "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "title",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Label shown above or on the element. On actions it's the button text.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text shown on an info icon.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "validation",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5429,65 +5483,11 @@
      "adaptiveCards": false
     },
     {
-     "name": "onChangeResetDataPaths",
-     "values": [],
-     "default": null,
-     "type": "array",
-     "description": "Data paths to clear when this value changes.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "placeholder",
      "values": [],
      "default": null,
      "type": "string",
      "description": "Hint shown in the empty field.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "subtitle",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Hint text under the title.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "title",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Label shown above or on the element.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "tooltip",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Help text shown on an info icon.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "validation",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Rules: required, requiredIf, minLength, maxLength, minimum, maximum, between, regex, postcode, email, telephoneNumber, message.",
      "status": "undocumented",
      "adaptiveCards": false
     }
@@ -5505,7 +5505,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Name of an icon to prefix name input with.",
+     "description": "Material icon name, for example home.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5514,7 +5514,16 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Unique identifier for the value. Used to identify collected input when the Submit action is performed.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "onChangeResetDataPaths",
+     "values": [],
+     "default": null,
+     "type": "array",
+     "description": "Data to reset when this value changes, as [path, value] pairs, for example [[\"data.priority\", null]].",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5524,6 +5533,15 @@
      "default": false,
      "type": "boolean",
      "description": "When true, draw a separating line at the top of the element.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5541,6 +5559,42 @@
      "default": null,
      "type": "string",
      "description": "Controls the amount of spacing between this element and the preceding element.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "subtitle",
+     "values": [],
+     "default": null,
+     "type": "string or array",
+     "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "title",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Label shown above or on the element. On actions it's the button text.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text shown on an info icon.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "validation",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5581,65 +5635,11 @@
      "adaptiveCards": false
     },
     {
-     "name": "onChangeResetDataPaths",
-     "values": [],
-     "default": null,
-     "type": "array",
-     "description": "Data paths to clear when this value changes.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "placeholder",
      "values": [],
      "default": null,
      "type": "string",
      "description": "Hint shown in the empty field.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "subtitle",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Hint text under the title.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "title",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Label shown above or on the element.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "tooltip",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Help text shown on an info icon.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "validation",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Rules: required, requiredIf, minLength, maxLength, minimum, maximum, between, regex, postcode, email, telephoneNumber, message.",
      "status": "undocumented",
      "adaptiveCards": false
     }
@@ -5662,11 +5662,20 @@
      "adaptiveCards": false
     },
     {
+     "name": "icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "id",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Unique identifier for the value. Used to identify collected input when the Submit action is performed.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": true
     },
@@ -5689,6 +5698,24 @@
      "adaptiveCards": true
     },
     {
+     "name": "onChangeResetDataPaths",
+     "values": [],
+     "default": null,
+     "type": "array",
+     "description": "Data to reset when this value changes, as [path, value] pairs, for example [[\"data.priority\", null]].",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "onSelectionEndpoint",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "State machine called when a value is chosen; its output is merged into the card data.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "separator",
      "values": [],
      "default": false,
@@ -5696,6 +5723,15 @@
      "description": "When true, draw a separating line at the top of the element.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "spacing",
@@ -5715,6 +5751,42 @@
      "adaptiveCards": true
     },
     {
+     "name": "subtitle",
+     "values": [],
+     "default": null,
+     "type": "string or array",
+     "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "title",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Label shown above or on the element. On actions it's the button text.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text shown on an info icon.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "validation",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "value",
      "values": [],
      "default": null,
@@ -5724,51 +5796,6 @@
      "adaptiveCards": true
     },
     {
-     "name": "icon",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Material icon name.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "onChangeResetDataPaths",
-     "values": [],
-     "default": null,
-     "type": "array",
-     "description": "Data paths to clear when this value changes.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "onSelectionEndpoint",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "State machine called when a selection is made.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "subtitle",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Hint text under the title.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "theme",
      "values": [
       "GDS"
@@ -5776,33 +5803,6 @@
      "default": null,
      "type": "string",
      "description": "Picker colour theme.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "title",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Label shown above or on the element.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "tooltip",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Help text shown on an info icon.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "validation",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Rules: required, requiredIf, minLength, maxLength, minimum, maximum, between, regex, postcode, email, telephoneNumber, message.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -5861,11 +5861,38 @@
    "description": "Lets a user enter a telephone number.",
    "attributes": [
     {
+     "name": "icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "id",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Unique identifier for the value. Used to identify collected input when the Submit action is performed.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "onChangeResetDataPaths",
+     "values": [],
+     "default": null,
+     "type": "array",
+     "description": "Data to reset when this value changes, as [path, value] pairs, for example [[\"data.priority\", null]].",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "onSelectionEndpoint",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "State machine called when a value is chosen; its output is merged into the card data.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5875,6 +5902,15 @@
      "default": false,
      "type": "boolean",
      "description": "When true, draw a separating line at the top of the element.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5896,21 +5932,48 @@
      "adaptiveCards": false
     },
     {
+     "name": "subtitle",
+     "values": [],
+     "default": null,
+     "type": "string or array",
+     "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "title",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Label shown above or on the element. On actions it's the button text.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text shown on an info icon.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "validation",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "withSeconds",
      "values": [],
      "default": false,
      "type": "boolean",
      "description": "Whether to display and allow the user to enter seconds",
      "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "icon",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Material icon name.",
-     "status": "undocumented",
      "adaptiveCards": false
     },
     {
@@ -5928,69 +5991,6 @@
      "default": null,
      "type": "number",
      "description": "Lowest value allowed.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "onChangeResetDataPaths",
-     "values": [],
-     "default": null,
-     "type": "array",
-     "description": "Data paths to clear when this value changes.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "onSelectionEndpoint",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "State machine called when a selection is made.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "subtitle",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Hint text under the title.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "title",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Label shown above or on the element.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "tooltip",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Help text shown on an info icon.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "validation",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Rules: required, requiredIf, minLength, maxLength, minimum, maximum, between, regex, postcode, email, telephoneNumber, message.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -6022,11 +6022,20 @@
    "description": "Lets a user select a time.",
    "attributes": [
     {
+     "name": "icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "id",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Unique identifier for the value. Used to identify collected input when the Submit action is performed.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": true
     },
@@ -6038,6 +6047,15 @@
      "description": "When true, draw a separating line at the top of the element.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "spacing",
@@ -6057,39 +6075,12 @@
      "adaptiveCards": true
     },
     {
-     "name": "value",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "The initial value for this field expressed in ISO-8601 format.",
-     "status": "works",
-     "adaptiveCards": true
-    },
-    {
-     "name": "icon",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Material icon name.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "subtitle",
      "values": [],
      "default": null,
-     "type": "string",
-     "description": "Hint text under the title.",
-     "status": "undocumented",
+     "type": "string or array",
+     "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -6097,8 +6088,8 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Label shown above or on the element.",
-     "status": "undocumented",
+     "description": "Label shown above or on the element. On actions it's the button text.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -6107,7 +6098,7 @@
      "default": null,
      "type": "string",
      "description": "Help text shown on an info icon.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -6115,9 +6106,18 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "Rules: required, requiredIf, minLength, maxLength, minimum, maximum, between, regex, postcode, email, telephoneNumber, message.",
-     "status": "undocumented",
+     "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
+     "status": "works",
      "adaptiveCards": false
+    },
+    {
+     "name": "value",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "The initial value for this field expressed in ISO-8601 format.",
+     "status": "works",
+     "adaptiveCards": true
     },
     {
      "name": "max",
@@ -6196,7 +6196,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Unique identifier for the value. Used to identify collected input when the Submit action is performed.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": true
     },
@@ -6208,6 +6208,15 @@
      "description": "When true, draw a separating line at the top of the element.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "spacing",
@@ -6231,9 +6240,27 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Title for the toggle",
+     "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text shown on an info icon.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "validation",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "value",
@@ -6243,15 +6270,6 @@
      "description": "The current selected value. If the item is selected that \"valueOn\" will be used, otherwise \"valueOff\"",
      "status": "works",
      "adaptiveCards": true
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
     },
     {
      "name": "style",
@@ -6266,29 +6284,11 @@
      "adaptiveCards": false
     },
     {
-     "name": "tooltip",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Help text shown on an info icon.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "validation",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Rules: required, requiredIf, minLength, maxLength, minimum, maximum, between, regex, postcode, email, telephoneNumber, message.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "icon",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name.",
+     "description": "Material icon name, for example home.",
      "status": "notImplemented",
      "adaptiveCards": false
     },
@@ -6365,11 +6365,20 @@
    "description": "Lets a user enter value with a slider.",
    "attributes": [
     {
+     "name": "icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "id",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Unique identifier for the value. Used to identify collected input when the Submit action is performed.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6401,6 +6410,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "spacing",
      "values": [
       "none",
@@ -6427,39 +6445,12 @@
      "adaptiveCards": false
     },
     {
-     "name": "value",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "The initial value for this field.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "icon",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Material icon name.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "subtitle",
      "values": [],
      "default": null,
-     "type": "string",
-     "description": "Hint text under the title.",
-     "status": "undocumented",
+     "type": "string or array",
+     "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -6467,8 +6458,8 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Label shown above or on the element.",
-     "status": "undocumented",
+     "description": "Label shown above or on the element. On actions it's the button text.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -6477,7 +6468,7 @@
      "default": null,
      "type": "string",
      "description": "Help text shown on an info icon.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -6485,8 +6476,17 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "Rules: required, requiredIf, minLength, maxLength, minimum, maximum, between, regex, postcode, email, telephoneNumber, message.",
-     "status": "undocumented",
+     "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "value",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "The initial value for this field.",
+     "status": "works",
      "adaptiveCards": false
     }
    ]
@@ -6512,7 +6512,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Name of an icon to display alongside this element.",
+     "description": "Material icon name, for example home.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6521,7 +6521,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Unique identifier for the value. Used to identify collected input when the Submit action is performed.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": true
     },
@@ -6535,6 +6535,24 @@
      "adaptiveCards": true
     },
     {
+     "name": "onChangeResetDataPaths",
+     "values": [],
+     "default": null,
+     "type": "array",
+     "description": "Data to reset when this value changes, as [path, value] pairs, for example [[\"data.priority\", null]].",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "onSelectionEndpoint",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "State machine called when a value is chosen; its output is merged into the card data.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "separator",
      "values": [],
      "default": false,
@@ -6542,6 +6560,15 @@
      "description": "When true, draw a separating line at the top of the element.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "spacing",
@@ -6573,11 +6600,38 @@
      "adaptiveCards": true
     },
     {
+     "name": "subtitle",
+     "values": [],
+     "default": null,
+     "type": "string or array",
+     "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "title",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Strong text to clearly identify the intent of the element.",
+     "description": "Label shown above or on the element. On actions it's the button text.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text shown on an info icon.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "validation",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6632,60 +6686,6 @@
      "default": null,
      "type": "boolean",
      "description": "Keep the choice colour when selected.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "onChangeResetDataPaths",
-     "values": [],
-     "default": null,
-     "type": "array",
-     "description": "Data paths to clear when this value changes.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "onSelectionEndpoint",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "State machine called when a selection is made.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "subtitle",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Hint text under the title.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "tooltip",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Help text shown on an info icon.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "validation",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Rules: required, requiredIf, minLength, maxLength, minimum, maximum, between, regex, postcode, email, telephoneNumber, message.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -6780,11 +6780,20 @@
      "adaptiveCards": false
     },
     {
+     "name": "icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "id",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Unique identifier for the value. Used to identify collected input when the Submit action is performed.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6798,39 +6807,21 @@
      "adaptiveCards": false
     },
     {
-     "name": "allowNameInput",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Also ask the signer to type their name.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "icon",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Material icon name.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "showWhen",
      "values": [],
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
      "name": "subtitle",
      "values": [],
      "default": null,
-     "type": "string",
-     "description": "Hint text under the title.",
-     "status": "undocumented",
+     "type": "string or array",
+     "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -6838,8 +6829,8 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Label shown above or on the element.",
-     "status": "undocumented",
+     "description": "Label shown above or on the element. On actions it's the button text.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -6848,7 +6839,7 @@
      "default": null,
      "type": "string",
      "description": "Help text shown on an info icon.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -6856,7 +6847,16 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "Rules: required, requiredIf, minLength, maxLength, minimum, maximum, between, regex, postcode, email, telephoneNumber, message.",
+     "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "allowNameInput",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Also ask the signer to type their name.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -6896,11 +6896,20 @@
    "description": "Lets a user upload a file.",
    "attributes": [
     {
+     "name": "icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "id",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Unique identifier for the value. Used to identify collected input when the Submit action is performed.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6910,6 +6919,15 @@
      "default": false,
      "type": "boolean",
      "description": "When true, draw a separating line at the top of the element.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6927,6 +6945,42 @@
      "default": null,
      "type": "string",
      "description": "Controls the amount of spacing between this element and the preceding element.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "subtitle",
+     "values": [],
+     "default": null,
+     "type": "string or array",
+     "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "title",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Label shown above or on the element. On actions it's the button text.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text shown on an info icon.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "validation",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6954,15 +7008,6 @@
      "default": null,
      "type": "boolean",
      "description": "Upload as soon as a file is chosen.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "icon",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Material icon name.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -7010,51 +7055,6 @@
      "description": "State machine called after an upload.",
      "status": "undocumented",
      "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "subtitle",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Hint text under the title.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "title",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Label shown above or on the element.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "tooltip",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Help text shown on an info icon.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "validation",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Rules: required, requiredIf, minLength, maxLength, minimum, maximum, between, regex, postcode, email, telephoneNumber, message.",
-     "status": "undocumented",
-     "adaptiveCards": false
     }
    ]
   },
@@ -7063,7 +7063,7 @@
    "origin": "Cardscript",
    "inSchema": true,
    "hasBuilder": true,
-   "description": "Lets a user find an address in the gazetteer, or enter one by hand. Writes the selected UPRN to `id`, plus addressLabel, selectedAddress, cannotFindAddress and the manual entry fields (all prefixed with `idPrefix_` when set).",
+   "description": "Lets a user find an address in the gazetteer, or enter one by hand. Writes the selected UPRN to `id`, plus addressLabel, selectedAddress, cannotFindAddress and the manual entry fields (all prefixed with `idPrefix_` when set). Required unless validation.required is false. By default the title is \"Find the address\" and the subtitle \"Start typing a postcode, street, building name or UPRN.\" (an empty subtitle hides it).",
    "attributes": [
     {
      "name": "allowGeoLocation",
@@ -7108,7 +7108,7 @@
      "name": "detailsEndpoint",
      "values": [],
      "default": "wmfs_addressPickerDetails_1_0",
-     "type": "object",
+     "type": "string or boolean",
      "description": "State machine that returns property details (masking number, classification, status, hierarchy) once an address is chosen. Set to false to turn off.",
      "status": "works",
      "adaptiveCards": false
@@ -7127,7 +7127,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Where the selected UPRN is written. Used to identify collected input when the Submit action is performed.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -7238,7 +7238,7 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "State machine to run when an address is chosen: name and optional params ({{ }} templates against data). Its output is merged into the card data.",
+     "description": "State machine called when a value is chosen; its output is merged into the card data.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -7309,7 +7309,7 @@
      "name": "searchFields",
      "values": [],
      "default": null,
-     "type": "object",
+     "type": "string or array",
      "description": "Search fields to pass to the search endpoint.",
      "status": "works",
      "adaptiveCards": false
@@ -7351,6 +7351,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "spacing",
      "values": [
       "none",
@@ -7388,9 +7397,9 @@
     {
      "name": "subtitle",
      "values": [],
-     "default": "Start typing a postcode, street, building name or UPRN.",
-     "type": "string",
-     "description": "Hint under the label. Use an empty string to hide it.",
+     "default": null,
+     "type": "string or array",
+     "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -7406,9 +7415,9 @@
     {
      "name": "title",
      "values": [],
-     "default": "Find the address",
+     "default": null,
      "type": "string",
-     "description": "Label for the search box.",
+     "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -7426,17 +7435,8 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "required (default true), requiredIf (expression) and message.",
+     "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
      "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
      "adaptiveCards": false
     }
    ]
@@ -7471,7 +7471,7 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "Rules: required, requiredIf, minLength, maxLength, minimum, maximum, between, regex, postcode, email, telephoneNumber, message.",
+     "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
      "status": "undocumented",
      "adaptiveCards": false
     }
@@ -7516,7 +7516,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Unique identifier for the value. Used to identify collected input when the Submit action is performed.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -7557,6 +7557,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "spacing",
      "values": [
       "none",
@@ -7574,21 +7583,12 @@
      "adaptiveCards": false
     },
     {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "validation",
      "values": [],
      "default": null,
      "type": "object",
-     "description": "Rules: required, requiredIf, minLength, maxLength, minimum, maximum, between, regex, postcode, email, telephoneNumber, message.",
-     "status": "undocumented",
+     "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -7632,6 +7632,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "spacing",
      "values": [
       "none",
@@ -7649,21 +7658,12 @@
      "adaptiveCards": true
     },
     {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "title",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Label shown above or on the element.",
-     "status": "undocumented",
+     "description": "Label shown above or on the element. On actions it's the button text.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -7671,7 +7671,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "A unique identifier associated with the element.",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "schemaOnly",
      "adaptiveCards": true
     },
@@ -7742,17 +7742,44 @@
      "name": "data",
      "values": [],
      "default": null,
-     "type": "object",
+     "type": "string or object",
      "description": "Initial data that input fields will be combined with. These are essentially 'hidden' properties.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "disableWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the button is disabled while it's true, for example !data.agreed.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "id",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
+     "adaptiveCards": true
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "title",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Label for button or link that represents this action.",
+     "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "works",
      "adaptiveCards": true
     },
@@ -7775,38 +7802,11 @@
      "adaptiveCards": false
     },
     {
-     "name": "disableWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the button is disabled while it's true.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "id",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "undocumented",
-     "adaptiveCards": true
-    },
-    {
      "name": "ignoreValidation",
      "values": [],
      "default": null,
      "type": "boolean",
      "description": "Submit without checking validation.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -7887,11 +7887,38 @@
    "description": "Allows to cancel out of a form.",
    "attributes": [
     {
+     "name": "disableWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the button is disabled while it's true, for example !data.agreed.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "id",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "title",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Label for button or link that represents this action.",
+     "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -7910,33 +7937,6 @@
      "default": null,
      "type": "string",
      "description": "Colour name, mapped to a Quasar colour.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "disableWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the button is disabled while it's true.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "id",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -7972,11 +7972,38 @@
    "description": "When invoked this will push the new card on the routing history.",
    "attributes": [
     {
+     "name": "disableWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the button is disabled while it's true, for example !data.agreed.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "id",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "input",
      "values": [],
      "default": null,
      "type": "object",
      "description": "The input to launch with.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -7994,7 +8021,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Label for button or link that represents this action.",
+     "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -8013,33 +8040,6 @@
      "default": null,
      "type": "string",
      "description": "Colour name, mapped to a Quasar colour.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "disableWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the button is disabled while it's true.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "id",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -8066,11 +8066,38 @@
    "description": "When invoked this will replace the current entry in the history with the new route.",
    "attributes": [
     {
+     "name": "disableWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the button is disabled while it's true, for example !data.agreed.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "id",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "input",
      "values": [],
      "default": null,
      "type": "object",
      "description": "The input to launch with.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -8088,7 +8115,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Label for button or link that represents this action.",
+     "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -8107,33 +8134,6 @@
      "default": null,
      "type": "string",
      "description": "Colour name, mapped to a Quasar colour.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "disableWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the button is disabled while it's true.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "id",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -8160,11 +8160,38 @@
    "description": "When invoked, show the given url either by launching it in an external web browser or showing in-situ with embedded web browser.",
    "attributes": [
     {
+     "name": "disableWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the button is disabled while it's true, for example !data.agreed.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "id",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
+     "adaptiveCards": true
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "title",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Label for button or link that represents this action.",
+     "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "works",
      "adaptiveCards": true
     },
@@ -8192,33 +8219,6 @@
      "default": null,
      "type": "string",
      "description": "Colour name, mapped to a Quasar colour.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "disableWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the button is disabled while it's true.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "id",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "undocumented",
-     "adaptiveCards": true
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -8411,7 +8411,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Expression; the button is disabled while it's true.",
+     "description": "Expression; the button is disabled while it's true, for example !data.agreed.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -8460,7 +8460,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Label shown above or on the element.",
+     "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "undocumented",
      "adaptiveCards": false
     }
@@ -8496,7 +8496,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Expression; the button is disabled while it's true.",
+     "description": "Expression; the button is disabled while it's true, for example !data.agreed.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -8554,7 +8554,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Label shown above or on the element.",
+     "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "undocumented",
      "adaptiveCards": false
     }
@@ -8590,7 +8590,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Expression; the button is disabled while it's true.",
+     "description": "Expression; the button is disabled while it's true, for example !data.agreed.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -8630,7 +8630,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Label shown above or on the element.",
+     "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "undocumented",
      "adaptiveCards": false
     }
@@ -8666,7 +8666,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Expression; the button is disabled while it's true.",
+     "description": "Expression; the button is disabled while it's true, for example !data.agreed.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -8706,7 +8706,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Label shown above or on the element.",
+     "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "undocumented",
      "adaptiveCards": false
     }
@@ -8742,7 +8742,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Expression; the button is disabled while it's true.",
+     "description": "Expression; the button is disabled while it's true, for example !data.agreed.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -8782,7 +8782,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Label shown above or on the element.",
+     "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "undocumented",
      "adaptiveCards": false
     }
