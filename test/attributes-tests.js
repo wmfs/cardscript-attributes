@@ -4,7 +4,9 @@
 
 const { expect } = require('chai')
 const path = require('path')
-const { generate, renderDocs, usedAttributes, attributes: published } = require('../lib')
+const { generate, renderDocs, usedAttributes, check, attributes: published } = require('../lib')
+const { schema } = require('@wmfs/cardscript-schema')
+const cloneDeep = o => JSON.parse(JSON.stringify(o))
 
 describe('cardscript-attributes', function () {
   this.timeout(30000)
@@ -61,6 +63,38 @@ describe('cardscript-attributes', function () {
     const md = renderDocs(attributes, { notes: { TextBlock: 'Use the type scale.' } })
     expect(md).to.include('### TextBlock')
     expect(md).to.include('**Improve:** Use the type scale.')
+  })
+
+  describe('check', () => {
+    it('finds no problems with the installed schema and builders', () => {
+      expect(check().problems).to.eql([])
+    })
+
+    it('finds attributes builders read that the schema lacks, in every mode', () => {
+      const s = cloneDeep(schema)
+      delete s.definitions.TextBlock.properties.wrap
+      for (const mode of ['full', 'schema', 'builders']) {
+        expect(check({ schema: s, mode }).problems, mode).to.deep.include({ kind: 'notInSchema', component: 'TextBlock', attribute: 'wrap' })
+      }
+    })
+
+    it('finds schema attributes no builder reads, except in schema and builders mode', () => {
+      const s = cloneDeep(schema)
+      s.definitions.TextBlock.properties.sparkle = { type: 'boolean', description: 'Not real.' }
+      expect(check({ schema: s }).problems).to.deep.include({ kind: 'doesNothing', component: 'TextBlock', attribute: 'sparkle' })
+      expect(check({ schema: s, mode: 'schema' }).problems).to.eql([])
+      expect(check({ schema: s, mode: 'builders' }).problems).to.eql([])
+    })
+
+    it('finds missing descriptions, allowed values and wrong defaults', () => {
+      const s = cloneDeep(schema)
+      const P = s.definitions.TextBlock.properties
+      P.text.description = 'TODO description'
+      delete P.weight.enum
+      P.wrap.default = false
+      const kinds = check({ schema: s, mode: 'schema' }).problems.map(p => `${p.kind} ${p.attribute}`)
+      expect(kinds).to.include.members(['noDescription text', 'noValues weight', 'wrongDefault wrap'])
+    })
   })
 
   it('has an up-to-date published reference (run: npm run build -- --apply)', () => {
