@@ -9,8 +9,8 @@
   ],
   "main": "./lib/index.js",
   "dependencies": {
-    "@wmfs/cardscript-schema": "1.39.0",
-    "@wmfs/cardscript-to-quasar": "1.272.0"
+    "@wmfs/cardscript-schema": "1.41.0",
+    "@wmfs/cardscript-to-quasar": "1.274.0"
   },
   "devDependencies": {
     "chai": "4.5.0",
