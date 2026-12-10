@@ -108,7 +108,8 @@ describe('cardscript-attributes', function () {
           schema: {
             type: 'object',
             description: 'A test widget.',
-            properties: { type: { type: 'string', enum: ['Test.Widget'] }, size: { type: 'number', description: 'How big.' } }
+            properties: { type: { type: 'string', enum: ['Test.Widget'] }, size: { type: 'number', description: 'How big.' } },
+            required: ['type']
           },
           builder: (definition, options, { ComponentBuilder }) => {
             const b = new ComponentBuilder(definition)
