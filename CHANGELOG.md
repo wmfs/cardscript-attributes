@@ -1,3 +1,9 @@
+## [1.2.0](https://github.com/wmfs/cardscript-attributes/compare/v1.1.0...v1.2.0) (2026-12-11)
+
+### New Feature(s) :rocket:
+
+* [sc-34750] CI check that cardscript builders and schema match ([#3](https://github.com/wmfs/cardscript-attributes/issues/3)) ([696d09f](https://github.com/wmfs/cardscript-attributes/commit/696d09fc9f50b99a23d6ff0a644dcc2f06c0626e))
+
 ## [1.1.0](https://github.com/wmfs/cardscript-attributes/compare/v1.0.0...v1.1.0) (2026-12-10)
 
 ### New Feature(s) :rocket:
