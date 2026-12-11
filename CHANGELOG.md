@@ -1,3 +1,9 @@
+## [1.3.0](https://github.com/wmfs/cardscript-attributes/compare/v1.2.0...v1.3.0) (2026-12-11)
+
+### New Feature(s) :rocket:
+
+* [sc-34752] Adaptive Cards 1.6 parity: decide which missing attributes and elements to add ([#4](https://github.com/wmfs/cardscript-attributes/issues/4)) ([88821f5](https://github.com/wmfs/cardscript-attributes/commit/88821f55b4c7ec02f7344a598690b5b2de25a186))
+
 ## [1.2.0](https://github.com/wmfs/cardscript-attributes/compare/v1.1.0...v1.2.0) (2026-12-11)
 
 ### New Feature(s) :rocket:
