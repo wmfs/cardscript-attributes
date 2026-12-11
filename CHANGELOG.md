@@ -1,3 +1,9 @@
+## [1.4.0](https://github.com/wmfs/cardscript-attributes/compare/v1.3.0...v1.4.0) (2026-12-11)
+
+### New Feature(s) :rocket:
+
+* [sc-34960] Plugin contract for cardscript, and move Tymly-specific elements into plugin packages ([#5](https://github.com/wmfs/cardscript-attributes/issues/5)) ([ce3e745](https://github.com/wmfs/cardscript-attributes/commit/ce3e745c2f9944ccd61a3a9b2efb0ff6269313d0))
+
 ## [1.3.0](https://github.com/wmfs/cardscript-attributes/compare/v1.2.0...v1.3.0) (2026-12-11)
 
 ### New Feature(s) :rocket:
