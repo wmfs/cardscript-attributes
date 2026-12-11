@@ -65,6 +65,40 @@ describe('cardscript-attributes', function () {
     expect(md).to.include('**Improve:** Use the type scale.')
   })
 
+  describe('Adaptive Cards decisions', () => {
+    const decisions = ['add', 'covered', 'notSupported']
+    const valid = d => decisions.includes(d.decision) && !!d.reason && (d.decision !== 'add' || !!d.story) && (d.decision !== 'covered' || !!d.by)
+
+    it('gives every Adaptive Cards only attribute a decision', () => {
+      const missing = []
+      for (const [t, c] of Object.entries(attributes.components)) {
+        for (const r of c.attributes) {
+          if (r.status === 'adaptiveCardsOnly' && !(r.decision && valid(r.decision))) missing.push(`${t}.${r.name}`)
+        }
+      }
+      expect(missing).to.eql([])
+    })
+
+    it('gives every missing element a decision', () => {
+      for (const [t, c] of Object.entries(attributes.components)) {
+        if (c.origin.startsWith('Adaptive Cards only')) expect(c.decision && valid(c.decision), t).to.equal(true)
+      }
+    })
+
+    it('records the attributes Cardscript covers under another name', () => {
+      const { attributes: A } = attributes.adaptiveCardsDecisions
+      for (const k of ['isVisible', 'isEnabled', 'isRequired', 'errorMessage', 'label']) expect(A[k].decision, k).to.equal('covered')
+      for (const [k, d] of Object.entries(A)) expect(valid(d), k).to.equal(true)
+    })
+
+    it('shows decisions in the docs', () => {
+      const md = renderDocs(attributes)
+      expect(md).to.include('## Adaptive Cards 1.6 decisions')
+      expect(md).to.include('| `fallback` |  |  | Adaptive Cards only: Not supported |')
+      expect(md).to.include('**Adaptive Cards decision:** To add ([sc-34759](https://app.shortcut.com/wmfs/story/34759))')
+    })
+  })
+
   describe('check', () => {
     it('finds attributes builders read that the schema lacks, in every mode', () => {
       const s = cloneDeep(schema)
@@ -110,6 +144,12 @@ describe('cardscript-attributes', function () {
       P.wrap.default = false
       const kinds = check({ schema: s, mode: 'schema' }).problems.map(p => `${p.kind} ${p.attribute}`)
       expect(kinds).to.include.members(['noDescription text', 'noValues weight', 'wrongDefault wrap'])
+    })
+
+    it('finds elements with no description', () => {
+      const s = cloneDeep(schema)
+      s.definitions.TextBlock.description = 'TODO description'
+      expect(check({ schema: s, mode: 'schema' }).problems).to.deep.include({ kind: 'noDescription', component: 'TextBlock', attribute: null })
     })
   })
 

@@ -190,7 +190,11 @@
      "type": "",
      "description": "What to show when the host doesn't support this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly renders every card itself, so there is no host that might lack an element. An unknown element is a build error."
+     }
     },
     {
      "name": "height",
@@ -199,7 +203,11 @@
      "type": "",
      "description": "auto or stretch.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Content sets the height. Use Column width for side-by-side layouts."
+     }
     },
     {
      "name": "lang",
@@ -208,7 +216,11 @@
      "type": "",
      "description": "Language of this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly is in English only."
+     }
     },
     {
      "name": "requires",
@@ -217,7 +229,11 @@
      "type": "",
      "description": "Host features this element needs.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "One host, Tymly, so there are no host features to check for."
+     }
     },
     {
      "name": "style",
@@ -226,7 +242,12 @@
      "type": "",
      "description": "Adaptive Cards style for this element (heading on TextBlock; good, attention, warning, accent on containers).",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "add",
+      "story": 34753,
+      "reason": "style heading, as a real heading role for screen readers."
+     }
     }
    ]
   },
@@ -244,7 +265,11 @@
      "type": "",
      "description": "What to show when the host doesn't support this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly renders every card itself, so there is no host that might lack an element. An unknown element is a build error."
+     }
     },
     {
      "name": "height",
@@ -253,7 +278,11 @@
      "type": "",
      "description": "auto or stretch.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Content sets the height. Use Column width for side-by-side layouts."
+     }
     },
     {
      "name": "horizontalAlignment",
@@ -262,7 +291,12 @@
      "type": "",
      "description": "left, center or right.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "add",
+      "story": 34759,
+      "reason": "Part of RichTextBlock. Mixed formatting in one paragraph (bold, links, highlights) without HTML in a TextBlock."
+     }
     },
     {
      "name": "id",
@@ -271,7 +305,12 @@
      "type": "",
      "description": "Unique id.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "add",
+      "story": 34759,
+      "reason": "Part of RichTextBlock. Mixed formatting in one paragraph (bold, links, highlights) without HTML in a TextBlock."
+     }
     },
     {
      "name": "inlines",
@@ -280,7 +319,12 @@
      "type": "",
      "description": "Text runs, each with its own formatting (bold, italic, highlight, link).",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "add",
+      "story": 34759,
+      "reason": "Part of RichTextBlock. Mixed formatting in one paragraph (bold, links, highlights) without HTML in a TextBlock."
+     }
     },
     {
      "name": "isVisible",
@@ -289,7 +333,12 @@
      "type": "",
      "description": "Hide the element at first (Cardscript uses showWhen).",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "showWhen",
+      "reason": "showWhen hides the element with an expression on the card data."
+     }
     },
     {
      "name": "lang",
@@ -298,7 +347,11 @@
      "type": "",
      "description": "Language of this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly is in English only."
+     }
     },
     {
      "name": "requires",
@@ -307,7 +360,11 @@
      "type": "",
      "description": "Host features this element needs.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "One host, Tymly, so there are no host features to check for."
+     }
     },
     {
      "name": "separator",
@@ -316,7 +373,12 @@
      "type": "",
      "description": "Draw a line above.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "add",
+      "story": 34759,
+      "reason": "Part of RichTextBlock. Mixed formatting in one paragraph (bold, links, highlights) without HTML in a TextBlock."
+     }
     },
     {
      "name": "spacing",
@@ -325,9 +387,19 @@
      "type": "",
      "description": "Space above the element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "add",
+      "story": 34759,
+      "reason": "Part of RichTextBlock. Mixed formatting in one paragraph (bold, links, highlights) without HTML in a TextBlock."
+     }
     }
-   ]
+   ],
+   "decision": {
+    "decision": "add",
+    "story": 34759,
+    "reason": "Mixed formatting in one paragraph (bold, links, highlights) without HTML in a TextBlock."
+   }
   },
   "Chip": {
    "group": "Text and content",
@@ -666,7 +738,11 @@
      "type": "",
      "description": "Colour behind the image.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Colours come from the design tokens, not per image."
+     }
     },
     {
      "name": "fallback",
@@ -675,7 +751,11 @@
      "type": "",
      "description": "What to show when the host doesn't support this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly renders every card itself, so there is no host that might lack an element. An unknown element is a build error."
+     }
     },
     {
      "name": "height",
@@ -684,7 +764,11 @@
      "type": "",
      "description": "auto or stretch.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Content sets the height. Use Column width for side-by-side layouts."
+     }
     },
     {
      "name": "lang",
@@ -693,7 +777,11 @@
      "type": "",
      "description": "Language of this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly is in English only."
+     }
     },
     {
      "name": "requires",
@@ -702,7 +790,11 @@
      "type": "",
      "description": "Host features this element needs.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "One host, Tymly, so there are no host features to check for."
+     }
     },
     {
      "name": "width",
@@ -711,7 +803,12 @@
      "type": "",
      "description": "Width in pixels.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "Image.size",
+      "reason": "size: small, medium, large or extraLarge."
+     }
     }
    ]
   },
@@ -788,7 +885,11 @@
      "type": "",
      "description": "What to show when the host doesn't support this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly renders every card itself, so there is no host that might lack an element. An unknown element is a build error."
+     }
     },
     {
      "name": "height",
@@ -797,7 +898,11 @@
      "type": "",
      "description": "auto or stretch.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Content sets the height. Use Column width for side-by-side layouts."
+     }
     },
     {
      "name": "isVisible",
@@ -806,7 +911,12 @@
      "type": "",
      "description": "Hide the element at first (Cardscript uses showWhen).",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "showWhen",
+      "reason": "showWhen hides the element with an expression on the card data."
+     }
     },
     {
      "name": "lang",
@@ -815,7 +925,11 @@
      "type": "",
      "description": "Language of this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly is in English only."
+     }
     },
     {
      "name": "requires",
@@ -824,7 +938,11 @@
      "type": "",
      "description": "Host features this element needs.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "One host, Tymly, so there are no host features to check for."
+     }
     }
    ]
   },
@@ -970,7 +1088,11 @@
      "type": "",
      "description": "What to show when the host doesn't support this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly renders every card itself, so there is no host that might lack an element. An unknown element is a build error."
+     }
     },
     {
      "name": "height",
@@ -979,7 +1101,11 @@
      "type": "",
      "description": "auto or stretch.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Content sets the height. Use Column width for side-by-side layouts."
+     }
     },
     {
      "name": "lang",
@@ -988,7 +1114,11 @@
      "type": "",
      "description": "Language of this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly is in English only."
+     }
     },
     {
      "name": "requires",
@@ -997,7 +1127,11 @@
      "type": "",
      "description": "Host features this element needs.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "One host, Tymly, so there are no host features to check for."
+     }
     },
     {
      "name": "facts[].showWhen",
@@ -1191,7 +1325,11 @@
      "type": "",
      "description": "Sign-in details for Action.Execute.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Users are already signed in to Tymly."
+     }
     },
     {
      "name": "backgroundImage",
@@ -1200,7 +1338,12 @@
      "type": "",
      "description": "Image behind the content.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "Container.backgroundImage",
+      "reason": "Put the content in a Container with a background image."
+     }
     },
     {
      "name": "fallbackText",
@@ -1209,7 +1352,11 @@
      "type": "",
      "description": "Text for hosts that can't show the card.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "No host shows a card's text instead of the card."
+     }
     },
     {
      "name": "lang",
@@ -1218,7 +1365,11 @@
      "type": "",
      "description": "Language of this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly is in English only."
+     }
     },
     {
      "name": "metadata",
@@ -1227,7 +1378,12 @@
      "type": "",
      "description": "Card metadata such as webUrl.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "templateMeta",
+      "reason": "templateMeta holds the card's name, title and category."
+     }
     },
     {
      "name": "minHeight",
@@ -1236,7 +1392,11 @@
      "type": "",
      "description": "Minimum height in pixels.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Content sets the height; fixed heights break on small screens."
+     }
     },
     {
      "name": "refresh",
@@ -1245,7 +1405,12 @@
      "type": "",
      "description": "Refresh the card automatically.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "Action.RefreshTasks, Action.RefreshWatching and Action.RefreshRemit",
+      "reason": "State machines and the refresh actions update card data."
+     }
     },
     {
      "name": "rtl",
@@ -1254,7 +1419,11 @@
      "type": "",
      "description": "Right-to-left layout.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly is in English only, so text always runs left to right."
+     }
     },
     {
      "name": "speak",
@@ -1263,7 +1432,11 @@
      "type": "",
      "description": "Text read out by voice assistants.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "No voice assistants. Screen readers read the card itself."
+     }
     },
     {
      "name": "version",
@@ -1272,7 +1445,12 @@
      "type": "",
      "description": "Schema version.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "the top-level version",
+      "reason": "The schema requires version at the top of every card. The renderer ignores it: card versions are in the card name, for example _1_0."
+     }
     },
     {
      "name": "verticalContentAlignment",
@@ -1281,7 +1459,11 @@
      "type": "",
      "description": "top, center or bottom.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Content starts at the top, and columns stack on small screens, where vertical alignment does nothing."
+     }
     }
    ]
   },
@@ -1475,7 +1657,11 @@
      "type": "",
      "description": "Let the background run to the edge of the parent.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Cards already use the full width of the page, so there is no padding to bleed into."
+     }
     },
     {
      "name": "fallback",
@@ -1484,7 +1670,11 @@
      "type": "",
      "description": "What to show when the host doesn't support this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly renders every card itself, so there is no host that might lack an element. An unknown element is a build error."
+     }
     },
     {
      "name": "height",
@@ -1493,7 +1683,11 @@
      "type": "",
      "description": "auto or stretch.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Content sets the height. Use Column width for side-by-side layouts."
+     }
     },
     {
      "name": "lang",
@@ -1502,7 +1696,11 @@
      "type": "",
      "description": "Language of this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly is in English only."
+     }
     },
     {
      "name": "minHeight",
@@ -1511,7 +1709,11 @@
      "type": "",
      "description": "Minimum height in pixels.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Content sets the height; fixed heights break on small screens."
+     }
     },
     {
      "name": "requires",
@@ -1520,7 +1722,11 @@
      "type": "",
      "description": "Host features this element needs.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "One host, Tymly, so there are no host features to check for."
+     }
     },
     {
      "name": "rtl",
@@ -1529,7 +1735,11 @@
      "type": "",
      "description": "Right-to-left layout.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly is in English only, so text always runs left to right."
+     }
     }
    ]
   },
@@ -1609,7 +1819,11 @@
      "type": "",
      "description": "Let the background run to the edge of the parent.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Cards already use the full width of the page, so there is no padding to bleed into."
+     }
     },
     {
      "name": "fallback",
@@ -1618,7 +1832,11 @@
      "type": "",
      "description": "What to show when the host doesn't support this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly renders every card itself, so there is no host that might lack an element. An unknown element is a build error."
+     }
     },
     {
      "name": "height",
@@ -1627,7 +1845,11 @@
      "type": "",
      "description": "auto or stretch.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Content sets the height. Use Column width for side-by-side layouts."
+     }
     },
     {
      "name": "horizontalAlignment",
@@ -1636,7 +1858,11 @@
      "type": "",
      "description": "left, center or right.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Use Column widths to place columns."
+     }
     },
     {
      "name": "lang",
@@ -1645,7 +1871,11 @@
      "type": "",
      "description": "Language of this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly is in English only."
+     }
     },
     {
      "name": "minHeight",
@@ -1654,7 +1884,11 @@
      "type": "",
      "description": "Minimum height in pixels.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Content sets the height; fixed heights break on small screens."
+     }
     },
     {
      "name": "requires",
@@ -1663,7 +1897,11 @@
      "type": "",
      "description": "Host features this element needs.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "One host, Tymly, so there are no host features to check for."
+     }
     },
     {
      "name": "style",
@@ -1672,7 +1910,12 @@
      "type": "",
      "description": "Adaptive Cards style for this element (heading on TextBlock; good, attention, warning, accent on containers).",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "Container.color",
+      "reason": "Put the columns in a Container with a colour."
+     }
     }
    ]
   },
@@ -1776,7 +2019,12 @@
      "type": "",
      "description": "Image behind the content.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "Container.backgroundImage",
+      "reason": "Put the content in a Container with a background image."
+     }
     },
     {
      "name": "bleed",
@@ -1785,7 +2033,11 @@
      "type": "",
      "description": "Let the background run to the edge of the parent.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Cards already use the full width of the page, so there is no padding to bleed into."
+     }
     },
     {
      "name": "fallback",
@@ -1794,7 +2046,11 @@
      "type": "",
      "description": "What to show when the host doesn't support this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly renders every card itself, so there is no host that might lack an element. An unknown element is a build error."
+     }
     },
     {
      "name": "minHeight",
@@ -1803,7 +2059,11 @@
      "type": "",
      "description": "Minimum height in pixels.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Content sets the height; fixed heights break on small screens."
+     }
     },
     {
      "name": "requires",
@@ -1812,7 +2072,11 @@
      "type": "",
      "description": "Host features this element needs.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "One host, Tymly, so there are no host features to check for."
+     }
     },
     {
      "name": "rtl",
@@ -1821,7 +2085,11 @@
      "type": "",
      "description": "Right-to-left layout.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly is in English only, so text always runs left to right."
+     }
     },
     {
      "name": "verticalContentAlignment",
@@ -1830,7 +2098,11 @@
      "type": "",
      "description": "top, center or bottom.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Content starts at the top, and columns stack on small screens, where vertical alignment does nothing."
+     }
     }
    ]
   },
@@ -2713,7 +2985,11 @@
      "type": "",
      "description": "What to show when the host doesn't support this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly renders every card itself, so there is no host that might lack an element. An unknown element is a build error."
+     }
     },
     {
      "name": "firstRowAsHeader",
@@ -2722,7 +2998,12 @@
      "type": "",
      "description": "Treat the first row as the header.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "Table.columns",
+      "reason": "Column titles are the header row; hideHeader hides it."
+     }
     },
     {
      "name": "gridStyle",
@@ -2731,7 +3012,11 @@
      "type": "",
      "description": "Style of the grid lines.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Table colours come from the design tokens."
+     }
     },
     {
      "name": "height",
@@ -2740,7 +3025,11 @@
      "type": "",
      "description": "auto or stretch.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Content sets the height. Use Column width for side-by-side layouts."
+     }
     },
     {
      "name": "horizontalCellContentAlignment",
@@ -2749,7 +3038,11 @@
      "type": "",
      "description": "Horizontal alignment in cells.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "The design system aligns cells: text left, numbers right."
+     }
     },
     {
      "name": "lang",
@@ -2758,7 +3051,11 @@
      "type": "",
      "description": "Language of this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly is in English only."
+     }
     },
     {
      "name": "requires",
@@ -2767,7 +3064,11 @@
      "type": "",
      "description": "Host features this element needs.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "One host, Tymly, so there are no host features to check for."
+     }
     },
     {
      "name": "rows",
@@ -2776,7 +3077,12 @@
      "type": "",
      "description": "Table rows of cells.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "Table.arrayPath and MarkupTable",
+      "reason": "Table rows come from card data. Use MarkupTable for a fixed table."
+     }
     },
     {
      "name": "showGridLines",
@@ -2785,7 +3091,12 @@
      "type": "",
      "description": "Show lines between cells.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "MarkupTable.bordered",
+      "reason": "Table borders follow the design system; MarkupTable can be bordered."
+     }
     },
     {
      "name": "verticalCellContentAlignment",
@@ -2794,7 +3105,11 @@
      "type": "",
      "description": "Vertical alignment in cells.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Cells align to the top."
+     }
     },
     {
      "name": "columns[].field",
@@ -4678,7 +4993,12 @@
      "type": "",
      "description": "Caption files for the video (needed for accessibility).",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "add",
+      "story": 34871,
+      "reason": "Captions are needed for accessibility (WCAG 1.2.2) before Media is used in a live card."
+     }
     },
     {
      "name": "fallback",
@@ -4687,7 +5007,11 @@
      "type": "",
      "description": "What to show when the host doesn't support this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly renders every card itself, so there is no host that might lack an element. An unknown element is a build error."
+     }
     },
     {
      "name": "height",
@@ -4696,7 +5020,11 @@
      "type": "",
      "description": "auto or stretch.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Content sets the height. Use Column width for side-by-side layouts."
+     }
     },
     {
      "name": "lang",
@@ -4705,7 +5033,11 @@
      "type": "",
      "description": "Language of this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly is in English only."
+     }
     },
     {
      "name": "requires",
@@ -4714,7 +5046,11 @@
      "type": "",
      "description": "Host features this element needs.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "One host, Tymly, so there are no host features to check for."
+     }
     }
    ]
   },
@@ -4907,7 +5243,11 @@
      "type": "",
      "description": "What to show when the host doesn't support this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly renders every card itself, so there is no host that might lack an element. An unknown element is a build error."
+     }
     },
     {
      "name": "height",
@@ -4916,7 +5256,11 @@
      "type": "",
      "description": "auto or stretch.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Content sets the height. Use Column width for side-by-side layouts."
+     }
     },
     {
      "name": "inlineAction",
@@ -4925,7 +5269,11 @@
      "type": "",
      "description": "A button inside the input, for example a search icon.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Put an ActionSet after the input, the GOV.UK pattern. Use Input.ApiLookup for search."
+     }
     },
     {
      "name": "lang",
@@ -4934,7 +5282,11 @@
      "type": "",
      "description": "Language of this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly is in English only."
+     }
     },
     {
      "name": "requires",
@@ -4943,7 +5295,11 @@
      "type": "",
      "description": "Host features this element needs.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "One host, Tymly, so there are no host features to check for."
+     }
     }
    ]
   },
@@ -5104,7 +5460,11 @@
      "type": "",
      "description": "What to show when the host doesn't support this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly renders every card itself, so there is no host that might lack an element. An unknown element is a build error."
+     }
     },
     {
      "name": "height",
@@ -5113,7 +5473,11 @@
      "type": "",
      "description": "auto or stretch.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Content sets the height. Use Column width for side-by-side layouts."
+     }
     },
     {
      "name": "lang",
@@ -5122,7 +5486,11 @@
      "type": "",
      "description": "Language of this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly is in English only."
+     }
     },
     {
      "name": "requires",
@@ -5131,7 +5499,11 @@
      "type": "",
      "description": "Host features this element needs.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "One host, Tymly, so there are no host features to check for."
+     }
     }
    ]
   },
@@ -5780,7 +6152,11 @@
      "type": "",
      "description": "What to show when the host doesn't support this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly renders every card itself, so there is no host that might lack an element. An unknown element is a build error."
+     }
     },
     {
      "name": "height",
@@ -5789,7 +6165,11 @@
      "type": "",
      "description": "auto or stretch.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Content sets the height. Use Column width for side-by-side layouts."
+     }
     },
     {
      "name": "lang",
@@ -5798,7 +6178,11 @@
      "type": "",
      "description": "Language of this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly is in English only."
+     }
     },
     {
      "name": "requires",
@@ -5807,7 +6191,11 @@
      "type": "",
      "description": "Host features this element needs.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "One host, Tymly, so there are no host features to check for."
+     }
     }
    ]
   },
@@ -6111,7 +6499,11 @@
      "type": "",
      "description": "What to show when the host doesn't support this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly renders every card itself, so there is no host that might lack an element. An unknown element is a build error."
+     }
     },
     {
      "name": "height",
@@ -6120,7 +6512,11 @@
      "type": "",
      "description": "auto or stretch.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Content sets the height. Use Column width for side-by-side layouts."
+     }
     },
     {
      "name": "lang",
@@ -6129,7 +6525,11 @@
      "type": "",
      "description": "Language of this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly is in English only."
+     }
     },
     {
      "name": "requires",
@@ -6138,7 +6538,11 @@
      "type": "",
      "description": "Host features this element needs.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "One host, Tymly, so there are no host features to check for."
+     }
     }
    ]
   },
@@ -6275,7 +6679,11 @@
      "type": "",
      "description": "What to show when the host doesn't support this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly renders every card itself, so there is no host that might lack an element. An unknown element is a build error."
+     }
     },
     {
      "name": "height",
@@ -6284,7 +6692,11 @@
      "type": "",
      "description": "auto or stretch.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Content sets the height. Use Column width for side-by-side layouts."
+     }
     },
     {
      "name": "lang",
@@ -6293,7 +6705,11 @@
      "type": "",
      "description": "Language of this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly is in English only."
+     }
     },
     {
      "name": "requires",
@@ -6302,7 +6718,11 @@
      "type": "",
      "description": "Host features this element needs.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "One host, Tymly, so there are no host features to check for."
+     }
     },
     {
      "name": "wrap",
@@ -6311,7 +6731,12 @@
      "type": "",
      "description": "Let long labels wrap.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "default behaviour",
+      "reason": "Labels always wrap."
+     }
     }
    ]
   },
@@ -6654,7 +7079,11 @@
      "type": "",
      "description": "What to show when the host doesn't support this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly renders every card itself, so there is no host that might lack an element. An unknown element is a build error."
+     }
     },
     {
      "name": "height",
@@ -6663,7 +7092,11 @@
      "type": "",
      "description": "auto or stretch.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Content sets the height. Use Column width for side-by-side layouts."
+     }
     },
     {
      "name": "lang",
@@ -6672,7 +7105,11 @@
      "type": "",
      "description": "Language of this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly is in English only."
+     }
     },
     {
      "name": "placeholder",
@@ -6681,7 +7118,11 @@
      "type": "",
      "description": "Hint shown in the empty field.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "GOV.UK advises against placeholder text: it disappears when typing and is often too faint to read. Use subtitle for a hint."
+     }
     },
     {
      "name": "requires",
@@ -6690,7 +7131,11 @@
      "type": "",
      "description": "Host features this element needs.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "One host, Tymly, so there are no host features to check for."
+     }
     },
     {
      "name": "wrap",
@@ -6699,7 +7144,12 @@
      "type": "",
      "description": "Let long labels wrap.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "default behaviour",
+      "reason": "Labels always wrap."
+     }
     },
     {
      "name": "choices.data",
@@ -6708,7 +7158,12 @@
      "type": "",
      "description": "Load choices as the user types (Data.Query).",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "Input.ChoiceSet.choicesPath and Input.ApiLookup",
+      "reason": "choicesPath reads options from card data; Input.ApiLookup searches a state machine."
+     }
     }
    ]
   },
@@ -7658,7 +8113,11 @@
      "type": "",
      "description": "What to show when the host doesn't support this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly renders every card itself, so there is no host that might lack an element. An unknown element is a build error."
+     }
     },
     {
      "name": "height",
@@ -7667,7 +8126,11 @@
      "type": "",
      "description": "auto or stretch.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Content sets the height. Use Column width for side-by-side layouts."
+     }
     },
     {
      "name": "lang",
@@ -7676,7 +8139,11 @@
      "type": "",
      "description": "Language of this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly is in English only."
+     }
     },
     {
      "name": "requires",
@@ -7685,7 +8152,11 @@
      "type": "",
      "description": "Host features this element needs.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "One host, Tymly, so there are no host features to check for."
+     }
     }
    ]
   },
@@ -7797,7 +8268,12 @@
      "type": "",
      "description": "auto or none: whether inputs are validated and sent.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "Action.Submit.ignoreValidation",
+      "reason": "All card data is always sent; ignoreValidation submits without checking the inputs."
+     }
     },
     {
      "name": "fallback",
@@ -7806,7 +8282,11 @@
      "type": "",
      "description": "What to show when the host doesn't support this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly renders every card itself, so there is no host that might lack an element. An unknown element is a build error."
+     }
     },
     {
      "name": "mode",
@@ -7815,7 +8295,12 @@
      "type": "",
      "description": "primary, or secondary to move it into an overflow menu.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "ActionSet.actionStyle",
+      "reason": "actionStyle dropdown puts actions in a menu."
+     }
     },
     {
      "name": "requires",
@@ -7824,7 +8309,11 @@
      "type": "",
      "description": "Host features this element needs.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "One host, Tymly, so there are no host features to check for."
+     }
     },
     {
      "name": "tooltip",
@@ -7833,7 +8322,12 @@
      "type": "",
      "description": "Tooltip on the button.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "add",
+      "story": 34933,
+      "reason": "Help text on buttons, the same as the shared tooltip attribute."
+     }
     }
    ]
   },
@@ -8209,7 +8703,11 @@
      "type": "",
      "description": "What to show when the host doesn't support this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly renders every card itself, so there is no host that might lack an element. An unknown element is a build error."
+     }
     },
     {
      "name": "mode",
@@ -8218,7 +8716,12 @@
      "type": "",
      "description": "primary, or secondary to move it into an overflow menu.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "ActionSet.actionStyle",
+      "reason": "actionStyle dropdown puts actions in a menu."
+     }
     },
     {
      "name": "requires",
@@ -8227,7 +8730,11 @@
      "type": "",
      "description": "Host features this element needs.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "One host, Tymly, so there are no host features to check for."
+     }
     },
     {
      "name": "tooltip",
@@ -8236,7 +8743,12 @@
      "type": "",
      "description": "Tooltip on the button.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "add",
+      "story": 34933,
+      "reason": "Help text on buttons, the same as the shared tooltip attribute."
+     }
     }
    ]
   },
@@ -8254,7 +8766,12 @@
      "type": "",
      "description": "",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "Collapsible",
+      "reason": "Part of Action.ShowCard. Collapsible shows a card inline when opened."
+     }
     },
     {
      "name": "fallback",
@@ -8263,7 +8780,12 @@
      "type": "",
      "description": "What to show when the host doesn't support this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "Collapsible",
+      "reason": "Part of Action.ShowCard. Collapsible shows a card inline when opened."
+     }
     },
     {
      "name": "iconUrl",
@@ -8272,7 +8794,12 @@
      "type": "",
      "description": "Icon on the button.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "Collapsible",
+      "reason": "Part of Action.ShowCard. Collapsible shows a card inline when opened."
+     }
     },
     {
      "name": "id",
@@ -8281,7 +8808,12 @@
      "type": "",
      "description": "Unique id.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "Collapsible",
+      "reason": "Part of Action.ShowCard. Collapsible shows a card inline when opened."
+     }
     },
     {
      "name": "isEnabled",
@@ -8290,7 +8822,12 @@
      "type": "",
      "description": "Disable the button (Cardscript uses disableWhen).",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "Collapsible",
+      "reason": "Part of Action.ShowCard. Collapsible shows a card inline when opened."
+     }
     },
     {
      "name": "mode",
@@ -8299,7 +8836,12 @@
      "type": "",
      "description": "primary, or secondary to move it into an overflow menu.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "Collapsible",
+      "reason": "Part of Action.ShowCard. Collapsible shows a card inline when opened."
+     }
     },
     {
      "name": "requires",
@@ -8308,7 +8850,12 @@
      "type": "",
      "description": "Host features this element needs.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "Collapsible",
+      "reason": "Part of Action.ShowCard. Collapsible shows a card inline when opened."
+     }
     },
     {
      "name": "style",
@@ -8317,7 +8864,12 @@
      "type": "",
      "description": "Adaptive Cards style for this element (heading on TextBlock; good, attention, warning, accent on containers).",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "Collapsible",
+      "reason": "Part of Action.ShowCard. Collapsible shows a card inline when opened."
+     }
     },
     {
      "name": "title",
@@ -8326,7 +8878,12 @@
      "type": "",
      "description": "Label on the element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "Collapsible",
+      "reason": "Part of Action.ShowCard. Collapsible shows a card inline when opened."
+     }
     },
     {
      "name": "tooltip",
@@ -8335,9 +8892,19 @@
      "type": "",
      "description": "Tooltip on the button.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "Collapsible",
+      "reason": "Part of Action.ShowCard. Collapsible shows a card inline when opened."
+     }
     }
-   ]
+   ],
+   "decision": {
+    "decision": "covered",
+    "by": "Collapsible",
+    "reason": "Collapsible shows a card inline when opened."
+   }
   },
   "Action.CopyToClipboard": {
    "group": "Actions",
@@ -8784,7 +9351,12 @@
      "type": "",
      "description": "auto or none: whether inputs are validated and sent.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "story": 34955,
+      "reason": "Part of Action.Execute. Universal Actions for bots. Cardscript runs state machines with Action.Submit, Action.PushCard and Action.ApiLookup."
+     }
     },
     {
      "name": "data",
@@ -8793,7 +9365,12 @@
      "type": "",
      "description": "",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "story": 34955,
+      "reason": "Part of Action.Execute. Universal Actions for bots. Cardscript runs state machines with Action.Submit, Action.PushCard and Action.ApiLookup."
+     }
     },
     {
      "name": "fallback",
@@ -8802,7 +9379,12 @@
      "type": "",
      "description": "What to show when the host doesn't support this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "story": 34955,
+      "reason": "Part of Action.Execute. Universal Actions for bots. Cardscript runs state machines with Action.Submit, Action.PushCard and Action.ApiLookup."
+     }
     },
     {
      "name": "iconUrl",
@@ -8811,7 +9393,12 @@
      "type": "",
      "description": "Icon on the button.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "story": 34955,
+      "reason": "Part of Action.Execute. Universal Actions for bots. Cardscript runs state machines with Action.Submit, Action.PushCard and Action.ApiLookup."
+     }
     },
     {
      "name": "id",
@@ -8820,7 +9407,12 @@
      "type": "",
      "description": "Unique id.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "story": 34955,
+      "reason": "Part of Action.Execute. Universal Actions for bots. Cardscript runs state machines with Action.Submit, Action.PushCard and Action.ApiLookup."
+     }
     },
     {
      "name": "isEnabled",
@@ -8829,7 +9421,12 @@
      "type": "",
      "description": "Disable the button (Cardscript uses disableWhen).",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "story": 34955,
+      "reason": "Part of Action.Execute. Universal Actions for bots. Cardscript runs state machines with Action.Submit, Action.PushCard and Action.ApiLookup."
+     }
     },
     {
      "name": "mode",
@@ -8838,7 +9435,12 @@
      "type": "",
      "description": "primary, or secondary to move it into an overflow menu.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "story": 34955,
+      "reason": "Part of Action.Execute. Universal Actions for bots. Cardscript runs state machines with Action.Submit, Action.PushCard and Action.ApiLookup."
+     }
     },
     {
      "name": "requires",
@@ -8847,7 +9449,12 @@
      "type": "",
      "description": "Host features this element needs.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "story": 34955,
+      "reason": "Part of Action.Execute. Universal Actions for bots. Cardscript runs state machines with Action.Submit, Action.PushCard and Action.ApiLookup."
+     }
     },
     {
      "name": "style",
@@ -8856,7 +9463,12 @@
      "type": "",
      "description": "Adaptive Cards style for this element (heading on TextBlock; good, attention, warning, accent on containers).",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "story": 34955,
+      "reason": "Part of Action.Execute. Universal Actions for bots. Cardscript runs state machines with Action.Submit, Action.PushCard and Action.ApiLookup."
+     }
     },
     {
      "name": "title",
@@ -8865,7 +9477,12 @@
      "type": "",
      "description": "Label on the element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "story": 34955,
+      "reason": "Part of Action.Execute. Universal Actions for bots. Cardscript runs state machines with Action.Submit, Action.PushCard and Action.ApiLookup."
+     }
     },
     {
      "name": "tooltip",
@@ -8874,7 +9491,12 @@
      "type": "",
      "description": "Tooltip on the button.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "story": 34955,
+      "reason": "Part of Action.Execute. Universal Actions for bots. Cardscript runs state machines with Action.Submit, Action.PushCard and Action.ApiLookup."
+     }
     },
     {
      "name": "verb",
@@ -8883,9 +9505,19 @@
      "type": "",
      "description": "Name of the operation for the bot.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "story": 34955,
+      "reason": "Part of Action.Execute. Universal Actions for bots. Cardscript runs state machines with Action.Submit, Action.PushCard and Action.ApiLookup."
+     }
     }
-   ]
+   ],
+   "decision": {
+    "decision": "notSupported",
+    "story": 34955,
+    "reason": "Universal Actions for bots. Cardscript runs state machines with Action.Submit, Action.PushCard and Action.ApiLookup."
+   }
   },
   "Action.ToggleVisibility": {
    "group": "Actions",
@@ -8901,7 +9533,11 @@
      "type": "",
      "description": "What to show when the host doesn't support this element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Tymly renders every card itself, so there is no host that might lack an element. An unknown element is a build error."
+     }
     },
     {
      "name": "iconUrl",
@@ -8910,7 +9546,12 @@
      "type": "",
      "description": "Icon on the button.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "add",
+      "story": 34933,
+      "reason": "As icon, a Material icon name, the same as other components, rather than an image URL."
+     }
     },
     {
      "name": "id",
@@ -8919,7 +9560,12 @@
      "type": "",
      "description": "Unique id.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "add",
+      "story": 34955,
+      "reason": "Part of Action.ToggleVisibility. Show or hide elements with a button without a data field to drive showWhen."
+     }
     },
     {
      "name": "isEnabled",
@@ -8928,7 +9574,12 @@
      "type": "",
      "description": "Disable the button (Cardscript uses disableWhen).",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "disableWhen",
+      "reason": "disableWhen disables the button with an expression on the card data."
+     }
     },
     {
      "name": "mode",
@@ -8937,7 +9588,12 @@
      "type": "",
      "description": "primary, or secondary to move it into an overflow menu.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "ActionSet.actionStyle",
+      "reason": "actionStyle dropdown puts actions in a menu."
+     }
     },
     {
      "name": "requires",
@@ -8946,7 +9602,11 @@
      "type": "",
      "description": "Host features this element needs.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "One host, Tymly, so there are no host features to check for."
+     }
     },
     {
      "name": "style",
@@ -8955,7 +9615,12 @@
      "type": "",
      "description": "Adaptive Cards style for this element (heading on TextBlock; good, attention, warning, accent on containers).",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "add",
+      "story": 34955,
+      "reason": "Part of Action.ToggleVisibility. Show or hide elements with a button without a data field to drive showWhen."
+     }
     },
     {
      "name": "targetElements",
@@ -8964,7 +9629,12 @@
      "type": "",
      "description": "Ids of elements to show or hide.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "add",
+      "story": 34955,
+      "reason": "Part of Action.ToggleVisibility. Show or hide elements with a button without a data field to drive showWhen."
+     }
     },
     {
      "name": "title",
@@ -8973,7 +9643,12 @@
      "type": "",
      "description": "Label on the element.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "add",
+      "story": 34955,
+      "reason": "Part of Action.ToggleVisibility. Show or hide elements with a button without a data field to drive showWhen."
+     }
     },
     {
      "name": "tooltip",
@@ -8982,9 +9657,274 @@
      "type": "",
      "description": "Tooltip on the button.",
      "status": "adaptiveCardsOnly",
-     "adaptiveCards": true
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "add",
+      "story": 34933,
+      "reason": "Help text on buttons, the same as the shared tooltip attribute."
+     }
     }
-   ]
+   ],
+   "decision": {
+    "decision": "add",
+    "story": 34955,
+    "reason": "Show or hide elements with a button without a data field to drive showWhen."
+   }
+  }
+ },
+ "adaptiveCardsDecisions": {
+  "elements": {
+   "RichTextBlock": {
+    "decision": "add",
+    "story": 34759,
+    "reason": "Mixed formatting in one paragraph (bold, links, highlights) without HTML in a TextBlock."
+   },
+   "Action.ShowCard": {
+    "decision": "covered",
+    "by": "Collapsible",
+    "reason": "Collapsible shows a card inline when opened."
+   },
+   "Action.ToggleVisibility": {
+    "decision": "add",
+    "story": 34955,
+    "reason": "Show or hide elements with a button without a data field to drive showWhen."
+   },
+   "Action.Execute": {
+    "decision": "notSupported",
+    "story": 34955,
+    "reason": "Universal Actions for bots. Cardscript runs state machines with Action.Submit, Action.PushCard and Action.ApiLookup."
+   }
+  },
+  "attributes": {
+   "fallback": {
+    "decision": "notSupported",
+    "reason": "Tymly renders every card itself, so there is no host that might lack an element. An unknown element is a build error."
+   },
+   "requires": {
+    "decision": "notSupported",
+    "reason": "One host, Tymly, so there are no host features to check for."
+   },
+   "lang": {
+    "decision": "notSupported",
+    "reason": "Tymly is in English only."
+   },
+   "rtl": {
+    "decision": "notSupported",
+    "reason": "Tymly is in English only, so text always runs left to right."
+   },
+   "height": {
+    "decision": "notSupported",
+    "reason": "Content sets the height. Use Column width for side-by-side layouts."
+   },
+   "minHeight": {
+    "decision": "notSupported",
+    "reason": "Content sets the height; fixed heights break on small screens."
+   },
+   "bleed": {
+    "decision": "notSupported",
+    "reason": "Cards already use the full width of the page, so there is no padding to bleed into."
+   },
+   "verticalContentAlignment": {
+    "decision": "notSupported",
+    "reason": "Content starts at the top, and columns stack on small screens, where vertical alignment does nothing."
+   },
+   "selectAction": {
+    "decision": "notSupported",
+    "reason": "A clickable area with no button is hard to find and to use with a keyboard or screen reader. Use an ActionSet, or a List or Table with clickToLaunch."
+   },
+   "backgroundImage": {
+    "decision": "covered",
+    "by": "Container.backgroundImage",
+    "reason": "Put the content in a Container with a background image."
+   },
+   "ColumnSet.horizontalAlignment": {
+    "decision": "notSupported",
+    "reason": "Use Column widths to place columns."
+   },
+   "placeholder": {
+    "decision": "notSupported",
+    "reason": "GOV.UK advises against placeholder text: it disappears when typing and is often too faint to read. Use subtitle for a hint."
+   },
+   "wrap": {
+    "decision": "covered",
+    "by": "default behaviour",
+    "reason": "Labels always wrap."
+   },
+   "isVisible": {
+    "decision": "covered",
+    "by": "showWhen",
+    "reason": "showWhen hides the element with an expression on the card data."
+   },
+   "isEnabled": {
+    "decision": "covered",
+    "by": "disableWhen",
+    "reason": "disableWhen disables the button with an expression on the card data."
+   },
+   "isRequired": {
+    "decision": "covered",
+    "by": "validation.required",
+    "reason": "validation.required or validation.requiredIf."
+   },
+   "errorMessage": {
+    "decision": "covered",
+    "by": "validation.message",
+    "reason": "validation.message replaces the default error message."
+   },
+   "regex": {
+    "decision": "covered",
+    "by": "validation.regex",
+    "reason": "validation.regex."
+   },
+   "label": {
+    "decision": "covered",
+    "by": "title",
+    "reason": "title is the label."
+   },
+   "fontType": {
+    "decision": "covered",
+    "by": "preformat",
+    "reason": "preformat shows text in monospace."
+   },
+   "iconUrl": {
+    "decision": "add",
+    "story": 34933,
+    "reason": "As icon, a Material icon name, the same as other components, rather than an image URL."
+   },
+   "tooltip": {
+    "decision": "add",
+    "story": 34933,
+    "reason": "Help text on buttons, the same as the shared tooltip attribute."
+   },
+   "mode": {
+    "decision": "covered",
+    "by": "ActionSet.actionStyle",
+    "reason": "actionStyle dropdown puts actions in a menu."
+   },
+   "associatedInputs": {
+    "decision": "covered",
+    "by": "Action.Submit.ignoreValidation",
+    "reason": "All card data is always sent; ignoreValidation submits without checking the inputs."
+   },
+   "authentication": {
+    "decision": "notSupported",
+    "reason": "Users are already signed in to Tymly."
+   },
+   "refresh": {
+    "decision": "covered",
+    "by": "Action.RefreshTasks, Action.RefreshWatching and Action.RefreshRemit",
+    "reason": "State machines and the refresh actions update card data."
+   },
+   "fallbackText": {
+    "decision": "notSupported",
+    "reason": "No host shows a card's text instead of the card."
+   },
+   "metadata": {
+    "decision": "covered",
+    "by": "templateMeta",
+    "reason": "templateMeta holds the card's name, title and category."
+   },
+   "speak": {
+    "decision": "notSupported",
+    "reason": "No voice assistants. Screen readers read the card itself."
+   },
+   "version": {
+    "decision": "covered",
+    "by": "the top-level version",
+    "reason": "The schema requires version at the top of every card. The renderer ignores it: card versions are in the card name, for example _1_0."
+   },
+   "imageSize": {
+    "decision": "add",
+    "story": 35114,
+    "reason": "One size for every image in the set, once the ImageSet builder is fixed."
+   },
+   "backgroundColor": {
+    "decision": "notSupported",
+    "reason": "Colours come from the design tokens, not per image."
+   },
+   "width": {
+    "decision": "covered",
+    "by": "Image.size",
+    "reason": "size: small, medium, large or extraLarge."
+   },
+   "rows": {
+    "decision": "covered",
+    "by": "Table.arrayPath and MarkupTable",
+    "reason": "Table rows come from card data. Use MarkupTable for a fixed table."
+   },
+   "firstRowAsHeader": {
+    "decision": "covered",
+    "by": "Table.columns",
+    "reason": "Column titles are the header row; hideHeader hides it."
+   },
+   "showGridLines": {
+    "decision": "covered",
+    "by": "MarkupTable.bordered",
+    "reason": "Table borders follow the design system; MarkupTable can be bordered."
+   },
+   "gridStyle": {
+    "decision": "notSupported",
+    "reason": "Table colours come from the design tokens."
+   },
+   "horizontalCellContentAlignment": {
+    "decision": "notSupported",
+    "reason": "The design system aligns cells: text left, numbers right."
+   },
+   "verticalCellContentAlignment": {
+    "decision": "notSupported",
+    "reason": "Cells align to the top."
+   },
+   "altText": {
+    "decision": "add",
+    "story": 34871,
+    "reason": "Needed for accessibility before Media is used in a live card."
+   },
+   "captionSources": {
+    "decision": "add",
+    "story": 34871,
+    "reason": "Captions are needed for accessibility (WCAG 1.2.2) before Media is used in a live card."
+   },
+   "inlineAction": {
+    "decision": "notSupported",
+    "reason": "Put an ActionSet after the input, the GOV.UK pattern. Use Input.ApiLookup for search."
+   },
+   "valueOn": {
+    "decision": "notSupported",
+    "reason": "A toggle saves true or false. Use Input.ChoiceSet for other values."
+   },
+   "valueOff": {
+    "decision": "notSupported",
+    "reason": "A toggle saves true or false. Use Input.ChoiceSet for other values."
+   },
+   "choices.data": {
+    "decision": "covered",
+    "by": "Input.ChoiceSet.choicesPath and Input.ApiLookup",
+    "reason": "choicesPath reads options from card data; Input.ApiLookup searches a state machine."
+   },
+   "TextBlock.style": {
+    "decision": "add",
+    "story": 34753,
+    "reason": "style heading, as a real heading role for screen readers."
+   },
+   "ColumnSet.style": {
+    "decision": "covered",
+    "by": "Container.color",
+    "reason": "Put the columns in a Container with a colour."
+   },
+   "Input.Text.style": {
+    "decision": "covered",
+    "by": "Input.Email and Input.TelephoneNumber",
+    "reason": "Separate inputs for email and telephone. URL and password inputs are not needed."
+   },
+   "Input.Time.min": {
+    "decision": "add",
+    "story": 24678,
+    "reason": "Earliest time, including now. The builder has it commented out."
+   },
+   "Input.Time.max": {
+    "decision": "add",
+    "story": 24678,
+    "reason": "Latest time, including now. The builder has it commented out."
+   }
   }
  }
 }

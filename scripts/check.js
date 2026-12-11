@@ -52,7 +52,7 @@ for (const [kind, meaning] of Object.entries(check.PROBLEMS)) {
   const these = problems.filter(p => p.kind === kind)
   if (!these.length) continue
   console.log(`\n${meaning} (${these.length}):`)
-  for (const p of these) console.log(`  ${p.component}.${p.attribute}${p.detail ? `: ${p.detail}` : ''}`)
+  for (const p of these) console.log(`  ${p.component}${p.attribute ? `.${p.attribute}` : ''}${p.detail ? `: ${p.detail}` : ''}`)
 }
 console.log(`\n${problems.length} problem(s) (${mode} check).`)
 console.log('Fix the schema or the builder. To bring the schema in line: node scripts/sync-schema.js in cardscript-attributes.')
