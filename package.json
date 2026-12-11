@@ -8,6 +8,9 @@
     "cardscript"
   ],
   "main": "./lib/index.js",
+  "bin": {
+    "cardscript-check": "scripts/check.js"
+  },
   "dependencies": {
     "@wmfs/cardscript-schema": "1.42.0",
     "@wmfs/cardscript-to-quasar": "1.275.0"
@@ -26,6 +29,8 @@
   },
   "scripts": {
     "build": "node scripts/build.js",
+    "check": "node scripts/check.js",
+    "sync-schema": "node scripts/sync-schema.js",
     "lint": "standard",
     "test": "nyc mocha",
     "coverage": "nyc report --reporter=text-lcov > coverage.lcov",

@@ -636,8 +636,8 @@
      "name": "urlBind",
      "values": [],
      "default": null,
-     "type": "boolean",
-     "description": "Read the URL from card data.",
+     "type": "string",
+     "description": "Data path holding the image URL, for example data.photoUrl.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -1000,6 +1000,33 @@
      "adaptiveCards": true
     },
     {
+     "name": "facts[].showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "facts[].title",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "The title of the fact.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "facts[].value",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "The value of the fact.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "facts[].badge",
      "values": [],
      "default": null,
@@ -1019,9 +1046,7 @@
     },
     {
      "name": "facts[].choicesPath",
-     "values": [
-      "string"
-     ],
+     "values": [],
      "default": null,
      "type": "string",
      "description": "Path to options in card data (each needs title and value).",
@@ -1047,40 +1072,11 @@
      "adaptiveCards": false
     },
     {
-     "name": "facts[].showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "facts[].title",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Label shown above or on the element.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "facts[].tooltip",
      "values": [],
      "default": null,
      "type": "string",
      "description": "Help text shown on an info icon.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "facts[].value",
-     "values": [
-      "string"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Value or starting value.",
      "status": "undocumented",
      "adaptiveCards": false
     }
@@ -1143,7 +1139,7 @@
      "values": [
       "left"
      ],
-     "default": null,
+     "default": "right",
      "type": "string",
      "description": "Where the selection checkbox sits.",
      "status": "undocumented",
@@ -1432,7 +1428,7 @@
     {
      "name": "shadowed",
      "values": [],
-     "default": null,
+     "default": false,
      "type": "boolean",
      "description": "Add a shadow.",
      "status": "undocumented",
@@ -1445,8 +1441,8 @@
       "white"
      ],
      "default": null,
-     "type": "boolean",
-     "description": "Darken the background image so text stays readable.",
+     "type": "string",
+     "description": "Darken (black) or lighten (white) the background image so text stays readable.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -1947,7 +1943,7 @@
     {
      "name": "alignment",
      "values": [],
-     "default": null,
+     "default": "justify",
      "type": "string",
      "description": "Where tabs sit: justify, left, center or right.",
      "status": "undocumented",
@@ -1965,7 +1961,7 @@
       "standard",
       "black"
      ],
-     "default": null,
+     "default": "accent",
      "type": "string",
      "description": "Colour name, mapped to a Quasar colour.",
      "status": "undocumented",
@@ -2111,7 +2107,7 @@
      "values": [
       "vertical"
      ],
-     "default": null,
+     "default": "horizontal",
      "type": "string",
      "description": "horizontal or vertical.",
      "status": "undocumented",
@@ -2323,7 +2319,7 @@
      "values": [
       "list"
      ],
-     "default": null,
+     "default": "list",
      "type": "string",
      "description": "list or card.",
      "status": "undocumented",
@@ -2368,7 +2364,7 @@
     {
      "name": "selectionMax",
      "values": [],
-     "default": null,
+     "default": 0,
      "type": "number",
      "description": "Most rows that can be selected.",
      "status": "undocumented",
@@ -2411,6 +2407,33 @@
      "adaptiveCards": false
     },
     {
+     "name": "templates.label",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Template to render for the label of the list item",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "templates.stamp",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Template to render for the stamp of the list item",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "templates.sublabel",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Template to render for the sublabel of the list item",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "templates.badge",
      "values": [],
      "default": null,
@@ -2434,33 +2457,6 @@
      "default": null,
      "type": "string",
      "description": "Colour of the badge.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "templates.label",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Main text for each item (template).",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "templates.stamp",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Text on the right of each item (template).",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "templates.sublabel",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Secondary lines for each item (template or array).",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -2801,20 +2797,29 @@
      "adaptiveCards": true
     },
     {
+     "name": "columns[].field",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Points to the data to be displayed in the column.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "columns[].title",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Title displayed for the column.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "columns[].choices",
      "values": [],
      "default": null,
      "type": "array",
      "description": "Options, each with title and value.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "columns[].field",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Property of each row to show in this column.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -2833,15 +2838,6 @@
      "default": null,
      "type": "string",
      "description": "Expression to format the value, using item.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "columns[].title",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Label shown above or on the element.",
      "status": "undocumented",
      "adaptiveCards": false
     }
@@ -3111,7 +3107,7 @@
     {
      "name": "selectionMax",
      "values": [],
-     "default": null,
+     "default": 0,
      "type": "number",
      "description": "Most rows that can be selected.",
      "status": "undocumented",
@@ -3151,6 +3147,24 @@
      "type": "boolean",
      "description": "Wrap long text in cells.",
      "status": "undocumented",
+     "adaptiveCards": false
+    },
+    {
+     "name": "columns[].title",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Title displayed for the column.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "columns[].value",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Points to the data to be displayed in the column.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3208,15 +3222,6 @@
      "adaptiveCards": false
     },
     {
-     "name": "columns[].title",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Label shown above or on the element.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "columns[].titleTooltip",
      "values": [],
      "default": null,
@@ -3233,15 +3238,6 @@
      "description": "Help text shown on an info icon.",
      "status": "undocumented",
      "adaptiveCards": false
-    },
-    {
-     "name": "columns[].value",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Value or starting value.",
-     "status": "undocumented",
-     "adaptiveCards": false
     }
    ]
   },
@@ -3255,7 +3251,7 @@
     {
      "name": "layout",
      "values": [],
-     "default": null,
+     "default": "dense",
      "type": "string",
      "description": "dense, comfortable or loose.",
      "status": "undocumented",
@@ -3397,9 +3393,7 @@
     },
     {
      "name": "nodes",
-     "values": [
-      "string"
-     ],
+     "values": [],
      "default": null,
      "type": "array",
      "description": "Tree nodes, each with label, value and children.",
@@ -3565,8 +3559,8 @@
      "name": "instanceTemplate",
      "values": [],
      "default": null,
-     "type": "string",
-     "description": "Template for how each record is shown.",
+     "type": "object",
+     "description": "Template for how each record is shown: title, subtitle, icon, avatar and badge.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -3693,7 +3687,7 @@
     {
      "name": "maxPages",
      "values": [],
-     "default": null,
+     "default": 4,
      "type": "number",
      "description": "Most page buttons shown.",
      "status": "undocumented",
@@ -3702,9 +3696,9 @@
     {
      "name": "min",
      "values": [],
-     "default": null,
-     "type": "number",
-     "description": "Lowest value allowed.",
+     "default": 1,
+     "type": "number or string",
+     "description": "Lowest value allowed. For dates, a date or $TODAY.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -4724,42 +4718,6 @@
     }
    ]
   },
-  "MediaSource": {
-   "group": "Maps, graphs and media",
-   "origin": "Cardscript",
-   "inSchema": true,
-   "hasBuilder": true,
-   "description": "Not supported yet. Defines a source for a Media element",
-   "attributes": [
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "mimeType",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Mime type of associated media (e.g. \"video/mp4\").",
-     "status": "schemaOnly",
-     "adaptiveCards": false
-    },
-    {
-     "name": "url",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "URL to media.",
-     "status": "schemaOnly",
-     "adaptiveCards": false
-    }
-   ]
-  },
   "Input.Text": {
    "group": "Inputs",
    "origin": "Adaptive Cards",
@@ -5026,7 +4984,7 @@
     {
      "name": "min",
      "values": [],
-     "default": null,
+     "default": 0,
      "type": "number",
      "description": "Hint of minimum value (may be ignored by some clients).",
      "status": "works",
@@ -5691,7 +5649,7 @@
     {
      "name": "min",
      "values": [],
-     "default": null,
+     "default": "1900/01/01",
      "type": "string",
      "description": "Hint of minimum value expressed in ISO-8601 format (may be ignored by some clients).",
      "status": "works",
@@ -5980,8 +5938,8 @@
      "name": "max",
      "values": [],
      "default": null,
-     "type": "number",
-     "description": "Highest value allowed.",
+     "type": "number or string",
+     "description": "Highest value allowed. For dates, a date or $TODAY.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -5989,8 +5947,8 @@
      "name": "min",
      "values": [],
      "default": null,
-     "type": "number",
-     "description": "Lowest value allowed.",
+     "type": "number or string",
+     "description": "Lowest value allowed. For dates, a date or $TODAY.",
      "status": "undocumented",
      "adaptiveCards": false
     },
@@ -6647,7 +6605,7 @@
     {
      "name": "choicesPath",
      "values": [],
-     "default": null,
+     "default": "",
      "type": "string",
      "description": "Path to options in card data (each needs title and value).",
      "status": "undocumented",
@@ -7804,7 +7762,7 @@
     {
      "name": "ignoreValidation",
      "values": [],
-     "default": null,
+     "default": false,
      "type": "boolean",
      "description": "Submit without checking validation.",
      "status": "undocumented",
