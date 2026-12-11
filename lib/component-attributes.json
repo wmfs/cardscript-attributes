@@ -67,6 +67,15 @@
      "adaptiveCards": true
     },
     {
+     "name": "markdown",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Treat text as markdown.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "maxLines",
      "values": [],
      "default": null,
@@ -74,6 +83,15 @@
      "description": "Specifies the maximum number of lines to display.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "preformat",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Show text in monospace with spacing kept.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "separator",
@@ -164,24 +182,6 @@
      "description": "If true, allow text to wrap. Otherwise, text is clipped.",
      "status": "works",
      "adaptiveCards": true
-    },
-    {
-     "name": "markdown",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Treat text as markdown.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "preformat",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Show text in monospace with spacing kept.",
-     "status": "undocumented",
-     "adaptiveCards": false
     },
     {
      "name": "fallback",
@@ -445,15 +445,6 @@
      "adaptiveCards": false
     },
     {
-     "name": "text",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Text to be displayed in chip.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
      "name": "style",
      "values": [
       "badge"
@@ -461,7 +452,16 @@
      "default": null,
      "type": "string",
      "description": "Visual style.",
-     "status": "undocumented",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "text",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Text to be displayed in chip.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -474,7 +474,7 @@
      "default": null,
      "type": "string",
      "description": "Space above: none, small or medium.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     }
    ]
@@ -482,9 +482,9 @@
   "Icon": {
    "group": "Text and content",
    "origin": "Cardscript",
-   "inSchema": false,
+   "inSchema": true,
    "hasBuilder": true,
-   "description": "",
+   "description": "Shows a Material icon.",
    "attributes": [
     {
      "name": "color",
@@ -501,7 +501,7 @@
      "default": null,
      "type": "string",
      "description": "Colour name, mapped to a Quasar colour.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -510,44 +510,9 @@
      "default": null,
      "type": "string",
      "description": "Material icon name, for example home.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "spacing",
-     "values": [
-      "none",
-      "small",
-      "default",
-      "medium",
-      "large",
-      "extraLarge",
-      "padding"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Space above the element.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    }
-   ]
-  },
-  "Separator": {
-   "group": "Text and content",
-   "origin": "Cardscript",
-   "inSchema": true,
-   "hasBuilder": true,
-   "description": "Displays a horizontal line.",
-   "attributes": [
     {
      "name": "showWhen",
      "values": [],
@@ -555,24 +520,6 @@
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
      "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "id",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "schemaOnly",
-     "adaptiveCards": false
-    },
-    {
-     "name": "separator",
-     "values": [],
-     "default": false,
-     "type": "boolean",
-     "description": "When true, draw a separating line at the top of the element.",
-     "status": "schemaOnly",
      "adaptiveCards": false
     },
     {
@@ -589,7 +536,60 @@
      "default": null,
      "type": "string",
      "description": "Controls the amount of spacing between this element and the preceding element.",
-     "status": "schemaOnly",
+     "status": "works",
+     "adaptiveCards": false
+    }
+   ]
+  },
+  "Separator": {
+   "group": "Text and content",
+   "origin": "Cardscript",
+   "inSchema": true,
+   "hasBuilder": true,
+   "description": "Displays a horizontal line.",
+   "attributes": [
+    {
+     "name": "id",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "separator",
+     "values": [],
+     "default": false,
+     "type": "boolean",
+     "description": "When true, draw a separating line at the top of the element.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "spacing",
+     "values": [
+      "none",
+      "small",
+      "default",
+      "medium",
+      "large",
+      "extraLarge",
+      "padding"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Controls the amount of spacing between this element and the preceding element.",
+     "status": "works",
      "adaptiveCards": false
     }
    ]
@@ -622,6 +622,24 @@
      "description": "Controls how elements are horizontally positioned within their container.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "id",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
+     "adaptiveCards": true
+    },
+    {
+     "name": "imagePath",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Path to an uploaded image.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "separator",
@@ -696,40 +714,13 @@
      "adaptiveCards": true
     },
     {
-     "name": "imagePath",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Path to an uploaded image.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "urlBind",
      "values": [],
      "default": null,
      "type": "string",
      "description": "Data path holding the image URL, for example data.photoUrl.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
-    },
-    {
-     "name": "id",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "schemaOnly",
-     "adaptiveCards": true
-    },
-    {
-     "name": "selectAction",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "An Action that will be invoked when the Image is tapped or selected. Action.ShowCard is not supported.",
-     "status": "notImplemented",
-     "adaptiveCards": true
     },
     {
      "name": "backgroundColor",
@@ -797,6 +788,19 @@
      }
     },
     {
+     "name": "selectAction",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "Action run when the element is clicked.",
+     "status": "adaptiveCardsOnly",
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "A clickable area with no button is hard to find and to use with a keyboard or screen reader. Use an ActionSet, or a List or Table with clickToLaunch."
+     }
+    },
+    {
      "name": "width",
      "values": [],
      "default": null,
@@ -820,6 +824,15 @@
    "description": "The ImageSet displays a collection of Images similar to a gallery.",
    "attributes": [
     {
+     "name": "id",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
+     "adaptiveCards": true
+    },
+    {
      "name": "images",
      "values": [],
      "default": null,
@@ -829,37 +842,22 @@
      "adaptiveCards": true
     },
     {
-     "name": "id",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "schemaOnly",
-     "adaptiveCards": true
-    },
-    {
-     "name": "imageSize",
-     "values": [
-      "auto",
-      "stretch",
-      "small",
-      "medium",
-      "large"
-     ],
-     "default": "auto",
-     "type": "string",
-     "description": "Controls the approximate size of the image. The physical dimensions will vary per host. Specify \"auto\" for true image dimension, or \"stretch\" to force it to fill the container.",
-     "status": "schemaOnly",
-     "adaptiveCards": true
-    },
-    {
      "name": "separator",
      "values": [],
      "default": false,
      "type": "boolean",
      "description": "When true, draw a separating line at the top of the element.",
-     "status": "schemaOnly",
+     "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "spacing",
@@ -875,7 +873,7 @@
      "default": null,
      "type": "string",
      "description": "Controls the amount of spacing between this element and the preceding element.",
-     "status": "schemaOnly",
+     "status": "works",
      "adaptiveCards": true
     },
     {
@@ -905,17 +903,17 @@
      }
     },
     {
-     "name": "isVisible",
+     "name": "imageSize",
      "values": [],
      "default": null,
      "type": "",
-     "description": "Hide the element at first (Cardscript uses showWhen).",
+     "description": "Size of every image in the set.",
      "status": "adaptiveCardsOnly",
      "adaptiveCards": true,
      "decision": {
-      "decision": "covered",
-      "by": "showWhen",
-      "reason": "showWhen hides the element with an expression on the card data."
+      "decision": "add",
+      "story": 35114,
+      "reason": "One size for every image in the set, once the ImageSet builder is fixed."
      }
     },
     {
@@ -1020,6 +1018,15 @@
      "adaptiveCards": true
     },
     {
+     "name": "id",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
+     "adaptiveCards": true
+    },
+    {
      "name": "separator",
      "values": [],
      "default": false,
@@ -1034,6 +1041,15 @@
      "default": false,
      "type": "boolean",
      "description": "Show every fact even when its value is empty. By default a fact whose value refers only to empty data is hidden. A fact with its own showWhen is not affected.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showIcons",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Show each fact's icon.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -1061,24 +1077,6 @@
      "type": "string",
      "description": "Controls the amount of spacing between this element and the preceding element.",
      "status": "works",
-     "adaptiveCards": true
-    },
-    {
-     "name": "showIcons",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Show each fact's icon.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "id",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "schemaOnly",
      "adaptiveCards": true
     },
     {
@@ -1134,6 +1132,51 @@
      }
     },
     {
+     "name": "facts[].badge",
+     "values": [],
+     "default": null,
+     "type": "object or array",
+     "description": "One badge or a list of badges, each with color and showWhen.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "facts[].choices",
+     "values": [],
+     "default": null,
+     "type": "array",
+     "description": "Options, each with title and value.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "facts[].choicesPath",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Path to options in card data (each needs title and value).",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "facts[].icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "facts[].inset",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Indent the item.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "facts[].showWhen",
      "values": [],
      "default": null,
@@ -1152,66 +1195,21 @@
      "adaptiveCards": false
     },
     {
+     "name": "facts[].tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text shown on an info icon.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "facts[].value",
      "values": [],
      "default": null,
      "type": "string",
      "description": "The value of the fact.",
      "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "facts[].badge",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Badge or badges shown on the item.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "facts[].choices",
-     "values": [],
-     "default": null,
-     "type": "array",
-     "description": "Options, each with title and value.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "facts[].choicesPath",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Path to options in card data (each needs title and value).",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "facts[].icon",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Material icon name.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "facts[].inset",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Indent the item.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "facts[].tooltip",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Help text shown on an info icon.",
-     "status": "undocumented",
      "adaptiveCards": false
     }
    ]
@@ -1233,6 +1231,15 @@
      "adaptiveCards": true
     },
     {
+     "name": "arrayPath",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Path to the array in card data, for example data.items.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "body",
      "values": [],
      "default": null,
@@ -1251,24 +1258,6 @@
      "adaptiveCards": false
     },
     {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "arrayPath",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Path to the array in card data, for example data.items.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "selectionPosition",
      "values": [
       "left"
@@ -1276,7 +1265,7 @@
      "default": "right",
      "type": "string",
      "description": "Where the selection checkbox sits.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -1288,7 +1277,7 @@
      "default": null,
      "type": "string",
      "description": "single or multi.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -1297,7 +1286,7 @@
      "default": null,
      "type": "boolean",
      "description": "Draw a line above.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -1306,17 +1295,17 @@
      "default": null,
      "type": "boolean",
      "description": "Show each item's launches as a menu or buttons.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
-     "name": "selectAction",
+     "name": "showWhen",
      "values": [],
      "default": null,
-     "type": "object",
-     "description": "An Action that will be invoked when the card is tapped or selected. Action.ShowCard is not supported.",
-     "status": "schemaOnly",
-     "adaptiveCards": true
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "authentication",
@@ -1426,6 +1415,19 @@
      }
     },
     {
+     "name": "selectAction",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "Action run when the element is clicked.",
+     "status": "adaptiveCardsOnly",
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "A clickable area with no button is hard to find and to use with a keyboard or screen reader. Use an ActionSet, or a List or Table with clickToLaunch."
+     }
+    },
+    {
      "name": "speak",
      "values": [],
      "default": null,
@@ -1475,6 +1477,35 @@
    "description": "Containers group items together.",
    "attributes": [
     {
+     "name": "background",
+     "values": [
+      "none"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Background colour name, or none for transparent.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "backgroundImage",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Image shown behind the content.",
+     "status": "works",
+     "adaptiveCards": true
+    },
+    {
+     "name": "bordered",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Draw a border.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "color",
      "values": [
       "default",
@@ -1512,6 +1543,26 @@
      "adaptiveCards": true
     },
     {
+     "name": "justifyContent",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "If true, spread the items out with space between them.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "padding",
+     "values": [
+      "none"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Inner spacing; none removes it.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "separator",
      "values": [],
      "default": false,
@@ -1519,6 +1570,15 @@
      "description": "When true, draw a separating line at the top of the element.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "shadowed",
+     "values": [],
+     "default": false,
+     "type": "boolean",
+     "description": "Add a shadow.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "showWhen",
@@ -1559,64 +1619,6 @@
      "adaptiveCards": true
     },
     {
-     "name": "background",
-     "values": [
-      "none"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Background colour name, or none for transparent.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "backgroundImage",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Image shown behind the content.",
-     "status": "undocumented",
-     "adaptiveCards": true
-    },
-    {
-     "name": "bordered",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Draw a border.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "justifyContent",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Horizontal alignment of content (flex justify-content).",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "padding",
-     "values": [
-      "none"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Inner spacing; none removes it.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "shadowed",
-     "values": [],
-     "default": false,
-     "type": "boolean",
-     "description": "Add a shadow.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "wash",
      "values": [
       "black",
@@ -1625,30 +1627,8 @@
      "default": null,
      "type": "string",
      "description": "Darken (black) or lighten (white) the background image so text stays readable.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
-    },
-    {
-     "name": "selectAction",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "An Action that will be invoked when the Container is tapped or selected. Action.ShowCard is not supported.",
-     "status": "notImplemented",
-     "adaptiveCards": true
-    },
-    {
-     "name": "verticalContentAlignment",
-     "values": [
-      "top",
-      "center",
-      "bottom"
-     ],
-     "default": "top",
-     "type": "string",
-     "description": "Defines how the content should be aligned vertically within the container.",
-     "status": "notImplemented",
-     "adaptiveCards": true
     },
     {
      "name": "bleed",
@@ -1740,6 +1720,32 @@
       "decision": "notSupported",
       "reason": "Tymly is in English only, so text always runs left to right."
      }
+    },
+    {
+     "name": "selectAction",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "Action run when the element is clicked.",
+     "status": "adaptiveCardsOnly",
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "A clickable area with no button is hard to find and to use with a keyboard or screen reader. Use an ActionSet, or a List or Table with clickToLaunch."
+     }
+    },
+    {
+     "name": "verticalContentAlignment",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "top, center or bottom.",
+     "status": "adaptiveCardsOnly",
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "Content starts at the top, and columns stack on small screens, where vertical alignment does nothing."
+     }
     }
    ]
   },
@@ -1756,6 +1762,15 @@
      "default": null,
      "type": "array",
      "description": "The array of Columns to divide the region into.",
+     "status": "works",
+     "adaptiveCards": true
+    },
+    {
+     "name": "id",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": true
     },
@@ -1792,24 +1807,6 @@
      "type": "string",
      "description": "Controls the amount of spacing between this element and the preceding element.",
      "status": "works",
-     "adaptiveCards": true
-    },
-    {
-     "name": "id",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "schemaOnly",
-     "adaptiveCards": true
-    },
-    {
-     "name": "selectAction",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "An Action that will be invoked when the ColumnSet is tapped or selected. Action.ShowCard is not supported.",
-     "status": "schemaOnly",
      "adaptiveCards": true
     },
     {
@@ -1901,6 +1898,19 @@
      "decision": {
       "decision": "notSupported",
       "reason": "One host, Tymly, so there are no host features to check for."
+     }
+    },
+    {
+     "name": "selectAction",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "Action run when the element is clicked.",
+     "status": "adaptiveCardsOnly",
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "A clickable area with no button is hard to find and to use with a keyboard or screen reader. Use an ActionSet, or a List or Table with clickToLaunch."
      }
     },
     {
@@ -2004,15 +2014,6 @@
      "adaptiveCards": true
     },
     {
-     "name": "selectAction",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "An Action that will be invoked when the Column is tapped or selected. Action.ShowCard is not supported.",
-     "status": "notImplemented",
-     "adaptiveCards": true
-    },
-    {
      "name": "backgroundImage",
      "values": [],
      "default": null,
@@ -2092,6 +2093,19 @@
      }
     },
     {
+     "name": "selectAction",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "Action run when the element is clicked.",
+     "status": "adaptiveCardsOnly",
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "A clickable area with no button is hard to find and to use with a keyboard or screen reader. Use an ActionSet, or a List or Table with clickToLaunch."
+     }
+    },
+    {
      "name": "verticalContentAlignment",
      "values": [],
      "default": null,
@@ -2113,6 +2127,33 @@
    "hasBuilder": true,
    "description": "A container which expands when clicked on to show a card.",
    "attributes": [
+    {
+     "name": "badge",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Text shown in a badge next to the title.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "badgeColor",
+     "values": [
+      "accent",
+      "good",
+      "warning",
+      "attention",
+      "light",
+      "dark",
+      "standard",
+      "black"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Colour of the badge.",
+     "status": "works",
+     "adaptiveCards": false
+    },
     {
      "name": "card",
      "values": [],
@@ -2148,33 +2189,6 @@
      "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "works",
      "adaptiveCards": false
-    },
-    {
-     "name": "badge",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Badge or badges shown on the item.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "badgeColor",
-     "values": [
-      "accent",
-      "good",
-      "warning",
-      "attention",
-      "light",
-      "dark",
-      "standard",
-      "black"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Colour of the badge.",
-     "status": "undocumented",
-     "adaptiveCards": false
     }
    ]
   },
@@ -2186,39 +2200,12 @@
    "description": "TabSet allows to display content through various tabs.",
    "attributes": [
     {
-     "name": "id",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "tabs",
-     "values": [],
-     "default": null,
-     "type": "array",
-     "description": "The array of Tabs to divide content.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
      "name": "alignment",
      "values": [],
      "default": "justify",
      "type": "string",
      "description": "Where tabs sit: justify, left, center or right.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -2236,7 +2223,16 @@
      "default": "accent",
      "type": "string",
      "description": "Colour name, mapped to a Quasar colour.",
-     "status": "undocumented",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "id",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -2247,16 +2243,7 @@
      "default": null,
      "type": "string",
      "description": "horizontal or vertical.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "shadowed",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Add a shadow.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -2265,7 +2252,25 @@
      "default": false,
      "type": "boolean",
      "description": "When true, draw a separating line at the top of the element.",
-     "status": "schemaOnly",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "shadowed",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Add a shadow.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -2282,7 +2287,16 @@
      "default": null,
      "type": "string",
      "description": "Controls the amount of spacing between this element and the preceding element.",
-     "status": "schemaOnly",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tabs",
+     "values": [],
+     "default": null,
+     "type": "array",
+     "description": "The array of Tabs to divide content.",
+     "status": "works",
      "adaptiveCards": false
     }
    ]
@@ -2313,30 +2327,21 @@
      "adaptiveCards": false
     },
     {
+     "name": "separator",
+     "values": [],
+     "default": false,
+     "type": "boolean",
+     "description": "When true, draw a separating line at the top of the element.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "showWhen",
      "values": [],
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
      "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "title",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Label shown above or on the element. On actions it's the button text.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "separator",
-     "values": [],
-     "default": false,
-     "type": "boolean",
-     "description": "When true, draw a separating line at the top of the element.",
-     "status": "schemaOnly",
      "adaptiveCards": false
     },
     {
@@ -2353,7 +2358,16 @@
      "default": null,
      "type": "string",
      "description": "Controls the amount of spacing between this element and the preceding element.",
-     "status": "schemaOnly",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "title",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Label shown above or on the element. On actions it's the button text.",
+     "status": "works",
      "adaptiveCards": false
     }
    ]
@@ -2361,9 +2375,9 @@
   "Stepper": {
    "group": "Layout",
    "origin": "Cardscript",
-   "inSchema": false,
+   "inSchema": true,
    "hasBuilder": true,
-   "description": "",
+   "description": "A series of steps, shown one at a time.",
    "attributes": [
     {
      "name": "id",
@@ -2371,7 +2385,7 @@
      "default": null,
      "type": "string",
      "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -2382,7 +2396,7 @@
      "default": "horizontal",
      "type": "string",
      "description": "horizontal or vertical.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -2391,7 +2405,7 @@
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     }
    ]
@@ -2399,9 +2413,9 @@
   "Step": {
    "group": "Layout",
    "origin": "Cardscript",
-   "inSchema": false,
+   "inSchema": true,
    "hasBuilder": true,
-   "description": "",
+   "description": "One step in a Stepper, holding its own elements.",
    "attributes": [
     {
      "name": "icon",
@@ -2409,7 +2423,7 @@
      "default": null,
      "type": "string",
      "description": "Material icon name, for example home.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -2418,7 +2432,7 @@
      "default": null,
      "type": "string",
      "description": "Label shown above or on the element. On actions it's the button text.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -2449,6 +2463,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "avatar",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Avatar on each row: letter, icon or image.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "clickToLaunch",
      "values": [],
      "default": false,
@@ -2463,6 +2486,27 @@
      "default": null,
      "type": "string",
      "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "imgSrcPath",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Path to each item's image URL.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "listStyle",
+     "values": [
+      "list",
+      "card"
+     ],
+     "default": "list",
+     "type": "string",
+     "description": "list, or card for one card per item.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -2485,11 +2529,65 @@
      "adaptiveCards": false
     },
     {
+     "name": "removableRows",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Show a button to remove each row.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "removeInLaunches",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Put Remove in the launches menu.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "removeText",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Label for the remove button.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "rowKey",
      "values": [],
      "default": null,
      "type": "string",
      "description": "Points to the object key that uniquely identifies the record",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "selectionClearable",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Let users clear the selection.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "selectionMax",
+     "values": [],
+     "default": 0,
+     "type": "number",
+     "description": "Most rows that can be selected.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "selectionShowWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; show the selection control for an item when true.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -2507,11 +2605,29 @@
      "adaptiveCards": false
     },
     {
+     "name": "separator",
+     "values": [],
+     "default": false,
+     "type": "boolean",
+     "description": "When true, draw a separating line at the top of the element.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "showLaunches",
      "values": [],
      "default": false,
      "type": "boolean",
      "description": "Whether to show launches menu for list items",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showSingleLaunchAsButton",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Show a single launch as a button, not a menu.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -2569,113 +2685,30 @@
      "adaptiveCards": false
     },
     {
-     "name": "avatar",
+     "name": "templates.badge",
      "values": [],
      "default": null,
-     "type": "string",
-     "description": "Avatar on each row: letter, icon or image.",
-     "status": "undocumented",
+     "type": "string or object or array",
+     "description": "Badge text, or one badge or a list of badges with text, color, icon, outline and showWhen.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
-     "name": "imgSrcPath",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Path to each item's image URL.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "listStyle",
+     "name": "templates.badgeColor",
      "values": [
-      "list"
+      "accent",
+      "good",
+      "warning",
+      "attention",
+      "light",
+      "dark",
+      "standard",
+      "black"
      ],
-     "default": "list",
-     "type": "string",
-     "description": "list or card.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "removableRows",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Show a button to remove each row.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "removeInLaunches",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Put Remove in the launches menu.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "removeText",
-     "values": [],
      "default": null,
      "type": "string",
-     "description": "Label for the remove button.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "selectionClearable",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Let users clear the selection.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "selectionMax",
-     "values": [],
-     "default": 0,
-     "type": "number",
-     "description": "Most rows that can be selected.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "selectionShowWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; show the selection control for an item when true.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showSingleLaunchAsButton",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Show a single launch as a button, not a menu.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "separator",
-     "values": [],
-     "default": false,
-     "type": "boolean",
-     "description": "When true, draw a separating line at the top of the element.",
-     "status": "schemaOnly",
-     "adaptiveCards": false
-    },
-    {
-     "name": "title",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Label shown above or on the element. On actions it's the button text.",
-     "status": "schemaOnly",
+     "description": "Colour of the badge.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -2706,33 +2739,6 @@
      "adaptiveCards": false
     },
     {
-     "name": "templates.badge",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Badge or badges shown on the item.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "templates.badgeColor",
-     "values": [
-      "accent",
-      "good",
-      "warning",
-      "attention",
-      "light",
-      "dark",
-      "standard",
-      "black"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Colour of the badge.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "templates.badge[].color",
      "values": [
       "accent",
@@ -2747,7 +2753,7 @@
      "default": null,
      "type": "string",
      "description": "Colour name, mapped to a Quasar colour.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -2756,7 +2762,7 @@
      "default": null,
      "type": "string",
      "description": "Material icon name.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -2765,7 +2771,7 @@
      "default": null,
      "type": "boolean",
      "description": "Outlined rather than filled.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -2774,7 +2780,7 @@
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -2783,7 +2789,7 @@
      "default": null,
      "type": "string",
      "description": "Text to show or copy.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     }
    ]
@@ -2805,6 +2811,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "clickToLaunch",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Clicking the row runs its first launch.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "columns",
      "values": [],
      "default": null,
@@ -2812,6 +2827,24 @@
      "description": "Columns to show.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "hideBottom",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Hide the table footer (paging).",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "hideHeader",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Hide the header row.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "icon",
@@ -2830,6 +2863,24 @@
      "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "notFoundText",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Text shown when there are no items.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "removableRows",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Show a button to remove each row.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "rowKey",
@@ -2852,6 +2903,15 @@
      "description": "Whether the use can select a value.",
      "status": "works",
      "adaptiveCards": false
+    },
+    {
+     "name": "separator",
+     "values": [],
+     "default": false,
+     "type": "boolean",
+     "description": "When true, draw a separating line at the top of the element.",
+     "status": "works",
+     "adaptiveCards": true
     },
     {
      "name": "showLaunches",
@@ -2914,69 +2974,6 @@
      "description": "Help text shown on an info icon.",
      "status": "works",
      "adaptiveCards": false
-    },
-    {
-     "name": "clickToLaunch",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Clicking the row runs its first launch.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "hideBottom",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Hide the table footer (paging).",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "hideHeader",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Hide the header row.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "notFoundText",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Text shown when there are no items.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "removableRows",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Show a button to remove each row.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "resultLimit",
-     "values": [],
-     "default": 10,
-     "type": "integer",
-     "description": "Limit the results per page.",
-     "status": "schemaOnly",
-     "adaptiveCards": false
-    },
-    {
-     "name": "separator",
-     "values": [],
-     "default": false,
-     "type": "boolean",
-     "description": "When true, draw a separating line at the top of the element.",
-     "status": "schemaOnly",
-     "adaptiveCards": true
     },
     {
      "name": "fallback",
@@ -3112,11 +3109,38 @@
      }
     },
     {
+     "name": "columns[].choices",
+     "values": [],
+     "default": null,
+     "type": "array",
+     "description": "Options, each with title and value.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "columns[].field",
      "values": [],
      "default": null,
      "type": "string",
      "description": "Points to the data to be displayed in the column.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "columns[].flag",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Show a flag on the item.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "columns[].format",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression to format the value, using item.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -3127,33 +3151,6 @@
      "type": "string",
      "description": "Title displayed for the column.",
      "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "columns[].choices",
-     "values": [],
-     "default": null,
-     "type": "array",
-     "description": "Options, each with title and value.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "columns[].flag",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Show a flag on the item.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "columns[].format",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression to format the value, using item.",
-     "status": "undocumented",
      "adaptiveCards": false
     }
    ]
@@ -3175,6 +3172,42 @@
      "adaptiveCards": false
     },
     {
+     "name": "bordered",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Draw a border.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "clickToLaunch",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Clicking the row runs its first launch.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "color",
+     "values": [
+      "accent",
+      "good",
+      "warning",
+      "attention",
+      "light",
+      "dark",
+      "standard",
+      "black"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Colour name, mapped to a Quasar colour.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "columns",
      "values": [],
      "default": null,
@@ -3184,11 +3217,47 @@
      "adaptiveCards": false
     },
     {
+     "name": "disableRowHover",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Turn off the row hover highlight.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "fixedHeader",
      "values": [],
      "default": false,
      "type": "boolean",
      "description": "Whether the header is fixed when scrolling",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "headerColor",
+     "values": [
+      "accent",
+      "good",
+      "warning",
+      "attention",
+      "light",
+      "dark",
+      "standard",
+      "black"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Colour of the header row.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "hideHeader",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Hide the header row.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -3211,6 +3280,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "notFoundText",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Text shown when there are no items.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "orientation",
      "values": [
       "horizontal",
@@ -3219,6 +3297,42 @@
      "default": "horizontal",
      "type": "string",
      "description": "The orientation of the table layout (headers to go across or down).",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "removableRows",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Show a button to remove each row.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "removeInLaunches",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Put Remove in the launches menu.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "removeText",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Label for the remove button.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "selectionMax",
+     "values": [],
+     "default": 0,
+     "type": "number",
+     "description": "Most rows that can be selected.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -3259,6 +3373,24 @@
      "adaptiveCards": false
     },
     {
+     "name": "showLaunchesTitle",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Heading of the launches column.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showSingleLaunchAsButton",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Show a single launch as a button, not a menu.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "showWhen",
      "values": [],
      "default": null,
@@ -3281,6 +3413,15 @@
      "default": null,
      "type": "string",
      "description": "Controls the amount of spacing between this element and the preceding element.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "square",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Square corners.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -3312,173 +3453,11 @@
      "adaptiveCards": false
     },
     {
-     "name": "bordered",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Draw a border.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "clickToLaunch",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Clicking the row runs its first launch.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "color",
-     "values": [
-      "accent",
-      "good",
-      "warning",
-      "attention",
-      "light",
-      "dark",
-      "standard",
-      "black"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Colour name, mapped to a Quasar colour.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "disableRowHover",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Turn off the row hover highlight.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "headerColor",
-     "values": [
-      "accent",
-      "good",
-      "warning",
-      "attention",
-      "light",
-      "dark",
-      "standard",
-      "black"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Colour of the header row.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "hideHeader",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Hide the header row.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "notFoundText",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Text shown when there are no items.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "removableRows",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Show a button to remove each row.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "removeInLaunches",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Put Remove in the launches menu.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "removeText",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Label for the remove button.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "selectionMax",
-     "values": [],
-     "default": 0,
-     "type": "number",
-     "description": "Most rows that can be selected.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showLaunchesTitle",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Show a title above the launches.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showSingleLaunchAsButton",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Show a single launch as a button, not a menu.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "square",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Square corners.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "wrapCells",
      "values": [],
      "default": null,
      "type": "boolean",
      "description": "Wrap long text in cells.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "columns[].title",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Title displayed for the column.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "columns[].value",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Points to the data to be displayed in the column.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -3486,9 +3465,9 @@
      "name": "columns[].badge",
      "values": [],
      "default": null,
-     "type": "object",
-     "description": "Badge or badges shown on the item.",
-     "status": "undocumented",
+     "type": "object or array",
+     "description": "One badge or a list of badges, each with color and showWhen.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3497,7 +3476,7 @@
      "default": null,
      "type": "array",
      "description": "Options, each with title and value.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3515,7 +3494,7 @@
      "default": null,
      "type": "string",
      "description": "Colour name, mapped to a Quasar colour.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3524,7 +3503,7 @@
      "default": null,
      "type": "boolean",
      "description": "Show each item's launches as a menu or buttons.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3533,7 +3512,16 @@
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "columns[].title",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Title displayed for the column.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3542,7 +3530,7 @@
      "default": null,
      "type": "string",
      "description": "Tooltip on the title.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3551,7 +3539,16 @@
      "default": null,
      "type": "string",
      "description": "Help text shown on an info icon.",
-     "status": "undocumented",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "columns[].value",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Points to the data to be displayed in the column.",
+     "status": "works",
      "adaptiveCards": false
     }
    ]
@@ -3559,9 +3556,9 @@
   "Timeline": {
    "group": "Lists and tables",
    "origin": "Cardscript",
-   "inSchema": false,
+   "inSchema": true,
    "hasBuilder": true,
-   "description": "",
+   "description": "Shows TimelineEntry items in date order.",
    "attributes": [
     {
      "name": "layout",
@@ -3569,7 +3566,7 @@
      "default": "dense",
      "type": "string",
      "description": "dense, comfortable or loose.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3578,7 +3575,7 @@
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3587,7 +3584,7 @@
      "default": null,
      "type": "string",
      "description": "Which side of the line entries sit: left or right.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3603,8 +3600,8 @@
      ],
      "default": null,
      "type": "string",
-     "description": "Space above the element.",
-     "status": "undocumented",
+     "description": "Controls the amount of spacing between this element and the preceding element.",
+     "status": "works",
      "adaptiveCards": false
     }
    ]
@@ -3612,9 +3609,9 @@
   "TimelineEntry": {
    "group": "Lists and tables",
    "origin": "Cardscript",
-   "inSchema": false,
+   "inSchema": true,
    "hasBuilder": true,
-   "description": "",
+   "description": "One entry in a Timeline, with a title, subtitle, icon and its own elements.",
    "attributes": [
     {
      "name": "clickToLaunch",
@@ -3622,7 +3619,7 @@
      "default": null,
      "type": "boolean",
      "description": "Clicking the row runs its first launch.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3640,7 +3637,7 @@
      "default": null,
      "type": "string",
      "description": "Colour name, mapped to a Quasar colour.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3649,7 +3646,7 @@
      "default": null,
      "type": "string",
      "description": "Material icon name, for example home.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3658,7 +3655,7 @@
      "default": null,
      "type": "boolean",
      "description": "Show each item's launches as a menu or buttons.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3667,7 +3664,7 @@
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3676,7 +3673,7 @@
      "default": null,
      "type": "string or array",
      "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3685,7 +3682,7 @@
      "default": null,
      "type": "string",
      "description": "Label shown above or on the element. On actions it's the button text.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     }
    ]
@@ -3716,15 +3713,6 @@
      "adaptiveCards": false
     },
     {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
      "name": "selectionType",
      "values": [
       "multi",
@@ -3733,7 +3721,7 @@
      "default": null,
      "type": "string",
      "description": "single or multi.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3742,7 +3730,16 @@
      "default": false,
      "type": "boolean",
      "description": "When true, draw a separating line at the top of the element.",
-     "status": "schemaOnly",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3759,7 +3756,7 @@
      "default": null,
      "type": "string",
      "description": "Controls the amount of spacing between this element and the preceding element.",
-     "status": "schemaOnly",
+     "status": "works",
      "adaptiveCards": false
     }
    ]
@@ -3808,11 +3805,29 @@
      "adaptiveCards": false
     },
     {
+     "name": "instanceIconTemplate",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Template for each record's icon.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "instanceSubtitleTemplate",
      "values": [],
      "default": null,
      "type": "string",
      "description": "A handlebars-like template for conjuring a subtitle per instance.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "instanceTemplate",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Template for how each record is shown: title, subtitle, icon, avatar and badge.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -3862,30 +3877,12 @@
      "adaptiveCards": false
     },
     {
-     "name": "instanceIconTemplate",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Template for each record's icon.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "instanceTemplate",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Template for how each record is shown: title, subtitle, icon, avatar and badge.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "instanceTemplate.avatar",
      "values": [],
      "default": null,
      "type": "string",
      "description": "Avatar on each row: letter, icon or image.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3894,7 +3891,7 @@
      "default": null,
      "type": "object",
      "description": "Badge or badges shown on the item.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3903,7 +3900,7 @@
      "default": null,
      "type": "boolean",
      "description": "Stop rows being removed.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3912,7 +3909,7 @@
      "default": null,
      "type": "boolean",
      "description": "Stop rows being edited.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3921,7 +3918,7 @@
      "default": null,
      "type": "string",
      "description": "Material icon name.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3930,7 +3927,7 @@
      "default": null,
      "type": "string",
      "description": "Property that uniquely identifies each row.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3942,7 +3939,7 @@
      "default": null,
      "type": "string",
      "description": "single or multi.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3951,7 +3948,7 @@
      "default": null,
      "type": "string",
      "description": "Hint text under the title.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3960,7 +3957,7 @@
      "default": null,
      "type": "string",
      "description": "Label shown above or on the element.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     }
    ]
@@ -3968,9 +3965,9 @@
   "Pagination": {
    "group": "Lists and tables",
    "origin": "Cardscript",
-   "inSchema": false,
+   "inSchema": true,
    "hasBuilder": true,
-   "description": "",
+   "description": "Page numbers for a paged list or table. Changing page calls a state machine (endpoint).",
    "attributes": [
     {
      "name": "color",
@@ -3987,7 +3984,7 @@
      "default": null,
      "type": "string",
      "description": "Colour name, mapped to a Quasar colour.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -3996,7 +3993,7 @@
      "default": null,
      "type": "object",
      "description": "State machine to call, with its input.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -4005,7 +4002,7 @@
      "default": 4,
      "type": "number",
      "description": "Most page buttons shown.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -4014,7 +4011,7 @@
      "default": 1,
      "type": "number or string",
      "description": "Lowest value allowed. For dates, a date or $TODAY.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -4023,7 +4020,7 @@
      "default": null,
      "type": "string",
      "description": "Path to the current page number.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -4032,7 +4029,7 @@
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -4041,7 +4038,7 @@
      "default": null,
      "type": "string",
      "description": "Path to the total number of pages.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     }
    ]
@@ -4049,9 +4046,9 @@
   "LinearProgressBar": {
    "group": "Lists and tables",
    "origin": "Cardscript",
-   "inSchema": false,
+   "inSchema": true,
    "hasBuilder": true,
-   "description": "",
+   "description": "A progress bar, filled from a value between 0 and 1 in card data.",
    "attributes": [
     {
      "name": "progressPath",
@@ -4059,7 +4056,7 @@
      "default": null,
      "type": "string",
      "description": "Path to a 0 to 1 progress value.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -4068,7 +4065,7 @@
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     }
    ]
@@ -4080,6 +4077,33 @@
    "hasBuilder": true,
    "description": "Displays a map.",
    "attributes": [
+    {
+     "name": "centre",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Map centre: latitude and longitude paths, and whether to show a centre marker.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "defaultCentreToGeolocation",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Centre the map on the user's location.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "draggable",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Let users drag markers.",
+     "status": "works",
+     "adaptiveCards": false
+    },
     {
      "name": "fitMaxZoom",
      "values": [],
@@ -4204,6 +4228,24 @@
      "adaptiveCards": false
     },
     {
+     "name": "markers",
+     "values": [],
+     "default": null,
+     "type": "array",
+     "description": "Markers defined in the card.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "markersArrayPath",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Path to an array of markers in data.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "markerShape",
      "values": [
       "dot",
@@ -4270,11 +4312,46 @@
      "adaptiveCards": false
     },
     {
+     "name": "separator",
+     "values": [],
+     "default": false,
+     "type": "boolean",
+     "description": "When true, draw a separating line at the top of the element.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showMarkerLabels",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "List marker labels below the map.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "showWhen",
      "values": [],
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "spacing",
+     "values": [
+      "none",
+      "small",
+      "default",
+      "medium",
+      "large",
+      "extraLarge",
+      "padding"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Controls the amount of spacing between this element and the preceding element.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -4297,12 +4374,138 @@
      "adaptiveCards": false
     },
     {
+     "name": "centre.latitude",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Path to latitude in data.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "centre.longitude",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Path to longitude in data.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "centre.show",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Show the centre marker.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "markers[].color",
+     "values": [
+      "accent",
+      "good",
+      "warning",
+      "attention",
+      "light",
+      "dark",
+      "standard",
+      "black"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Marker colour: a colour name (accent, good, warning, attention) or a hex code like #4c2c92.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "markers[].format",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression to format the value, using item.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "markers[].id",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "markers[].label",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Main text for each item (template).",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "markers[].locked",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Marker can't be moved.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "markers[].selected",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Show this marker as selected: a bigger pin in selectedMarkerColor, like the chosen address in the address picker.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "markers[].showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "markers[].x",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Path to the OS grid easting.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "markers[].y",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Path to the OS grid northing.",
+     "status": "works",
+     "adaptiveCards": false
+    }
+   ]
+  },
+  "Input.Map": {
+   "group": "Maps, graphs and media",
+   "origin": "Cardscript",
+   "inSchema": true,
+   "hasBuilder": true,
+   "description": "A map to pick or move a location. Saves the marker position.",
+   "attributes": [
+    {
      "name": "centre",
      "values": [],
      "default": null,
      "type": "object",
      "description": "Map centre: latitude and longitude paths, and whether to show a centre marker.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -4311,7 +4514,7 @@
      "default": null,
      "type": "boolean",
      "description": "Centre the map on the user's location.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -4320,7 +4523,121 @@
      "default": null,
      "type": "boolean",
      "description": "Let users drag markers.",
-     "status": "undocumented",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "fitMaxZoom",
+     "values": [],
+     "default": 17,
+     "type": "number",
+     "description": "Closest zoom when fitting several markers into view.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "flyToZoom",
+     "values": [],
+     "default": 15,
+     "type": "number",
+     "description": "Zoom when the map flies to a point.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "focusColor",
+     "values": [],
+     "default": "#ffdd00",
+     "type": "string",
+     "description": "Keyboard focus outline colour in the details panel.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "geolocationZoom",
+     "values": [],
+     "default": 9,
+     "type": "number",
+     "description": "Zoom when centred on the user's location.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "id",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "labelFont",
+     "values": [],
+     "default": [
+      "Open Sans Semibold",
+      "Arial Unicode MS Bold"
+     ],
+     "type": "array or string",
+     "description": "Font stack for text drawn on the map (labels, counts), from the map style's fonts.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "mapHeight",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Map height (CSS). Default 50vh, or 300px on small screens.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "mapStyles",
+     "values": [],
+     "default": null,
+     "type": "array",
+     "description": "Map styles to switch between (one hides the switch). Default: Streets, Satellite, 3D Buildings.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "mapText",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Map wording: close, scrollForMore, details, recentreSelected, recentreStart.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "markerColor",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Hex colour of markers that don't set their own color.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "markerDetails",
+     "values": [
+      "popup",
+      "panel"
+     ],
+     "default": "popup",
+     "type": "string",
+     "description": "Where a clicked marker's details show: popup next to the marker, or panel over the left of the map (the map moves so the marker stays in view, and hovering a marker shows a tooltip).",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "markerOutlineColor",
+     "values": [],
+     "default": "#ffffff",
+     "type": "string",
+     "description": "Hex colour of the pin outline and centre, and the halo around the selected label.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -4329,7 +4646,7 @@
      "default": null,
      "type": "array",
      "description": "Markers defined in the card.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -4338,7 +4655,73 @@
      "default": null,
      "type": "string",
      "description": "Path to an array of markers in data.",
-     "status": "undocumented",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "markerShape",
+     "values": [
+      "dot",
+      "pin"
+     ],
+     "default": "dot",
+     "type": "string",
+     "description": "Shape of the markers.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "panelWidth",
+     "values": [],
+     "default": 320,
+     "type": "number",
+     "description": "Width in px of the details panel (markerDetails: panel).",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "popupActionColor",
+     "values": [],
+     "default": "#00703c",
+     "type": "string",
+     "description": "Hex colour of the button in a marker popup.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "popupActionTextColor",
+     "values": [],
+     "default": "#ffffff",
+     "type": "string",
+     "description": "Hex colour of the text on the button in a marker popup.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "popupSecondaryTextColor",
+     "values": [],
+     "default": "#505a5f",
+     "type": "string",
+     "description": "Hex colour of the lines after the first in a marker popup.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "recentre",
+     "values": [],
+     "default": true,
+     "type": "boolean",
+     "description": "Recentre button under the zoom buttons: back to the selected marker, else the starting view. Not shown on locked maps.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "separator",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Draw a line above.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -4347,16 +4730,16 @@
      "default": null,
      "type": "boolean",
      "description": "List marker labels below the map.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
-     "name": "separator",
+     "name": "showWhen",
      "values": [],
-     "default": false,
-     "type": "boolean",
-     "description": "When true, draw a separating line at the top of the element.",
-     "status": "schemaOnly",
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -4373,367 +4756,16 @@
      "default": null,
      "type": "string",
      "description": "Controls the amount of spacing between this element and the preceding element.",
-     "status": "schemaOnly",
-     "adaptiveCards": false
-    },
-    {
-     "name": "centre.latitude",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Path to latitude in data.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "centre.longitude",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Path to longitude in data.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "centre.show",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Show the centre marker.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "markers[].color",
-     "values": [
-      "accent",
-      "good",
-      "warning",
-      "attention",
-      "light",
-      "dark",
-      "standard",
-      "black"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Colour name, mapped to a Quasar colour.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "markers[].format",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression to format the value, using item.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "markers[].id",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "markers[].label",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Main text for each item (template).",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "markers[].locked",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Marker can't be moved.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "markers[].selected",
-     "values": [],
-     "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "markers[].showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "markers[].x",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Path to the OS grid easting.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "markers[].y",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Path to the OS grid northing.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    }
-   ]
-  },
-  "Input.Map": {
-   "group": "Maps, graphs and media",
-   "origin": "Cardscript",
-   "inSchema": false,
-   "hasBuilder": true,
-   "description": "",
-   "attributes": [
-    {
-     "name": "centre",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Map centre: latitude and longitude paths, and whether to show a centre marker.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "defaultCentreToGeolocation",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Centre the map on the user's location.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "draggable",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Let users drag markers.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "fitMaxZoom",
-     "values": [],
-     "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "flyToZoom",
-     "values": [],
-     "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "focusColor",
-     "values": [],
-     "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "geolocationZoom",
-     "values": [],
-     "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "id",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "labelFont",
-     "values": [],
-     "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "mapHeight",
-     "values": [],
-     "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "mapStyles",
-     "values": [],
-     "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "mapText",
-     "values": [],
-     "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "markerColor",
-     "values": [],
-     "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "markerDetails",
-     "values": [],
-     "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "markerOutlineColor",
-     "values": [],
-     "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "markers",
-     "values": [],
-     "default": null,
-     "type": "array",
-     "description": "Markers defined in the card.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "markersArrayPath",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Path to an array of markers in data.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "markerShape",
-     "values": [],
-     "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "panelWidth",
-     "values": [],
-     "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "popupActionColor",
-     "values": [],
-     "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "popupActionTextColor",
-     "values": [],
-     "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "popupSecondaryTextColor",
-     "values": [],
-     "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "recentre",
-     "values": [],
-     "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showMarkerLabels",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "List marker labels below the map.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
      "name": "tooltipMaxWidth",
      "values": [],
-     "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
+     "default": "260px",
+     "type": "string",
+     "description": "Max width of the hover tooltip, e.g. 260px.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -4742,16 +4774,16 @@
      "default": null,
      "type": "object",
      "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
      "name": "zoom",
      "values": [],
-     "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
+     "default": 16,
+     "type": "number",
+     "description": "Starting zoom.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -4768,8 +4800,8 @@
      ],
      "default": null,
      "type": "string",
-     "description": "Colour name, mapped to a Quasar colour.",
-     "status": "undocumented",
+     "description": "Marker colour: a colour name (accent, good, warning, attention) or a hex code like #4c2c92.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -4778,7 +4810,7 @@
      "default": null,
      "type": "string",
      "description": "Expression to format the value, using item.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -4787,7 +4819,7 @@
      "default": null,
      "type": "string",
      "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -4796,7 +4828,7 @@
      "default": null,
      "type": "string",
      "description": "Main text for each item (template).",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -4805,7 +4837,7 @@
      "default": null,
      "type": "string",
      "description": "Path to latitude in data.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -4814,7 +4846,7 @@
      "default": null,
      "type": "boolean",
      "description": "Marker can't be moved.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -4823,16 +4855,16 @@
      "default": null,
      "type": "string",
      "description": "Path to longitude in data.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
      "name": "markers[].selected",
      "values": [],
      "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
+     "type": "boolean",
+     "description": "Show this marker as selected: a bigger pin in selectedMarkerColor, like the chosen address in the address picker.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -4841,7 +4873,7 @@
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     }
    ]
@@ -4907,11 +4939,29 @@
    "description": "Not supported yet. Displays a media player for audio or video content.",
    "attributes": [
     {
+     "name": "id",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
+     "adaptiveCards": true
+    },
+    {
      "name": "poster",
      "values": [],
      "default": null,
      "type": "string",
      "description": "URL of an image to display before playing.",
+     "status": "works",
+     "adaptiveCards": true
+    },
+    {
+     "name": "separator",
+     "values": [],
+     "default": false,
+     "type": "boolean",
+     "description": "When true, draw a separating line at the top of the element.",
      "status": "works",
      "adaptiveCards": true
     },
@@ -4939,35 +4989,8 @@
      "default": null,
      "type": "string",
      "description": "How media sources are given.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
-    },
-    {
-     "name": "altText",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Alternate text describing the audio or video.",
-     "status": "schemaOnly",
-     "adaptiveCards": true
-    },
-    {
-     "name": "id",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "schemaOnly",
-     "adaptiveCards": true
-    },
-    {
-     "name": "separator",
-     "values": [],
-     "default": false,
-     "type": "boolean",
-     "description": "When true, draw a separating line at the top of the element.",
-     "status": "schemaOnly",
-     "adaptiveCards": true
     },
     {
      "name": "spacing",
@@ -4983,8 +5006,22 @@
      "default": null,
      "type": "string",
      "description": "Controls the amount of spacing between this element and the preceding element.",
-     "status": "schemaOnly",
+     "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "altText",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "",
+     "status": "adaptiveCardsOnly",
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "add",
+      "story": 34871,
+      "reason": "Needed for accessibility before Media is used in a live card."
+     }
     },
     {
      "name": "captionSources",
@@ -5071,6 +5108,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "fillMask",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Show the mask characters before typing.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "icon",
      "values": [],
      "default": null,
@@ -5096,6 +5142,15 @@
      "description": "If true, allow multiple lines of input.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "mask",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Input mask, for example ##-##-##.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "maxLength",
@@ -5205,38 +5260,6 @@
      "adaptiveCards": true
     },
     {
-     "name": "fillMask",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Show the mask characters before typing.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "mask",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Input mask, for example ##-##-##.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "style",
-     "values": [
-      "text",
-      "tel",
-      "url",
-      "email"
-     ],
-     "default": "text",
-     "type": "string",
-     "description": "Style hint for Input.Text.",
-     "status": "schemaOnly",
-     "adaptiveCards": true
-    },
-    {
      "name": "fallback",
      "values": [],
      "default": null,
@@ -5300,6 +5323,20 @@
       "decision": "notSupported",
       "reason": "One host, Tymly, so there are no host features to check for."
      }
+    },
+    {
+     "name": "style",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "Adaptive Cards style for this element (heading on TextBlock; good, attention, warning, accent on containers).",
+     "status": "adaptiveCardsOnly",
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "covered",
+      "by": "Input.Email and Input.TelephoneNumber",
+      "reason": "Separate inputs for email and telephone. URL and password inputs are not needed."
+     }
     }
    ]
   },
@@ -5310,6 +5347,15 @@
    "hasBuilder": true,
    "description": "Allows a user to enter a number.",
    "attributes": [
+    {
+     "name": "disableArrows",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Hide the up and down arrows.",
+     "status": "works",
+     "adaptiveCards": false
+    },
     {
      "name": "icon",
      "values": [],
@@ -5354,6 +5400,15 @@
      "description": "Description of the input desired. Displayed when no selection has been made.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "prefix",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Text shown before the value.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "separator",
@@ -5436,24 +5491,6 @@
      "adaptiveCards": true
     },
     {
-     "name": "disableArrows",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Hide the up and down arrows.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "prefix",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Text shown before the value.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "fallback",
      "values": [],
      "default": null,
@@ -5515,6 +5552,24 @@
    "description": "Lets a user enter an email.",
    "attributes": [
     {
+     "name": "editor",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Use a rich text editor.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "fillMask",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Show the mask characters before typing.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "icon",
      "values": [],
      "default": null,
@@ -5533,11 +5588,38 @@
      "adaptiveCards": false
     },
     {
+     "name": "isMultiline",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Multi-line text area.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "mask",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Input mask, for example ##-##-##.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "onChangeResetDataPaths",
      "values": [],
      "default": null,
      "type": "array",
      "description": "Data to reset when this value changes, as [path, value] pairs, for example [[\"data.priority\", null]].",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "placeholder",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Hint shown in the empty field.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5610,51 +5692,6 @@
      "type": "object",
      "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
      "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "editor",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Use a rich text editor.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "fillMask",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Show the mask characters before typing.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "isMultiline",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Multi-line text area.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "mask",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Input mask, for example ##-##-##.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "placeholder",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Hint shown in the empty field.",
-     "status": "undocumented",
      "adaptiveCards": false
     }
    ]
@@ -5679,6 +5716,24 @@
      "adaptiveCards": false
     },
     {
+     "name": "editor",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Use a rich text editor.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "fillMask",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Show the mask characters before typing.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "icon",
      "values": [],
      "default": null,
@@ -5697,11 +5752,38 @@
      "adaptiveCards": false
     },
     {
+     "name": "isMultiline",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Multi-line text area.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "mask",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Input mask, for example ##-##-##.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "onChangeResetDataPaths",
      "values": [],
      "default": null,
      "type": "array",
      "description": "Data to reset when this value changes, as [path, value] pairs, for example [[\"data.priority\", null]].",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "placeholder",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Hint shown in the empty field.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5774,51 +5856,6 @@
      "type": "object",
      "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
      "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "editor",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Use a rich text editor.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "fillMask",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Show the mask characters before typing.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "isMultiline",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Multi-line text area.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "mask",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Input mask, for example ##-##-##.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "placeholder",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Hint shown in the empty field.",
-     "status": "undocumented",
      "adaptiveCards": false
     }
    ]
@@ -5831,6 +5868,24 @@
    "description": "Lets a user enter a name.",
    "attributes": [
     {
+     "name": "editor",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Use a rich text editor.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "fillMask",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Show the mask characters before typing.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "icon",
      "values": [],
      "default": null,
@@ -5849,11 +5904,38 @@
      "adaptiveCards": false
     },
     {
+     "name": "isMultiline",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Multi-line text area.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "mask",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Input mask, for example ##-##-##.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "onChangeResetDataPaths",
      "values": [],
      "default": null,
      "type": "array",
      "description": "Data to reset when this value changes, as [path, value] pairs, for example [[\"data.priority\", null]].",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "placeholder",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Hint shown in the empty field.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5926,51 +6008,6 @@
      "type": "object",
      "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
      "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "editor",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Use a rich text editor.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "fillMask",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Show the mask characters before typing.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "isMultiline",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Multi-line text area.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "mask",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Input mask, for example ##-##-##.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "placeholder",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Hint shown in the empty field.",
-     "status": "undocumented",
      "adaptiveCards": false
     }
    ]
@@ -6090,6 +6127,17 @@
      "adaptiveCards": false
     },
     {
+     "name": "theme",
+     "values": [
+      "GDS"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Picker colour theme.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "title",
      "values": [],
      "default": null,
@@ -6123,26 +6171,6 @@
      "type": "string",
      "description": "The initial value for this field expressed in ISO-8601 format.",
      "status": "works",
-     "adaptiveCards": true
-    },
-    {
-     "name": "theme",
-     "values": [
-      "GDS"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Picker colour theme.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "placeholder",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Description of the input desired. Displayed when no selection has been made.",
-     "status": "schemaOnly",
      "adaptiveCards": true
     },
     {
@@ -6185,6 +6213,19 @@
      }
     },
     {
+     "name": "placeholder",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "Hint shown in the empty field.",
+     "status": "adaptiveCardsOnly",
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "GOV.UK advises against placeholder text: it disappears when typing and is often too faint to read. Use subtitle for a hint."
+     }
+    },
+    {
      "name": "requires",
      "values": [],
      "default": null,
@@ -6221,6 +6262,24 @@
      "default": null,
      "type": "string",
      "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "max",
+     "values": [],
+     "default": null,
+     "type": "number or string",
+     "description": "Highest value allowed. For dates, a date or $TODAY.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "min",
+     "values": [],
+     "default": null,
+     "type": "number or string",
+     "description": "Lowest value allowed. For dates, a date or $TODAY.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6323,38 +6382,11 @@
      "adaptiveCards": false
     },
     {
-     "name": "max",
-     "values": [],
-     "default": null,
-     "type": "number or string",
-     "description": "Highest value allowed. For dates, a date or $TODAY.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "min",
-     "values": [],
-     "default": null,
-     "type": "number or string",
-     "description": "Lowest value allowed. For dates, a date or $TODAY.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "placeholder",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Description of the input desired. Displayed when no text has been input.",
-     "status": "schemaOnly",
-     "adaptiveCards": false
-    },
-    {
      "name": "clearable",
      "values": [],
      "default": null,
      "type": "boolean",
-     "description": "Whether the user can clear the data.",
+     "description": "Show a button to clear the value.",
      "status": "notImplemented",
      "adaptiveCards": false
     }
@@ -6466,33 +6498,6 @@
      "adaptiveCards": true
     },
     {
-     "name": "max",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Hint of maximum value (may be ignored by some clients).",
-     "status": "notImplemented",
-     "adaptiveCards": true
-    },
-    {
-     "name": "min",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Hint of minimum value (may be ignored by some clients).",
-     "status": "notImplemented",
-     "adaptiveCards": true
-    },
-    {
-     "name": "placeholder",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Description of the input desired. Displayed when no time has been selected.",
-     "status": "notImplemented",
-     "adaptiveCards": true
-    },
-    {
      "name": "fallback",
      "values": [],
      "default": null,
@@ -6529,6 +6534,47 @@
      "decision": {
       "decision": "notSupported",
       "reason": "Tymly is in English only."
+     }
+    },
+    {
+     "name": "max",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "Highest value.",
+     "status": "adaptiveCardsOnly",
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "add",
+      "story": 24678,
+      "reason": "Latest time, including now. The builder has it commented out."
+     }
+    },
+    {
+     "name": "min",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "Lowest value.",
+     "status": "adaptiveCardsOnly",
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "add",
+      "story": 24678,
+      "reason": "Earliest time, including now. The builder has it commented out."
+     }
+    },
+    {
+     "name": "placeholder",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "Hint shown in the empty field.",
+     "status": "adaptiveCardsOnly",
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "GOV.UK advises against placeholder text: it disappears when typing and is often too faint to read. Use subtitle for a hint."
      }
     },
     {
@@ -6598,6 +6644,18 @@
      "adaptiveCards": true
     },
     {
+     "name": "style",
+     "values": [
+      "button",
+      "checkbox"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Visual style.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "title",
      "values": [],
      "default": null,
@@ -6634,18 +6692,6 @@
      "adaptiveCards": true
     },
     {
-     "name": "style",
-     "values": [
-      "button",
-      "checkbox"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Visual style.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "icon",
      "values": [],
      "default": null,
@@ -6653,24 +6699,6 @@
      "description": "Material icon name, for example home.",
      "status": "notImplemented",
      "adaptiveCards": false
-    },
-    {
-     "name": "valueOff",
-     "values": [],
-     "default": "false",
-     "type": "string",
-     "description": "The value when toggle is off",
-     "status": "notImplemented",
-     "adaptiveCards": true
-    },
-    {
-     "name": "valueOn",
-     "values": [],
-     "default": "true",
-     "type": "string",
-     "description": "The value when toggle is on",
-     "status": "notImplemented",
-     "adaptiveCards": true
     },
     {
      "name": "fallback",
@@ -6722,6 +6750,32 @@
      "decision": {
       "decision": "notSupported",
       "reason": "One host, Tymly, so there are no host features to check for."
+     }
+    },
+    {
+     "name": "valueOff",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "Value saved when off.",
+     "status": "adaptiveCardsOnly",
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "A toggle saves true or false. Use Input.ChoiceSet for other values."
+     }
+    },
+    {
+     "name": "valueOn",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "Value saved when on.",
+     "status": "adaptiveCardsOnly",
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "notSupported",
+      "reason": "A toggle saves true or false. Use Input.ChoiceSet for other values."
      }
     },
     {
@@ -6891,6 +6945,42 @@
      "adaptiveCards": true
     },
     {
+     "name": "choicesPath",
+     "values": [],
+     "default": "",
+     "type": "string",
+     "description": "Path to options in card data (each needs title and value).",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "clearable",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Show a button to clear the value.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "filter",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Let users type to filter the options.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "hideSelectAllPrompt",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Hide the 'Select all' option.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "icon",
      "values": [],
      "default": null,
@@ -6916,6 +7006,15 @@
      "description": "Allow multiple choices to be selected.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "keepSelectedColor",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Keep the choice colour when selected.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "onChangeResetDataPaths",
@@ -7026,51 +7125,6 @@
      "description": "The initial choice (or set of choices) that should be selected. For multi-select, specify a comma-separated string of values.",
      "status": "works",
      "adaptiveCards": true
-    },
-    {
-     "name": "choicesPath",
-     "values": [],
-     "default": "",
-     "type": "string",
-     "description": "Path to options in card data (each needs title and value).",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "clearable",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Show a button to clear the value.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "filter",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Let users type to filter the options.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "hideSelectAllPrompt",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Hide the 'Select all' option.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "keepSelectedColor",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Keep the choice colour when selected.",
-     "status": "undocumented",
-     "adaptiveCards": false
     },
     {
      "name": "fallback",
@@ -7184,6 +7238,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "allowNameInput",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Also ask the signer to type their name.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "guidance",
      "values": [],
      "default": null,
@@ -7220,11 +7283,37 @@
      "adaptiveCards": false
     },
     {
+     "name": "separator",
+     "values": [],
+     "default": false,
+     "type": "boolean",
+     "description": "When true, draw a separating line at the top of the element.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "showWhen",
      "values": [],
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "spacing",
+     "values": [
+      "none",
+      "small",
+      "default",
+      "medium",
+      "large",
+      "extraLarge",
+      "padding"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Controls the amount of spacing between this element and the preceding element.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -7263,41 +7352,6 @@
      "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
      "status": "works",
      "adaptiveCards": false
-    },
-    {
-     "name": "allowNameInput",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Also ask the signer to type their name.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "separator",
-     "values": [],
-     "default": false,
-     "type": "boolean",
-     "description": "When true, draw a separating line at the top of the element.",
-     "status": "schemaOnly",
-     "adaptiveCards": false
-    },
-    {
-     "name": "spacing",
-     "values": [
-      "none",
-      "small",
-      "default",
-      "medium",
-      "large",
-      "extraLarge",
-      "padding"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Controls the amount of spacing between this element and the preceding element.",
-     "status": "schemaOnly",
-     "adaptiveCards": false
     }
    ]
   },
@@ -7308,6 +7362,33 @@
    "hasBuilder": true,
    "description": "Lets a user upload a file.",
    "attributes": [
+    {
+     "name": "accept",
+     "values": [],
+     "default": null,
+     "type": "array",
+     "description": "File types allowed, for example [\".jpg\", \".pdf\"].",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "additionalFields",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Extra form fields sent with each upload, as name: value, for example {\"uprn\": \"${data.uprn}\"}.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "autoUpload",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Upload as soon as a file is chosen.",
+     "status": "works",
+     "adaptiveCards": false
+    },
     {
      "name": "icon",
      "values": [],
@@ -7327,6 +7408,51 @@
      "adaptiveCards": false
     },
     {
+     "name": "isMultiUpload",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Allow more than one file.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "maxFiles",
+     "values": [],
+     "default": null,
+     "type": "number",
+     "description": "Most files allowed.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "maxFileSizeBytes",
+     "values": [],
+     "default": null,
+     "type": "number",
+     "description": "Largest file allowed, in bytes.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "maxTotalSize",
+     "values": [],
+     "default": null,
+     "type": "number",
+     "description": "Largest total size of all files, in bytes.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "onUploadEndpoint",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "State machine called after an upload.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "separator",
      "values": [],
      "default": false,
@@ -7396,87 +7522,15 @@
      "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
      "status": "works",
      "adaptiveCards": false
-    },
-    {
-     "name": "accept",
-     "values": [],
-     "default": null,
-     "type": "array",
-     "description": "File types allowed, for example [\".jpg\", \".pdf\"].",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "additionalFields",
-     "values": [],
-     "default": null,
-     "type": "array",
-     "description": "Extra inputs shown with each uploaded file.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "autoUpload",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Upload as soon as a file is chosen.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "isMultiUpload",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Allow more than one file.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "maxFiles",
-     "values": [],
-     "default": null,
-     "type": "number",
-     "description": "Most files allowed.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "maxFileSizeBytes",
-     "values": [],
-     "default": null,
-     "type": "number",
-     "description": "Largest file allowed, in bytes.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "maxTotalSize",
-     "values": [],
-     "default": null,
-     "type": "number",
-     "description": "Largest total size of all files, in bytes.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "onUploadEndpoint",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "State machine called after an upload.",
-     "status": "undocumented",
-     "adaptiveCards": false
     }
    ]
   },
   "Input.Chat": {
    "group": "Inputs",
    "origin": "Cardscript",
-   "inSchema": false,
+   "inSchema": true,
    "hasBuilder": true,
-   "description": "",
+   "description": "A chat-style thread of messages, with a box to add one.",
    "attributes": [
     {
      "name": "id",
@@ -7484,7 +7538,7 @@
      "default": null,
      "type": "string",
      "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -7493,7 +7547,7 @@
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -7502,7 +7556,7 @@
      "default": null,
      "type": "object",
      "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     }
    ]
@@ -7578,6 +7632,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "separator",
+     "values": [],
+     "default": false,
+     "type": "boolean",
+     "description": "When true, draw a separating line at the top of the element.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "showPagination",
      "values": [],
      "default": false,
@@ -7620,15 +7683,6 @@
      "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
      "status": "works",
      "adaptiveCards": false
-    },
-    {
-     "name": "separator",
-     "values": [],
-     "default": false,
-     "type": "boolean",
-     "description": "When true, draw a separating line at the top of the element.",
-     "status": "schemaOnly",
-     "adaptiveCards": false
     }
    ]
   },
@@ -7660,6 +7714,24 @@
      "description": "How to display the action set.",
      "status": "works",
      "adaptiveCards": false
+    },
+    {
+     "name": "id",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
+     "adaptiveCards": true
+    },
+    {
+     "name": "separator",
+     "values": [],
+     "default": false,
+     "type": "boolean",
+     "description": "When true, draw a separating line at the top of the element.",
+     "status": "works",
+     "adaptiveCards": true
     },
     {
      "name": "showWhen",
@@ -7695,33 +7767,6 @@
      "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "works",
      "adaptiveCards": false
-    },
-    {
-     "name": "id",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "schemaOnly",
-     "adaptiveCards": true
-    },
-    {
-     "name": "label",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Text displayed as label if ActionSet is in dropdown style.",
-     "status": "schemaOnly",
-     "adaptiveCards": false
-    },
-    {
-     "name": "separator",
-     "values": [],
-     "default": false,
-     "type": "boolean",
-     "description": "When true, draw a separating line at the top of the element.",
-     "status": "schemaOnly",
-     "adaptiveCards": true
     },
     {
      "name": "fallback",
@@ -7785,6 +7830,24 @@
    "description": "Gathers input fields, merges with optional data field, and sends an event to the client. It is up to the client to determine how this data is processed. For example: With BotFramework bots, the client would send an activity through the messaging medium to the bot.",
    "attributes": [
     {
+     "name": "color",
+     "values": [
+      "accent",
+      "good",
+      "warning",
+      "attention",
+      "light",
+      "dark",
+      "standard",
+      "black"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Colour name, mapped to a Quasar colour.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "data",
      "values": [],
      "default": null,
@@ -7812,48 +7875,21 @@
      "adaptiveCards": true
     },
     {
+     "name": "ignoreValidation",
+     "values": [],
+     "default": false,
+     "type": "boolean",
+     "description": "Submit without checking validation.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "showWhen",
      "values": [],
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
      "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "title",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Label shown above or on the element. On actions it's the button text.",
-     "status": "works",
-     "adaptiveCards": true
-    },
-    {
-     "name": "color",
-     "values": [
-      "accent",
-      "good",
-      "warning",
-      "attention",
-      "light",
-      "dark",
-      "standard",
-      "black"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Colour name, mapped to a Quasar colour.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "ignoreValidation",
-     "values": [],
-     "default": false,
-     "type": "boolean",
-     "description": "Submit without checking validation.",
-     "status": "undocumented",
      "adaptiveCards": false
     },
     {
@@ -7866,16 +7902,16 @@
      "default": null,
      "type": "string",
      "description": "Visual style.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": true
     },
     {
-     "name": "iconUrl",
+     "name": "title",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Optional icon to be shown on the action in conjunction with the title",
-     "status": "schemaOnly",
+     "description": "Label shown above or on the element. On actions it's the button text.",
+     "status": "works",
      "adaptiveCards": true
     },
     {
@@ -7903,6 +7939,20 @@
      "decision": {
       "decision": "notSupported",
       "reason": "Tymly renders every card itself, so there is no host that might lack an element. An unknown element is a build error."
+     }
+    },
+    {
+     "name": "iconUrl",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "Icon on the button.",
+     "status": "adaptiveCardsOnly",
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "add",
+      "story": 34933,
+      "reason": "As icon, a Material icon name, the same as other components, rather than an image URL."
      }
     },
     {
@@ -7956,6 +8006,24 @@
    "description": "Allows to cancel out of a form.",
    "attributes": [
     {
+     "name": "color",
+     "values": [
+      "accent",
+      "good",
+      "warning",
+      "attention",
+      "light",
+      "dark",
+      "standard",
+      "black"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Colour name, mapped to a Quasar colour.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "disableWhen",
      "values": [],
      "default": null,
@@ -7983,33 +8051,6 @@
      "adaptiveCards": false
     },
     {
-     "name": "title",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Label shown above or on the element. On actions it's the button text.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "color",
-     "values": [
-      "accent",
-      "good",
-      "warning",
-      "attention",
-      "light",
-      "dark",
-      "standard",
-      "black"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Colour name, mapped to a Quasar colour.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "style",
      "values": [
       "positive",
@@ -8019,16 +8060,16 @@
      "default": null,
      "type": "string",
      "description": "Visual style.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
-     "name": "iconUrl",
+     "name": "title",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Optional icon to be shown on the action in conjunction with the title",
-     "status": "schemaOnly",
+     "description": "Label shown above or on the element. On actions it's the button text.",
+     "status": "works",
      "adaptiveCards": false
     }
    ]
@@ -8041,6 +8082,24 @@
    "description": "When invoked this will push the new card on the routing history.",
    "attributes": [
     {
+     "name": "color",
+     "values": [
+      "accent",
+      "good",
+      "warning",
+      "attention",
+      "light",
+      "dark",
+      "standard",
+      "black"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Colour name, mapped to a Quasar colour.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "disableWhen",
      "values": [],
      "default": null,
@@ -8086,33 +8145,6 @@
      "adaptiveCards": false
     },
     {
-     "name": "title",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Label shown above or on the element. On actions it's the button text.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "color",
-     "values": [
-      "accent",
-      "good",
-      "warning",
-      "attention",
-      "light",
-      "dark",
-      "standard",
-      "black"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Colour name, mapped to a Quasar colour.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
      "name": "style",
      "values": [
       "positive",
@@ -8122,7 +8154,16 @@
      "default": null,
      "type": "string",
      "description": "Visual style.",
-     "status": "undocumented",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "title",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Label shown above or on the element. On actions it's the button text.",
+     "status": "works",
      "adaptiveCards": false
     }
    ]
@@ -8135,6 +8176,24 @@
    "description": "When invoked this will replace the current entry in the history with the new route.",
    "attributes": [
     {
+     "name": "color",
+     "values": [
+      "accent",
+      "good",
+      "warning",
+      "attention",
+      "light",
+      "dark",
+      "standard",
+      "black"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Colour name, mapped to a Quasar colour.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "disableWhen",
      "values": [],
      "default": null,
@@ -8180,6 +8239,19 @@
      "adaptiveCards": false
     },
     {
+     "name": "style",
+     "values": [
+      "positive",
+      "primary",
+      "standard"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Visual style.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "title",
      "values": [],
      "default": null,
@@ -8187,7 +8259,16 @@
      "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "works",
      "adaptiveCards": false
-    },
+    }
+   ]
+  },
+  "Action.OpenUrl": {
+   "group": "Actions",
+   "origin": "Adaptive Cards",
+   "inSchema": true,
+   "hasBuilder": true,
+   "description": "When invoked, show the given url either by launching it in an external web browser or showing in-situ with embedded web browser.",
+   "attributes": [
     {
      "name": "color",
      "values": [
@@ -8203,31 +8284,9 @@
      "default": null,
      "type": "string",
      "description": "Colour name, mapped to a Quasar colour.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
-    {
-     "name": "style",
-     "values": [
-      "positive",
-      "primary",
-      "standard"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Visual style.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    }
-   ]
-  },
-  "Action.OpenUrl": {
-   "group": "Actions",
-   "origin": "Adaptive Cards",
-   "inSchema": true,
-   "hasBuilder": true,
-   "description": "When invoked, show the given url either by launching it in an external web browser or showing in-situ with embedded web browser.",
-   "attributes": [
     {
      "name": "disableWhen",
      "values": [],
@@ -8254,6 +8313,19 @@
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
      "status": "works",
      "adaptiveCards": false
+    },
+    {
+     "name": "style",
+     "values": [
+      "positive",
+      "primary",
+      "standard"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Visual style.",
+     "status": "works",
+     "adaptiveCards": true
     },
     {
      "name": "title",
@@ -8274,46 +8346,6 @@
      "adaptiveCards": true
     },
     {
-     "name": "color",
-     "values": [
-      "accent",
-      "good",
-      "warning",
-      "attention",
-      "light",
-      "dark",
-      "standard",
-      "black"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Colour name, mapped to a Quasar colour.",
-     "status": "undocumented",
-     "adaptiveCards": false
-    },
-    {
-     "name": "style",
-     "values": [
-      "positive",
-      "primary",
-      "standard"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Visual style.",
-     "status": "undocumented",
-     "adaptiveCards": true
-    },
-    {
-     "name": "iconUrl",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Optional icon to be shown on the action in conjunction with the title",
-     "status": "schemaOnly",
-     "adaptiveCards": true
-    },
-    {
      "name": "fallback",
      "values": [],
      "default": null,
@@ -8324,6 +8356,20 @@
      "decision": {
       "decision": "notSupported",
       "reason": "Tymly renders every card itself, so there is no host that might lack an element. An unknown element is a build error."
+     }
+    },
+    {
+     "name": "iconUrl",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "Icon on the button.",
+     "status": "adaptiveCardsOnly",
+     "adaptiveCards": true,
+     "decision": {
+      "decision": "add",
+      "story": 34933,
+      "reason": "As icon, a Material icon name, the same as other components, rather than an image URL."
      }
     },
     {
@@ -8526,9 +8572,9 @@
   "Action.CopyToClipboard": {
    "group": "Actions",
    "origin": "Cardscript",
-   "inSchema": false,
+   "inSchema": true,
    "hasBuilder": true,
-   "description": "",
+   "description": "Copies text to the clipboard.",
    "attributes": [
     {
      "name": "color",
@@ -8545,7 +8591,7 @@
      "default": null,
      "type": "string",
      "description": "Colour name, mapped to a Quasar colour.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8554,7 +8600,7 @@
      "default": null,
      "type": "string",
      "description": "Expression; the button is disabled while it's true, for example !data.agreed.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8563,7 +8609,7 @@
      "default": null,
      "type": "string",
      "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8572,7 +8618,7 @@
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8585,7 +8631,7 @@
      "default": null,
      "type": "string",
      "description": "Visual style.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8594,7 +8640,7 @@
      "default": null,
      "type": "string",
      "description": "Text to show or copy.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8603,7 +8649,7 @@
      "default": null,
      "type": "string",
      "description": "Label shown above or on the element. On actions it's the button text.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     }
    ]
@@ -8611,9 +8657,9 @@
   "Action.ApiLookup": {
    "group": "Actions",
    "origin": "Cardscript",
-   "inSchema": false,
+   "inSchema": true,
    "hasBuilder": true,
-   "description": "",
+   "description": "Runs a state machine and puts its result in the card data, without leaving the card.",
    "attributes": [
     {
      "name": "color",
@@ -8630,7 +8676,7 @@
      "default": null,
      "type": "string",
      "description": "Colour name, mapped to a Quasar colour.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8639,7 +8685,7 @@
      "default": null,
      "type": "string",
      "description": "Expression; the button is disabled while it's true, for example !data.agreed.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8648,7 +8694,7 @@
      "default": null,
      "type": "string",
      "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8657,7 +8703,7 @@
      "default": null,
      "type": "object",
      "description": "Input passed to the state machine. Values starting $. read card data.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8666,7 +8712,7 @@
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8675,7 +8721,7 @@
      "default": null,
      "type": "string",
      "description": "State machine to start.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8688,7 +8734,7 @@
      "default": null,
      "type": "string",
      "description": "Visual style.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8697,7 +8743,7 @@
      "default": null,
      "type": "string",
      "description": "Label shown above or on the element. On actions it's the button text.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     }
    ]
@@ -8705,9 +8751,9 @@
   "Action.PrintCard": {
    "group": "Actions",
    "origin": "Cardscript",
-   "inSchema": false,
+   "inSchema": true,
    "hasBuilder": true,
-   "description": "",
+   "description": "Prints the card.",
    "attributes": [
     {
      "name": "color",
@@ -8724,7 +8770,7 @@
      "default": null,
      "type": "string",
      "description": "Colour name, mapped to a Quasar colour.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8733,7 +8779,7 @@
      "default": null,
      "type": "string",
      "description": "Expression; the button is disabled while it's true, for example !data.agreed.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8742,7 +8788,7 @@
      "default": null,
      "type": "string",
      "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8751,7 +8797,7 @@
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8764,7 +8810,7 @@
      "default": null,
      "type": "string",
      "description": "Visual style.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8773,7 +8819,7 @@
      "default": null,
      "type": "string",
      "description": "Label shown above or on the element. On actions it's the button text.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     }
    ]
@@ -8781,9 +8827,9 @@
   "Action.NextTab": {
    "group": "Actions",
    "origin": "Cardscript",
-   "inSchema": false,
+   "inSchema": true,
    "hasBuilder": true,
-   "description": "",
+   "description": "Moves to the next tab in the TabSet.",
    "attributes": [
     {
      "name": "color",
@@ -8800,7 +8846,7 @@
      "default": null,
      "type": "string",
      "description": "Colour name, mapped to a Quasar colour.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8809,7 +8855,7 @@
      "default": null,
      "type": "string",
      "description": "Expression; the button is disabled while it's true, for example !data.agreed.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8818,7 +8864,7 @@
      "default": null,
      "type": "string",
      "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8827,7 +8873,7 @@
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8840,7 +8886,7 @@
      "default": null,
      "type": "string",
      "description": "Visual style.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8849,7 +8895,7 @@
      "default": null,
      "type": "string",
      "description": "Label shown above or on the element. On actions it's the button text.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     }
    ]
@@ -8857,9 +8903,9 @@
   "Action.PreviousTab": {
    "group": "Actions",
    "origin": "Cardscript",
-   "inSchema": false,
+   "inSchema": true,
    "hasBuilder": true,
-   "description": "",
+   "description": "Moves to the previous tab in the TabSet.",
    "attributes": [
     {
      "name": "color",
@@ -8876,7 +8922,7 @@
      "default": null,
      "type": "string",
      "description": "Colour name, mapped to a Quasar colour.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8885,7 +8931,7 @@
      "default": null,
      "type": "string",
      "description": "Expression; the button is disabled while it's true, for example !data.agreed.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8894,7 +8940,7 @@
      "default": null,
      "type": "string",
      "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8903,7 +8949,7 @@
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8916,7 +8962,7 @@
      "default": null,
      "type": "string",
      "description": "Visual style.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -8925,7 +8971,7 @@
      "default": null,
      "type": "string",
      "description": "Label shown above or on the element. On actions it's the button text.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     }
    ]

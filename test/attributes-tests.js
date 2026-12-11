@@ -24,7 +24,9 @@ describe('cardscript-attributes', function () {
     const builderDir = path.join(path.dirname(require.resolve('@wmfs/cardscript-to-quasar')), 'builders')
     const { reads } = require('../lib/probe')({ builderDir, examples: [require('../lib/data/examples.json')] })
     const inv = require('../lib/inventory')({ schema: require('@wmfs/cardscript-schema').schema, reads, builderDir })
-    expect(Object.keys(attributes.components)).to.include.members(Object.keys(inv))
+    // Types only in the examples (e.g. Input.Address once it moved to a plugin) are not components here
+    const components = Object.keys(inv).filter(t => inv[t].hasBuilder || inv[t].inSchema)
+    expect(Object.keys(attributes.components)).to.include.members(components)
   })
 
   it('puts components missing from GROUPS in a catch-all group', () => {

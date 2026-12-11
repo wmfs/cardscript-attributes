@@ -12,8 +12,8 @@
     "cardscript-check": "scripts/check.js"
   },
   "dependencies": {
-    "@wmfs/cardscript-schema": "1.42.0",
-    "@wmfs/cardscript-to-quasar": "1.275.0"
+    "@wmfs/cardscript-schema": "1.44.0",
+    "@wmfs/cardscript-to-quasar": "1.277.0"
   },
   "devDependencies": {
     "@semantic-release/changelog": "7.0.0",
