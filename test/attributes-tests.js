@@ -148,8 +148,8 @@ describe('cardscript-attributes', function () {
 
     it('finds elements with no description', () => {
       const s = cloneDeep(schema)
-      s.definitions.Icon.description = 'TODO description'
-      expect(check({ schema: s, mode: 'schema' }).problems).to.deep.include({ kind: 'noDescription', component: 'Icon', attribute: null })
+      s.definitions.TextBlock.description = 'TODO description'
+      expect(check({ schema: s, mode: 'schema' }).problems).to.deep.include({ kind: 'noDescription', component: 'TextBlock', attribute: null })
     })
   })
 
