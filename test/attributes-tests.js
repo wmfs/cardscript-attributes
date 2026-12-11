@@ -24,7 +24,9 @@ describe('cardscript-attributes', function () {
     const builderDir = path.join(path.dirname(require.resolve('@wmfs/cardscript-to-quasar')), 'builders')
     const { reads } = require('../lib/probe')({ builderDir, examples: [require('../lib/data/examples.json')] })
     const inv = require('../lib/inventory')({ schema: require('@wmfs/cardscript-schema').schema, reads, builderDir })
-    expect(Object.keys(attributes.components)).to.include.members(Object.keys(inv))
+    // Types only in the examples (e.g. Input.Address once it moved to a plugin) are not components here
+    const components = Object.keys(inv).filter(t => inv[t].hasBuilder || inv[t].inSchema)
+    expect(Object.keys(attributes.components)).to.include.members(components)
   })
 
   it('puts components missing from GROUPS in a catch-all group', () => {
@@ -96,6 +98,40 @@ describe('cardscript-attributes', function () {
       expect(md).to.include('## Adaptive Cards 1.6 decisions')
       expect(md).to.include('| `fallback` |  |  | Adaptive Cards only: Not supported |')
       expect(md).to.include('**Adaptive Cards decision:** To add ([sc-34759](https://app.shortcut.com/wmfs/story/34759))')
+    })
+  })
+
+  describe('plugins', () => {
+    const { registerPlugin, unregisterPlugin } = require('@wmfs/cardscript-schema')
+    const widget = {
+      name: 'test-widget-plugin',
+      elements: {
+        'Test.Widget': {
+          schema: {
+            type: 'object',
+            description: 'A test widget.',
+            properties: { type: { type: 'string', enum: ['Test.Widget'] }, size: { type: 'number', description: 'How big.' } },
+            required: ['type']
+          },
+          builder: (definition, options, { ComponentBuilder }) => {
+            const b = new ComponentBuilder(definition)
+            b.addTag('test-widget').addAttribute('size', definition.size).addAttribute('colour', definition.colour)
+            return b.compile()
+          }
+        }
+      }
+    }
+    before(() => registerPlugin(widget))
+    after(() => unregisterPlugin(widget.name))
+
+    it('documents registered plugin elements, with the plugin name', () => {
+      const c = generate().attributes.components['Test.Widget']
+      expect(c.plugin).to.equal('test-widget-plugin')
+      expect(c.attributes.find(r => r.name === 'size').status).to.equal('works')
+    })
+
+    it('checks plugin elements against their own schema', () => {
+      expect(check().problems).to.deep.include({ kind: 'notInSchema', component: 'Test.Widget', attribute: 'colour' })
     })
   })
 

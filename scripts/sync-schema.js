@@ -95,6 +95,7 @@ function elementDefinition (t, c) {
 }
 
 for (const [t, c] of Object.entries(attributes.components)) {
+  if (c.plugin) continue // a plugin element's schema lives in the plugin package
   for (const row of c.attributes) {
     const segments = row.name.split('.')
     const leaf = segments.pop()
