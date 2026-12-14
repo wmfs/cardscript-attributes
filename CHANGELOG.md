@@ -1,3 +1,9 @@
+## [1.5.0](https://github.com/wmfs/cardscript-attributes/compare/v1.4.0...v1.5.0) (2026-12-14)
+
+### New Feature(s) :rocket:
+
+* [sc-34749] Map colour names to design tokens on all components ([#6](https://github.com/wmfs/cardscript-attributes/issues/6)) ([572177f](https://github.com/wmfs/cardscript-attributes/commit/572177f563f0610832b61faef77e7b7981218e04))
+
 ## [1.4.0](https://github.com/wmfs/cardscript-attributes/compare/v1.3.0...v1.4.0) (2026-12-11)
 
 ### New Feature(s) :rocket:
