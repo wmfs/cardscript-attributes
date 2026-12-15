@@ -1,3 +1,9 @@
+## [1.7.0](https://github.com/wmfs/cardscript-attributes/compare/v1.6.0...v1.7.0) (2026-12-15)
+
+### New Feature(s) :rocket:
+
+* [sc-34877] Shared input style, validation messages and error summary for all inputs ([#7](https://github.com/wmfs/cardscript-attributes/issues/7)) ([d5791ae](https://github.com/wmfs/cardscript-attributes/commit/d5791aee03e0133be1a4059afc588f26176ed153))
+
 ## [1.6.0](https://github.com/wmfs/cardscript-attributes/compare/v1.5.0...v1.6.0) (2026-12-15)
 
 ### Build system dependencies :hammer:
