@@ -5322,7 +5322,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Description of the input desired. Displayed when no text has been input.",
+     "description": "Avoid: it disappears as soon as the user types, and is hard to read. Put guidance in subtitle instead.",
      "status": "works",
      "adaptiveCards": true
     },
@@ -5405,6 +5405,20 @@
      "description": "The initial value for this field.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "width",
+     "values": [
+      "postcode",
+      "10",
+      "20",
+      "full"
+     ],
+     "default": "full",
+     "type": "string",
+     "description": "How wide the input box is. Match it to the answer: postcode for a postcode, 10 or 20 for about that many characters, full for the width of the card.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "fallback",
@@ -5544,7 +5558,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Description of the input desired. Displayed when no selection has been made.",
+     "description": "Avoid: it disappears as soon as the user types, and is hard to read. Put guidance in subtitle instead.",
      "status": "works",
      "adaptiveCards": true
     },
@@ -5636,6 +5650,20 @@
      "description": "Initial value for this field.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "width",
+     "values": [
+      "postcode",
+      "10",
+      "20",
+      "full"
+     ],
+     "default": "full",
+     "type": "string",
+     "description": "How wide the input box is. Match it to the answer: postcode for a postcode, 10 or 20 for about that many characters, full for the width of the card.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "fallback",
@@ -5766,7 +5794,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Hint shown in the empty field.",
+     "description": "Avoid: it disappears as soon as the user types, and is hard to read. Put guidance in subtitle instead.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5838,6 +5866,20 @@
      "default": null,
      "type": "object",
      "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "width",
+     "values": [
+      "postcode",
+      "10",
+      "20",
+      "full"
+     ],
+     "default": "full",
+     "type": "string",
+     "description": "How wide the input box is. Match it to the answer: postcode for a postcode, 10 or 20 for about that many characters, full for the width of the card.",
      "status": "works",
      "adaptiveCards": false
     }
@@ -5930,7 +5972,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Hint shown in the empty field.",
+     "description": "Avoid: it disappears as soon as the user types, and is hard to read. Put guidance in subtitle instead.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6002,6 +6044,20 @@
      "default": null,
      "type": "object",
      "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "width",
+     "values": [
+      "postcode",
+      "10",
+      "20",
+      "full"
+     ],
+     "default": "full",
+     "type": "string",
+     "description": "How wide the input box is. Match it to the answer: postcode for a postcode, 10 or 20 for about that many characters, full for the width of the card.",
      "status": "works",
      "adaptiveCards": false
     }
@@ -6082,7 +6138,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Hint shown in the empty field.",
+     "description": "Avoid: it disappears as soon as the user types, and is hard to read. Put guidance in subtitle instead.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6154,6 +6210,20 @@
      "default": null,
      "type": "object",
      "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "width",
+     "values": [
+      "postcode",
+      "10",
+      "20",
+      "full"
+     ],
+     "default": "full",
+     "type": "string",
+     "description": "How wide the input box is. Match it to the answer: postcode for a postcode, 10 or 20 for about that many characters, full for the width of the card.",
      "status": "works",
      "adaptiveCards": false
     }

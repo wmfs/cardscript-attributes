@@ -7404,8 +7404,8 @@
          {
           "id": "galleryChoiceExpanded",
           "type": "Input.ChoiceSet",
-          "title": "expanded: true (radios)",
-          "expanded": true,
+          "title": "style: 'expanded' (radios)",
+          "style": "expanded",
           "choices": [
            {
             "title": "Yes",
@@ -7424,8 +7424,7 @@
          {
           "id": "galleryChoiceMulti",
           "type": "Input.ChoiceSet",
-          "title": "expanded + isMultiSelect (checkboxes)",
-          "expanded": true,
+          "title": "isMultiSelect (checkboxes)",
           "isMultiSelect": true,
           "choices": [
            {
