@@ -1,3 +1,9 @@
+## [1.6.0](https://github.com/wmfs/cardscript-attributes/compare/v1.5.0...v1.6.0) (2026-12-15)
+
+### Build system dependencies :hammer:
+
+* **deps:** update cardscript-schema and cardscript-to-quasar, regenerate attribute reference ([456aaff](https://github.com/wmfs/cardscript-attributes/commit/456aaff7d67cc4297594f1b80f177c43fce845c4))
+
 ## [1.5.0](https://github.com/wmfs/cardscript-attributes/compare/v1.4.0...v1.5.0) (2026-12-14)
 
 ### New Feature(s) :rocket:
