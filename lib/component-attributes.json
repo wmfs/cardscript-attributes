@@ -461,6 +461,23 @@
      "adaptiveCards": false
     },
     {
+     "name": "spacing",
+     "values": [
+      "none",
+      "small",
+      "default",
+      "medium",
+      "large",
+      "extraLarge",
+      "padding"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Space above and below the tag. When not set, the tag has even space all round.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "style",
      "values": [
       "badge"
@@ -489,8 +506,8 @@
      ],
      "default": null,
      "type": "string",
-     "description": "Space above: none, small or medium.",
-     "status": "works",
+     "description": "Retired: use spacing.",
+     "status": "schemaOnly",
      "adaptiveCards": false
     }
    ]
