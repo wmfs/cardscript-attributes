@@ -5371,6 +5371,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "tag",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "A status tag beside the input's label, e.g. \"Missing risk factor\". Takes the same attributes as a Chip, apart from type and spacing.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "title",
      "values": [],
      "default": null,
@@ -5616,6 +5625,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "tag",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "A status tag beside the input's label, e.g. \"Missing risk factor\". Takes the same attributes as a Chip, apart from type and spacing.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "title",
      "values": [],
      "default": null,
@@ -5843,6 +5861,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "tag",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "A status tag beside the input's label, e.g. \"Missing risk factor\". Takes the same attributes as a Chip, apart from type and spacing.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "title",
      "values": [],
      "default": null,
@@ -6021,6 +6048,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "tag",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "A status tag beside the input's label, e.g. \"Missing risk factor\". Takes the same attributes as a Chip, apart from type and spacing.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "title",
      "values": [],
      "default": null,
@@ -6187,6 +6223,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "tag",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "A status tag beside the input's label, e.g. \"Missing risk factor\". Takes the same attributes as a Chip, apart from type and spacing.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "title",
      "values": [],
      "default": null,
@@ -6340,6 +6385,15 @@
      "default": null,
      "type": "string or array",
      "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tag",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "A status tag beside the input's label, e.g. \"Missing risk factor\". Takes the same attributes as a Chip, apart from type and spacing.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6563,6 +6617,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "tag",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "A status tag beside the input's label, e.g. \"Missing risk factor\". Takes the same attributes as a Chip, apart from type and spacing.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "title",
      "values": [],
      "default": null,
@@ -6675,6 +6738,15 @@
      "default": null,
      "type": "string or array",
      "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tag",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "A status tag beside the input's label, e.g. \"Missing risk factor\". Takes the same attributes as a Chip, apart from type and spacing.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -7304,6 +7376,15 @@
      "default": null,
      "type": "string or array",
      "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tag",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "A status tag beside the input's label, e.g. \"Missing risk factor\". Takes the same attributes as a Chip, apart from type and spacing.",
      "status": "works",
      "adaptiveCards": false
     },
