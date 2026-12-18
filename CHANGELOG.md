@@ -1,3 +1,9 @@
+## [1.7.1](https://github.com/wmfs/cardscript-attributes/compare/v1.7.0...v1.7.1) (2026-12-18)
+
+### Bug Fix(es) :bug:
+
+* [sc-35369] update cardscript-schema and cardscript-to-quasar, so plugins with summaryFields pass cardscript-check ([#8](https://github.com/wmfs/cardscript-attributes/issues/8)) ([805aaa0](https://github.com/wmfs/cardscript-attributes/commit/805aaa029273630b5d8d41296ca5ad8097d3bcdb))
+
 ## [1.7.0](https://github.com/wmfs/cardscript-attributes/compare/v1.6.0...v1.7.0) (2026-12-15)
 
 ### New Feature(s) :rocket:
