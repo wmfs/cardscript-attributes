@@ -54,7 +54,7 @@
     "choices.data": { "decision": "covered", "by": "Input.ChoiceSet.choicesPath and Input.ApiLookup", "reason": "choicesPath reads options from card data; Input.ApiLookup searches a state machine." },
     "TextBlock.style": { "decision": "add", "story": 34753, "reason": "style heading, as a real heading role for screen readers." },
     "ColumnSet.style": { "decision": "covered", "by": "Container.color", "reason": "Put the columns in a Container with a colour." },
-    "Input.Text.style": { "decision": "covered", "by": "Input.Email and Input.TelephoneNumber", "reason": "Separate inputs for email and telephone. URL and password inputs are not needed." },
+    "Input.Text.style": { "decision": "add", "story": 34883, "reason": "text, tel or email: sets the keyboard and the format check. Replaces Input.Email and Input.TelephoneNumber. URL and password inputs are not needed." },
     "Input.Time.min": { "decision": "add", "story": 24678, "reason": "Earliest time, including now. The builder has it commented out." },
     "Input.Time.max": { "decision": "add", "story": 24678, "reason": "Latest time, including now. The builder has it commented out." }
   }
