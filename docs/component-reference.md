@@ -65,7 +65,7 @@ _Cardscript._ A status tag: short text, with an optional icon, on a tint of its 
 
 | Attribute | Allowed values | Default | Status | What it does |
 |---|---|---|---|---|
-| `colour` | brand, ok, warn, danger, info, grey, live, link, accent, good, warning, attention, light, standard, dark, black |  | Works | Colour name: a design token (brand, ok, warn, danger, info, grey, live, link). The Adaptive Cards names (accent, good, warning, attention, light, standard, dark, black) still work. Grey when not set. |
+| `color` | brand, ok, warn, danger, info, grey, live, link, accent, good, warning, attention, light, standard, dark, black |  | Works | Colour name: a design token (brand, ok, warn, danger, info, grey, live, link). The Adaptive Cards names (accent, good, warning, attention, light, standard, dark, black) still work. Grey when not set. |
 | `icon` | string |  | Works | Material icon name, for example home. |
 | `showWhen` | string |  | Works | Expression; the element shows only when it's true, for example data.count > 0. |
 | `spacing` | none, small, default, medium, large, extraLarge, padding |  | Works | Space above and below the tag. When not set, the tag has even space all round. |
@@ -80,7 +80,7 @@ _Cardscript._ Several tags in one row, wrapping onto the next line when there is
 | `showWhen` | string |  | Works | Expression; the element shows only when it's true, for example data.count > 0. |
 | `spacing` | none, small, default, medium, large, extraLarge, padding |  | Works | Space above and below the group. |
 | `tags` | array |  | Works | The tags, in order. Each takes the same attributes as a Tag, apart from type and spacing. |
-| `tags[].colour` | brand, ok, warn, danger, info, grey, live, link, accent, good, warning, attention, light, standard, dark, black |  | Works |  |
+| `tags[].color` | brand, ok, warn, danger, info, grey, live, link, accent, good, warning, attention, light, standard, dark, black |  | Works | Colour name, mapped to a Quasar colour. |
 | `tags[].icon` | string |  | Works | Material icon name, for example home. |
 | `tags[].showWhen` | string |  | Works | Expression; the element shows only when it's true, for example data.count > 0. |
 | `tags[].text` | string |  | Works | Text to show or copy. |

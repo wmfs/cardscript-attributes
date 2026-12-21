@@ -723,7 +723,7 @@
         "body": [
          {
           "type": "TextBlock",
-          "text": "colour, each design tone",
+          "text": "color, each design tone",
           "size": "small",
           "weight": "bolder",
           "spacing": "medium"
@@ -733,35 +733,35 @@
           "tags": [
            {
             "text": "brand",
-            "colour": "brand"
+            "color": "brand"
            },
            {
             "text": "ok",
-            "colour": "ok"
+            "color": "ok"
            },
            {
             "text": "warn",
-            "colour": "warn"
+            "color": "warn"
            },
            {
             "text": "danger",
-            "colour": "danger"
+            "color": "danger"
            },
            {
             "text": "info",
-            "colour": "info"
+            "color": "info"
            },
            {
             "text": "grey",
-            "colour": "grey"
+            "color": "grey"
            },
            {
             "text": "live",
-            "colour": "live"
+            "color": "live"
            },
            {
             "text": "link",
-            "colour": "link"
+            "color": "link"
            }
           ]
          },
@@ -783,12 +783,12 @@
           "type": "Tag",
           "text": "With icon",
           "icon": "warning",
-          "colour": "warn"
+          "color": "warn"
          },
          {
           "type": "Tag",
           "text": "spacing: none",
-          "colour": "brand",
+          "color": "brand",
           "spacing": "none"
          },
          {
@@ -804,89 +804,89 @@
            },
            {
             "type": "TextBlock",
-            "text": "<b>colour</b>: every value",
+            "text": "<b>color</b>: every value",
             "size": "small",
             "spacing": "medium"
            },
            {
             "type": "Tag",
-            "text": "colour: brand",
-            "colour": "brand"
+            "text": "color: brand",
+            "color": "brand"
            },
            {
             "type": "Tag",
-            "text": "colour: ok",
-            "colour": "ok"
+            "text": "color: ok",
+            "color": "ok"
            },
            {
             "type": "Tag",
-            "text": "colour: warn",
-            "colour": "warn"
+            "text": "color: warn",
+            "color": "warn"
            },
            {
             "type": "Tag",
-            "text": "colour: danger",
-            "colour": "danger"
+            "text": "color: danger",
+            "color": "danger"
            },
            {
             "type": "Tag",
-            "text": "colour: info",
-            "colour": "info"
+            "text": "color: info",
+            "color": "info"
            },
            {
             "type": "Tag",
-            "text": "colour: grey",
-            "colour": "grey"
+            "text": "color: grey",
+            "color": "grey"
            },
            {
             "type": "Tag",
-            "text": "colour: live",
-            "colour": "live"
+            "text": "color: live",
+            "color": "live"
            },
            {
             "type": "Tag",
-            "text": "colour: link",
-            "colour": "link"
+            "text": "color: link",
+            "color": "link"
            },
            {
             "type": "Tag",
-            "text": "colour: accent",
-            "colour": "accent"
+            "text": "color: accent",
+            "color": "accent"
            },
            {
             "type": "Tag",
-            "text": "colour: good",
-            "colour": "good"
+            "text": "color: good",
+            "color": "good"
            },
            {
             "type": "Tag",
-            "text": "colour: warning",
-            "colour": "warning"
+            "text": "color: warning",
+            "color": "warning"
            },
            {
             "type": "Tag",
-            "text": "colour: attention",
-            "colour": "attention"
+            "text": "color: attention",
+            "color": "attention"
            },
            {
             "type": "Tag",
-            "text": "colour: light",
-            "colour": "light"
+            "text": "color: light",
+            "color": "light"
            },
            {
             "type": "Tag",
-            "text": "colour: standard",
-            "colour": "standard"
+            "text": "color: standard",
+            "color": "standard"
            },
            {
             "type": "Tag",
-            "text": "colour: dark",
-            "colour": "dark"
+            "text": "color: dark",
+            "color": "dark"
            },
            {
             "type": "Tag",
-            "text": "colour: black",
-            "colour": "black"
+            "text": "color: black",
+            "color": "black"
            }
           ]
          },
@@ -974,16 +974,16 @@
           "tags": [
            {
             "text": "Open",
-            "colour": "ok"
+            "color": "ok"
            },
            {
             "text": "Overdue",
-            "colour": "danger",
+            "color": "danger",
             "icon": "warning"
            },
            {
             "text": "High risk",
-            "colour": "warn"
+            "color": "warn"
            }
           ]
          },
@@ -1002,7 +1002,7 @@
            },
            {
             "text": "Shown when data.foods has items",
-            "colour": "info",
+            "color": "info",
             "showWhen": "data.foods.length"
            }
           ]
@@ -6441,7 +6441,7 @@
               "type": "Tag",
               "spacing": "none",
               "text": "{{ item.completed ? 'Complete' : 'Open' }}",
-              "colour": "grey"
+              "color": "grey"
              },
              {
               "type": "TextBlock",

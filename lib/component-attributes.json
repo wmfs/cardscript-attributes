@@ -417,7 +417,7 @@
    "description": "A status tag: short text, with an optional icon, on a tint of its colour.",
    "attributes": [
     {
-     "name": "colour",
+     "name": "color",
      "values": [
       "brand",
       "ok",
@@ -531,7 +531,7 @@
      "adaptiveCards": false
     },
     {
-     "name": "tags[].colour",
+     "name": "tags[].color",
      "values": [
       "brand",
       "ok",
@@ -551,8 +551,8 @@
       "black"
      ],
      "default": null,
-     "type": "",
-     "description": "",
+     "type": "string",
+     "description": "Colour name, mapped to a Quasar colour.",
      "status": "works",
      "adaptiveCards": false
     },
