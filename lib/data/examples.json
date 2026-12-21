@@ -2,15 +2,11 @@
  "templateMeta": {
   "name": "component-gallery",
   "title": "Cardscript component gallery",
+  "subtitle": "Every component, its options, and how to improve it",
   "category": "cardscript"
  },
  "type": "AdaptiveCard",
  "body": [
-  {
-   "type": "Jumbotron",
-   "title": "Cardscript component gallery",
-   "subtitle": "Every component, its options, and how to improve it"
-  },
   {
    "type": "TextBlock",
    "text": "Each section below shows one component with its main options. Under every demo, a grey box lists the attributes it supports and how to extend or improve it to match the Tymly design system. Sample data comes from cardscript_getComponentGalleryData.",
@@ -102,51 +98,58 @@
          },
          {
           "type": "TextBlock",
-          "text": "color: accent",
-          "color": "accent",
+          "text": "color: brand",
+          "color": "brand",
           "spacing": "none"
          },
          {
           "type": "TextBlock",
-          "text": "color: good",
-          "color": "good",
+          "text": "color: ok",
+          "color": "ok",
           "spacing": "none"
          },
          {
           "type": "TextBlock",
-          "text": "color: warning",
-          "color": "warning",
+          "text": "color: warn",
+          "color": "warn",
           "spacing": "none"
          },
          {
           "type": "TextBlock",
-          "text": "color: attention",
-          "color": "attention",
+          "text": "color: danger",
+          "color": "danger",
           "spacing": "none"
          },
          {
           "type": "TextBlock",
-          "text": "color: light",
-          "color": "light",
+          "text": "color: info",
+          "color": "info",
           "spacing": "none"
          },
          {
           "type": "TextBlock",
-          "text": "color: dark",
-          "color": "dark",
+          "text": "color: grey",
+          "color": "grey",
           "spacing": "none"
          },
          {
           "type": "TextBlock",
-          "text": "color: standard",
-          "color": "standard",
+          "text": "color: live",
+          "color": "live",
           "spacing": "none"
          },
          {
           "type": "TextBlock",
-          "text": "color: black",
-          "color": "black",
+          "text": "color: link",
+          "color": "link",
           "spacing": "none"
+         },
+         {
+          "type": "TextBlock",
+          "text": "The Adaptive Cards names still work: accent = brand, good = ok, warning = warn, attention = danger, light and standard = grey, dark and black = body text colour.",
+          "size": "small",
+          "isSubtle": true,
+          "spacing": "small"
          },
          {
           "type": "TextBlock",
@@ -297,6 +300,102 @@
            },
            {
             "type": "TextBlock",
+            "text": "color: brand",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "TextBlock",
+            "text": "Sample text",
+            "color": "brand"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: ok",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "TextBlock",
+            "text": "Sample text",
+            "color": "ok"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: warn",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "TextBlock",
+            "text": "Sample text",
+            "color": "warn"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: danger",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "TextBlock",
+            "text": "Sample text",
+            "color": "danger"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: info",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "TextBlock",
+            "text": "Sample text",
+            "color": "info"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: grey",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "TextBlock",
+            "text": "Sample text",
+            "color": "grey"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: live",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "TextBlock",
+            "text": "Sample text",
+            "color": "live"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: link",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "TextBlock",
+            "text": "Sample text",
+            "color": "link"
+           },
+           {
+            "type": "TextBlock",
             "text": "color: accent",
             "size": "small",
             "isSubtle": true,
@@ -357,18 +456,6 @@
            },
            {
             "type": "TextBlock",
-            "text": "color: dark",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "TextBlock",
-            "text": "Sample text",
-            "color": "dark"
-           },
-           {
-            "type": "TextBlock",
             "text": "color: standard",
             "size": "small",
             "isSubtle": true,
@@ -378,6 +465,18 @@
             "type": "TextBlock",
             "text": "Sample text",
             "color": "standard"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: dark",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "TextBlock",
+            "text": "Sample text",
+            "color": "dark"
            },
            {
             "type": "TextBlock",
@@ -545,7 +644,7 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
@@ -556,7 +655,7 @@
            },
            {
             "type": "TextBlock",
-            "text": "<b>How to extend or improve:</b> Sizes map to Quasar classes (text-h2 to text-caption) not to a type scale: map them to the design system styles (display, heading-m, body, small). Colour names are Adaptive Card names (accent, attention) mapped to Quasar colours: move to design tokens (link, danger, warn, ok). maxLines is accepted but not applied. HTML in text is unescaped, so never put user data in it without escaping. Add a 'role' (heading level h1-h3) so headings are real headings for screen readers.",
+            "text": "<b>How to extend or improve:</b> Sizes map to Quasar classes (text-h2 to text-caption) not to a type scale: map them to the design system styles (display, heading-m, body, small). maxLines is accepted but not applied. HTML in text is unescaped, so never put user data in it without escaping. Add a 'role' (heading level h1-h3) so headings are real headings for screen readers.",
             "size": "small",
             "spacing": "small"
            }
@@ -617,264 +716,80 @@
       },
       {
        "type": "Collapsible",
-       "title": "Chip",
-       "subtitle": "Small status labels, as chip or badge",
+       "title": "Tag",
+       "subtitle": "Small status labels",
        "card": {
         "type": "AdaptiveCard",
         "body": [
          {
           "type": "TextBlock",
-          "text": "style: chip (default), each color",
+          "text": "color, each design tone",
           "size": "small",
           "weight": "bolder",
           "spacing": "medium"
          },
          {
-          "type": "ColumnSet",
-          "spacing": "none",
-          "columns": [
+          "type": "TagGroup",
+          "tags": [
            {
-            "type": "Column",
-            "width": "auto",
-            "spacing": "none",
-            "items": [
-             {
-              "type": "Chip",
-              "text": "accent",
-              "color": "accent"
-             }
-            ]
+            "text": "brand",
+            "color": "brand"
            },
            {
-            "type": "Column",
-            "width": "auto",
-            "spacing": "none",
-            "items": [
-             {
-              "type": "Chip",
-              "text": "good",
-              "color": "good"
-             }
-            ]
+            "text": "ok",
+            "color": "ok"
            },
            {
-            "type": "Column",
-            "width": "auto",
-            "spacing": "none",
-            "items": [
-             {
-              "type": "Chip",
-              "text": "warning",
-              "color": "warning"
-             }
-            ]
+            "text": "warn",
+            "color": "warn"
            },
            {
-            "type": "Column",
-            "width": "auto",
-            "spacing": "none",
-            "items": [
-             {
-              "type": "Chip",
-              "text": "attention",
-              "color": "attention"
-             }
-            ]
+            "text": "danger",
+            "color": "danger"
            },
            {
-            "type": "Column",
-            "width": "auto",
-            "spacing": "none",
-            "items": [
-             {
-              "type": "Chip",
-              "text": "light",
-              "color": "light"
-             }
-            ]
+            "text": "info",
+            "color": "info"
            },
            {
-            "type": "Column",
-            "width": "auto",
-            "spacing": "none",
-            "items": [
-             {
-              "type": "Chip",
-              "text": "dark",
-              "color": "dark"
-             }
-            ]
+            "text": "grey",
+            "color": "grey"
            },
            {
-            "type": "Column",
-            "width": "auto",
-            "spacing": "none",
-            "items": [
-             {
-              "type": "Chip",
-              "text": "standard",
-              "color": "standard"
-             }
-            ]
+            "text": "live",
+            "color": "live"
            },
            {
-            "type": "Column",
-            "width": "auto",
-            "spacing": "none",
-            "items": [
-             {
-              "type": "Chip",
-              "text": "black",
-              "color": "black"
-             }
-            ]
+            "text": "link",
+            "color": "link"
            }
           ]
          },
          {
           "type": "TextBlock",
-          "text": "style: badge, each color",
+          "text": "The Adaptive Cards names still work: accent = brand, good = ok, warning = warn, attention = danger, light and standard = grey, dark and black = body text colour.",
           "size": "small",
-          "weight": "bolder",
-          "spacing": "medium"
-         },
-         {
-          "type": "ColumnSet",
-          "spacing": "none",
-          "columns": [
-           {
-            "type": "Column",
-            "width": "auto",
-            "spacing": "none",
-            "items": [
-             {
-              "type": "Chip",
-              "style": "badge",
-              "text": "accent",
-              "color": "accent",
-              "topSpacing": "small"
-             }
-            ]
-           },
-           {
-            "type": "Column",
-            "width": "auto",
-            "spacing": "none",
-            "items": [
-             {
-              "type": "Chip",
-              "style": "badge",
-              "text": "good",
-              "color": "good",
-              "topSpacing": "small"
-             }
-            ]
-           },
-           {
-            "type": "Column",
-            "width": "auto",
-            "spacing": "none",
-            "items": [
-             {
-              "type": "Chip",
-              "style": "badge",
-              "text": "warning",
-              "color": "warning",
-              "topSpacing": "small"
-             }
-            ]
-           },
-           {
-            "type": "Column",
-            "width": "auto",
-            "spacing": "none",
-            "items": [
-             {
-              "type": "Chip",
-              "style": "badge",
-              "text": "attention",
-              "color": "attention",
-              "topSpacing": "small"
-             }
-            ]
-           },
-           {
-            "type": "Column",
-            "width": "auto",
-            "spacing": "none",
-            "items": [
-             {
-              "type": "Chip",
-              "style": "badge",
-              "text": "light",
-              "color": "light",
-              "topSpacing": "small"
-             }
-            ]
-           },
-           {
-            "type": "Column",
-            "width": "auto",
-            "spacing": "none",
-            "items": [
-             {
-              "type": "Chip",
-              "style": "badge",
-              "text": "dark",
-              "color": "dark",
-              "topSpacing": "small"
-             }
-            ]
-           },
-           {
-            "type": "Column",
-            "width": "auto",
-            "spacing": "none",
-            "items": [
-             {
-              "type": "Chip",
-              "style": "badge",
-              "text": "standard",
-              "color": "standard",
-              "topSpacing": "small"
-             }
-            ]
-           },
-           {
-            "type": "Column",
-            "width": "auto",
-            "spacing": "none",
-            "items": [
-             {
-              "type": "Chip",
-              "style": "badge",
-              "text": "black",
-              "color": "black",
-              "topSpacing": "small"
-             }
-            ]
-           }
-          ]
+          "isSubtle": true,
+          "spacing": "small"
          },
          {
           "type": "TextBlock",
-          "text": "icon, topSpacing",
+          "text": "icon, spacing",
           "size": "small",
           "weight": "bolder",
           "spacing": "medium"
          },
          {
-          "type": "Chip",
+          "type": "Tag",
           "text": "With icon",
           "icon": "warning",
-          "color": "warning"
+          "color": "warn"
          },
          {
-          "type": "Chip",
-          "style": "badge",
-          "text": "topSpacing: none",
-          "color": "accent",
-          "topSpacing": "none"
+          "type": "Tag",
+          "text": "spacing: none",
+          "color": "brand",
+          "spacing": "none"
          },
          {
           "type": "Container",
@@ -894,97 +809,101 @@
             "spacing": "medium"
            },
            {
-            "type": "Chip",
+            "type": "Tag",
+            "text": "color: brand",
+            "color": "brand"
+           },
+           {
+            "type": "Tag",
+            "text": "color: ok",
+            "color": "ok"
+           },
+           {
+            "type": "Tag",
+            "text": "color: warn",
+            "color": "warn"
+           },
+           {
+            "type": "Tag",
+            "text": "color: danger",
+            "color": "danger"
+           },
+           {
+            "type": "Tag",
+            "text": "color: info",
+            "color": "info"
+           },
+           {
+            "type": "Tag",
+            "text": "color: grey",
+            "color": "grey"
+           },
+           {
+            "type": "Tag",
+            "text": "color: live",
+            "color": "live"
+           },
+           {
+            "type": "Tag",
+            "text": "color: link",
+            "color": "link"
+           },
+           {
+            "type": "Tag",
             "text": "color: accent",
             "color": "accent"
            },
            {
-            "type": "Chip",
+            "type": "Tag",
             "text": "color: good",
             "color": "good"
            },
            {
-            "type": "Chip",
+            "type": "Tag",
             "text": "color: warning",
             "color": "warning"
            },
            {
-            "type": "Chip",
+            "type": "Tag",
             "text": "color: attention",
             "color": "attention"
            },
            {
-            "type": "Chip",
+            "type": "Tag",
             "text": "color: light",
             "color": "light"
            },
            {
-            "type": "Chip",
-            "text": "color: dark",
-            "color": "dark"
-           },
-           {
-            "type": "Chip",
+            "type": "Tag",
             "text": "color: standard",
             "color": "standard"
            },
            {
-            "type": "Chip",
+            "type": "Tag",
+            "text": "color: dark",
+            "color": "dark"
+           },
+           {
+            "type": "Tag",
             "text": "color: black",
             "color": "black"
-           },
-           {
-            "type": "TextBlock",
-            "text": "<b>style</b>: every value",
-            "size": "small",
-            "spacing": "medium"
-           },
-           {
-            "type": "Chip",
-            "text": "style: badge",
-            "color": "accent",
-            "style": "badge"
-           },
-           {
-            "type": "TextBlock",
-            "text": "<b>topSpacing</b>: every value",
-            "size": "small",
-            "spacing": "medium"
-           },
-           {
-            "type": "Chip",
-            "text": "topSpacing: medium",
-            "color": "accent",
-            "topSpacing": "medium"
-           },
-           {
-            "type": "Chip",
-            "text": "topSpacing: none",
-            "color": "accent",
-            "topSpacing": "none"
-           },
-           {
-            "type": "Chip",
-            "text": "topSpacing: small",
-            "color": "accent",
-            "topSpacing": "small"
            }
           ]
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 6 of the 6 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 5 of the 5 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
            {
             "type": "TextBlock",
-            "text": "<b>How to extend or improve:</b> Chips render as Quasar chips with a tooltip repeating the text (noise for screen readers). Replace with one Tag component using design tones (live, danger, warn, ok, info, brand, grey) and pill shape. topSpacing should become the shared spacing scale. Chips in a row need a ColumnSet today: add an inline 'TagGroup' or allow several tags in one element.",
+            "text": "<b>How to extend or improve:</b> One status style: pill, bold, tint of the colour with same-hue dark text, grey when no colour is set. Never use colour alone to give meaning: the text says what the tag means. List, FactSet and MarkupTable badges still have their own builder: move them onto Tag.",
             "size": "small",
             "spacing": "small"
            }
@@ -992,14 +911,14 @@
          },
          {
           "type": "Collapsible",
-          "title": "All attributes: Chip",
-          "subtitle": "6 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "title": "All attributes: Tag",
+          "subtitle": "5 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
             {
              "type": "TextBlock",
-             "text": "A chip to display some text.",
+             "text": "A status tag: short text, with an optional icon, on a tint of its colour.",
              "size": "small",
              "isSubtle": true,
              "spacing": "none"
@@ -1007,7 +926,124 @@
             {
              "id": "gvAttrs2",
              "type": "MarkupTable",
-             "arrayPath": "data.attributes.Chip",
+             "arrayPath": "data.attributes.Tag",
+             "wrapCells": true,
+             "bordered": true,
+             "columns": [
+              {
+               "title": "Attribute",
+               "value": "<code>{{ item.name }}</code>"
+              },
+              {
+               "title": "Allowed values",
+               "value": "{{ item.valuesText }}"
+              },
+              {
+               "title": "Default",
+               "value": "{{ item.defaultText }}"
+              },
+              {
+               "title": "Status",
+               "value": "{{ item.statusText }}"
+              },
+              {
+               "title": "In gallery",
+               "value": "{{ item.shownText }}"
+              },
+              {
+               "title": "What it does",
+               "value": "{{ item.description }}"
+              }
+             ]
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "type": "Collapsible",
+       "title": "TagGroup",
+       "subtitle": "Several tags in one row",
+       "card": {
+        "type": "AdaptiveCard",
+        "body": [
+         {
+          "type": "TagGroup",
+          "tags": [
+           {
+            "text": "Open",
+            "color": "ok"
+           },
+           {
+            "text": "Overdue",
+            "color": "danger",
+            "icon": "warning"
+           },
+           {
+            "text": "High risk",
+            "color": "warn"
+           }
+          ]
+         },
+         {
+          "type": "TextBlock",
+          "text": "showWhen on a tag",
+          "size": "small",
+          "weight": "bolder",
+          "spacing": "medium"
+         },
+         {
+          "type": "TagGroup",
+          "tags": [
+           {
+            "text": "Always shown"
+           },
+           {
+            "text": "Shown when data.foods has items",
+            "color": "info",
+            "showWhen": "data.foods.length"
+           }
+          ]
+         },
+         {
+          "type": "Container",
+          "color": "grey",
+          "spacing": "medium",
+          "items": [
+           {
+            "type": "TextBlock",
+            "text": "<b>Coverage:</b> the demos above use 7 of the 7 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "size": "small",
+            "spacing": "none"
+           },
+           {
+            "type": "TextBlock",
+            "text": "<b>How to extend or improve:</b> The tags wrap onto the next line when there is no room, with the same gap across and down. No ColumnSet needed.",
+            "size": "small",
+            "spacing": "small"
+           }
+          ]
+         },
+         {
+          "type": "Collapsible",
+          "title": "All attributes: TagGroup",
+          "subtitle": "7 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "card": {
+           "type": "AdaptiveCard",
+           "body": [
+            {
+             "type": "TextBlock",
+             "text": "Several tags in one row, wrapping onto the next line when there is no room.",
+             "size": "small",
+             "isSubtle": true,
+             "spacing": "none"
+            },
+            {
+             "id": "gvAttrs3",
+             "type": "MarkupTable",
+             "arrayPath": "data.attributes.TagGroup",
              "wrapCells": true,
              "bordered": true,
              "columns": [
@@ -1051,6 +1087,13 @@
         "type": "AdaptiveCard",
         "body": [
          {
+          "type": "TextBlock",
+          "text": "color",
+          "size": "small",
+          "weight": "bolder",
+          "spacing": "medium"
+         },
+         {
           "type": "ColumnSet",
           "spacing": "none",
           "columns": [
@@ -1062,7 +1105,7 @@
              {
               "type": "Icon",
               "icon": "home",
-              "color": "accent"
+              "color": "brand"
              }
             ]
            },
@@ -1074,7 +1117,7 @@
              {
               "type": "Icon",
               "icon": "warning",
-              "color": "warning"
+              "color": "warn"
              }
             ]
            },
@@ -1086,7 +1129,7 @@
              {
               "type": "Icon",
               "icon": "error",
-              "color": "attention"
+              "color": "danger"
              }
             ]
            },
@@ -1098,7 +1141,7 @@
              {
               "type": "Icon",
               "icon": "check_circle",
-              "color": "good"
+              "color": "ok"
              }
             ]
            },
@@ -1110,11 +1153,113 @@
              {
               "type": "Icon",
               "icon": "info",
-              "color": "dark"
+              "color": "info"
              }
             ]
            }
           ]
+         },
+         {
+          "type": "TextBlock",
+          "text": "size",
+          "size": "small",
+          "weight": "bolder",
+          "spacing": "medium"
+         },
+         {
+          "type": "ColumnSet",
+          "spacing": "none",
+          "columns": [
+           {
+            "type": "Column",
+            "width": "auto",
+            "spacing": "none",
+            "items": [
+             {
+              "type": "Icon",
+              "icon": "home",
+              "color": "brand",
+              "size": "small"
+             },
+             {
+              "type": "TextBlock",
+              "text": "small",
+              "size": "small",
+              "spacing": "none"
+             }
+            ]
+           },
+           {
+            "type": "Column",
+            "width": "auto",
+            "spacing": "none",
+            "items": [
+             {
+              "type": "Icon",
+              "icon": "home",
+              "color": "brand",
+              "size": "default"
+             },
+             {
+              "type": "TextBlock",
+              "text": "default",
+              "size": "small",
+              "spacing": "none"
+             }
+            ]
+           },
+           {
+            "type": "Column",
+            "width": "auto",
+            "spacing": "none",
+            "items": [
+             {
+              "type": "Icon",
+              "icon": "home",
+              "color": "brand",
+              "size": "large"
+             },
+             {
+              "type": "TextBlock",
+              "text": "large",
+              "size": "small",
+              "spacing": "none"
+             }
+            ]
+           },
+           {
+            "type": "Column",
+            "width": "auto",
+            "spacing": "none",
+            "items": [
+             {
+              "type": "Icon",
+              "icon": "home",
+              "color": "brand",
+              "size": "extraLarge"
+             },
+             {
+              "type": "TextBlock",
+              "text": "extraLarge",
+              "size": "small",
+              "spacing": "none"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "TextBlock",
+          "text": "altText: read by screen readers",
+          "size": "small",
+          "weight": "bolder",
+          "spacing": "medium"
+         },
+         {
+          "type": "Icon",
+          "icon": "warning",
+          "color": "warn",
+          "altText": "Warning"
          },
          {
           "type": "Container",
@@ -1132,6 +1277,102 @@
             "text": "<b>color</b>: every value",
             "size": "small",
             "spacing": "medium"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: brand",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Icon",
+            "icon": "home",
+            "color": "brand"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: ok",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Icon",
+            "icon": "home",
+            "color": "ok"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: warn",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Icon",
+            "icon": "home",
+            "color": "warn"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: danger",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Icon",
+            "icon": "home",
+            "color": "danger"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: info",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Icon",
+            "icon": "home",
+            "color": "info"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: grey",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Icon",
+            "icon": "home",
+            "color": "grey"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: live",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Icon",
+            "icon": "home",
+            "color": "live"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: link",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Icon",
+            "icon": "home",
+            "color": "link"
            },
            {
             "type": "TextBlock",
@@ -1195,18 +1436,6 @@
            },
            {
             "type": "TextBlock",
-            "text": "color: dark",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "Icon",
-            "icon": "home",
-            "color": "dark"
-           },
-           {
-            "type": "TextBlock",
             "text": "color: standard",
             "size": "small",
             "isSubtle": true,
@@ -1219,6 +1448,18 @@
            },
            {
             "type": "TextBlock",
+            "text": "color: dark",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Icon",
+            "icon": "home",
+            "color": "dark"
+           },
+           {
+            "type": "TextBlock",
             "text": "color: black",
             "size": "small",
             "isSubtle": true,
@@ -1228,23 +1469,77 @@
             "type": "Icon",
             "icon": "home",
             "color": "black"
+           },
+           {
+            "type": "TextBlock",
+            "text": "<b>size</b>: every value",
+            "size": "small",
+            "spacing": "medium"
+           },
+           {
+            "type": "TextBlock",
+            "text": "size: small",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Icon",
+            "icon": "home",
+            "size": "small"
+           },
+           {
+            "type": "TextBlock",
+            "text": "size: default",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Icon",
+            "icon": "home",
+            "size": "default"
+           },
+           {
+            "type": "TextBlock",
+            "text": "size: large",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Icon",
+            "icon": "home",
+            "size": "large"
+           },
+           {
+            "type": "TextBlock",
+            "text": "size: extraLarge",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Icon",
+            "icon": "home",
+            "size": "extraLarge"
            }
           ]
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 4 of the 4 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 6 of the 6 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
            {
             "type": "TextBlock",
-            "text": "<b>How to extend or improve:</b> No size or label: add 'size' and 'altText' (aria-label), and decorative icons should be aria-hidden.",
+            "text": "<b>How to extend or improve:</b> Without altText an icon is decorative: hidden from screen readers, so its meaning has to be in the text beside it. Give altText when the icon is the only way the meaning is shown.",
             "size": "small",
             "spacing": "small"
            }
@@ -1253,19 +1548,19 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Icon",
-          "subtitle": "4 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "6 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
             {
              "type": "TextBlock",
-             "text": "Icon has no description in the schema.",
+             "text": "Shows a Material icon.",
              "size": "small",
              "isSubtle": true,
              "spacing": "none"
             },
             {
-             "id": "gvAttrs3",
+             "id": "gvAttrs4",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Icon",
              "wrapCells": true,
@@ -1325,12 +1620,12 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 1 of the 1 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 3 of the 4 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -1345,7 +1640,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Separator",
-          "subtitle": "1 working, 3 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "4 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -1357,7 +1652,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs4",
+             "id": "gvAttrs5",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Separator",
              "wrapCells": true,
@@ -1701,12 +1996,12 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 10 of the 11 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 13 of the 16 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -1721,7 +2016,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Image",
-          "subtitle": "10 working, 8 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "11 working, 7 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -1733,7 +2028,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs5",
+             "id": "gvAttrs6",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Image",
              "wrapCells": true,
@@ -1771,7 +2066,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: ImageSet",
-          "subtitle": "1 working, 9 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "5 working, 5 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -1783,7 +2078,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs6",
+             "id": "gvAttrs7",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.ImageSet",
              "wrapCells": true,
@@ -1889,7 +2184,7 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
@@ -1921,7 +2216,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs7",
+             "id": "gvAttrs8",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Jumbotron",
              "wrapCells": true,
@@ -2010,12 +2305,12 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 9 of the 15 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 9 of the 16 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -2030,7 +2325,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: FactSet",
-          "subtitle": "15 working, 5 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "16 working, 4 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -2042,7 +2337,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs8",
+             "id": "gvAttrs9",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.FactSet",
              "wrapCells": true,
@@ -2095,99 +2390,106 @@
         "body": [
          {
           "type": "Container",
-          "color": "accent",
+          "color": "brand",
           "spacing": "small",
           "items": [
            {
             "type": "TextBlock",
-            "text": "color: accent",
+            "text": "color: brand",
             "spacing": "none"
            }
           ]
          },
          {
           "type": "Container",
-          "color": "good",
+          "color": "ok",
           "spacing": "small",
           "items": [
            {
             "type": "TextBlock",
-            "text": "color: good",
+            "text": "color: ok",
             "spacing": "none"
            }
           ]
          },
          {
           "type": "Container",
-          "color": "warning",
+          "color": "warn",
           "spacing": "small",
           "items": [
            {
             "type": "TextBlock",
-            "text": "color: warning",
+            "text": "color: warn",
             "spacing": "none"
            }
           ]
          },
          {
           "type": "Container",
-          "color": "attention",
+          "color": "danger",
           "spacing": "small",
           "items": [
            {
             "type": "TextBlock",
-            "text": "color: attention",
+            "text": "color: danger",
             "spacing": "none"
            }
           ]
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "info",
           "spacing": "small",
           "items": [
            {
             "type": "TextBlock",
-            "text": "color: light",
+            "text": "color: info",
             "spacing": "none"
            }
           ]
          },
          {
           "type": "Container",
-          "color": "dark",
+          "color": "grey",
           "spacing": "small",
           "items": [
            {
             "type": "TextBlock",
-            "text": "color: dark",
+            "text": "color: grey",
             "spacing": "none"
            }
           ]
          },
          {
           "type": "Container",
-          "color": "standard",
+          "color": "live",
           "spacing": "small",
           "items": [
            {
             "type": "TextBlock",
-            "text": "color: standard",
+            "text": "color: live",
             "spacing": "none"
            }
           ]
          },
          {
           "type": "Container",
-          "color": "black",
+          "color": "link",
           "spacing": "small",
           "items": [
            {
             "type": "TextBlock",
-            "text": "color: black",
+            "text": "color: link",
             "spacing": "none"
            }
           ]
+         },
+         {
+          "type": "TextBlock",
+          "text": "The Adaptive Cards names still work: accent = brand, good = ok, warning = warn, attention = danger, light and standard = grey, dark and black = body text colour.",
+          "size": "small",
+          "isSubtle": true,
+          "spacing": "small"
          },
          {
           "type": "TextBlock",
@@ -2278,6 +2580,30 @@
            },
            {
             "type": "TextBlock",
+            "text": "<b>background</b>: every value",
+            "size": "small",
+            "spacing": "medium"
+           },
+           {
+            "type": "TextBlock",
+            "text": "background: none",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Container",
+            "items": [
+             {
+              "type": "TextBlock",
+              "text": "Container content",
+              "spacing": "none"
+             }
+            ],
+            "background": "none"
+           },
+           {
+            "type": "TextBlock",
             "text": "<b>color</b>: every value",
             "size": "small",
             "spacing": "medium"
@@ -2299,6 +2625,150 @@
              }
             ],
             "color": "default"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: brand",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Container",
+            "items": [
+             {
+              "type": "TextBlock",
+              "text": "Container content",
+              "spacing": "none"
+             }
+            ],
+            "color": "brand"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: ok",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Container",
+            "items": [
+             {
+              "type": "TextBlock",
+              "text": "Container content",
+              "spacing": "none"
+             }
+            ],
+            "color": "ok"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: warn",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Container",
+            "items": [
+             {
+              "type": "TextBlock",
+              "text": "Container content",
+              "spacing": "none"
+             }
+            ],
+            "color": "warn"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: danger",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Container",
+            "items": [
+             {
+              "type": "TextBlock",
+              "text": "Container content",
+              "spacing": "none"
+             }
+            ],
+            "color": "danger"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: info",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Container",
+            "items": [
+             {
+              "type": "TextBlock",
+              "text": "Container content",
+              "spacing": "none"
+             }
+            ],
+            "color": "info"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: grey",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Container",
+            "items": [
+             {
+              "type": "TextBlock",
+              "text": "Container content",
+              "spacing": "none"
+             }
+            ],
+            "color": "grey"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: live",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Container",
+            "items": [
+             {
+              "type": "TextBlock",
+              "text": "Container content",
+              "spacing": "none"
+             }
+            ],
+            "color": "live"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: link",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Container",
+            "items": [
+             {
+              "type": "TextBlock",
+              "text": "Container content",
+              "spacing": "none"
+             }
+            ],
+            "color": "link"
            },
            {
             "type": "TextBlock",
@@ -2392,24 +2862,6 @@
            },
            {
             "type": "TextBlock",
-            "text": "color: dark",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "Container",
-            "items": [
-             {
-              "type": "TextBlock",
-              "text": "Container content",
-              "spacing": "none"
-             }
-            ],
-            "color": "dark"
-           },
-           {
-            "type": "TextBlock",
             "text": "color: standard",
             "size": "small",
             "isSubtle": true,
@@ -2428,6 +2880,24 @@
            },
            {
             "type": "TextBlock",
+            "text": "color: dark",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Container",
+            "items": [
+             {
+              "type": "TextBlock",
+              "text": "Container content",
+              "spacing": "none"
+             }
+            ],
+            "color": "dark"
+           },
+           {
+            "type": "TextBlock",
             "text": "color: black",
             "size": "small",
             "isSubtle": true,
@@ -2443,6 +2913,30 @@
              }
             ],
             "color": "black"
+           },
+           {
+            "type": "TextBlock",
+            "text": "<b>padding</b>: every value",
+            "size": "small",
+            "spacing": "medium"
+           },
+           {
+            "type": "TextBlock",
+            "text": "padding: none",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Container",
+            "items": [
+             {
+              "type": "TextBlock",
+              "text": "Container content",
+              "spacing": "none"
+             }
+            ],
+            "padding": "none"
            },
            {
             "type": "TextBlock",
@@ -2485,54 +2979,6 @@
              }
             ],
             "style": "emphasis"
-           },
-           {
-            "type": "TextBlock",
-            "text": "<b>background</b>: every value",
-            "size": "small",
-            "spacing": "medium"
-           },
-           {
-            "type": "TextBlock",
-            "text": "background: none",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "Container",
-            "items": [
-             {
-              "type": "TextBlock",
-              "text": "Container content",
-              "spacing": "none"
-             }
-            ],
-            "background": "none"
-           },
-           {
-            "type": "TextBlock",
-            "text": "<b>padding</b>: every value",
-            "size": "small",
-            "spacing": "medium"
-           },
-           {
-            "type": "TextBlock",
-            "text": "padding: none",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "Container",
-            "items": [
-             {
-              "type": "TextBlock",
-              "text": "Container content",
-              "spacing": "none"
-             }
-            ],
-            "padding": "none"
            },
            {
             "type": "TextBlock",
@@ -2580,7 +3026,7 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
@@ -2612,7 +3058,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs9",
+             "id": "gvAttrs10",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Container",
              "wrapCells": true,
@@ -2673,7 +3119,7 @@
             "items": [
              {
               "type": "Container",
-              "color": "light",
+              "color": "grey",
               "spacing": "none",
               "items": [
                {
@@ -2691,7 +3137,7 @@
             "items": [
              {
               "type": "Container",
-              "color": "light",
+              "color": "grey",
               "spacing": "none",
               "items": [
                {
@@ -2709,7 +3155,7 @@
             "items": [
              {
               "type": "Container",
-              "color": "light",
+              "color": "grey",
               "spacing": "none",
               "items": [
                {
@@ -2758,12 +3204,12 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 10 of the 11 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 10 of the 12 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -2778,7 +3224,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: ColumnSet",
-          "subtitle": "4 working, 10 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "5 working, 9 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -2790,7 +3236,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs10",
+             "id": "gvAttrs11",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.ColumnSet",
              "wrapCells": true,
@@ -2840,7 +3286,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs11",
+             "id": "gvAttrs12",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Column",
              "wrapCells": true,
@@ -2904,7 +3350,7 @@
           "title": "With subtitle and badge",
           "subtitle": "subtitle text",
           "badge": "3",
-          "badgeColor": "attention",
+          "badgeColor": "danger",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -2947,6 +3393,190 @@
             "text": "<b>badgeColor</b>: every value",
             "size": "small",
             "spacing": "medium"
+           },
+           {
+            "type": "TextBlock",
+            "text": "badgeColor: brand",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Collapsible",
+            "title": "Collapsible",
+            "badge": "2",
+            "card": {
+             "type": "AdaptiveCard",
+             "body": [
+              {
+               "type": "TextBlock",
+               "text": "Content",
+               "spacing": "none"
+              }
+             ]
+            },
+            "badgeColor": "brand"
+           },
+           {
+            "type": "TextBlock",
+            "text": "badgeColor: ok",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Collapsible",
+            "title": "Collapsible",
+            "badge": "2",
+            "card": {
+             "type": "AdaptiveCard",
+             "body": [
+              {
+               "type": "TextBlock",
+               "text": "Content",
+               "spacing": "none"
+              }
+             ]
+            },
+            "badgeColor": "ok"
+           },
+           {
+            "type": "TextBlock",
+            "text": "badgeColor: warn",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Collapsible",
+            "title": "Collapsible",
+            "badge": "2",
+            "card": {
+             "type": "AdaptiveCard",
+             "body": [
+              {
+               "type": "TextBlock",
+               "text": "Content",
+               "spacing": "none"
+              }
+             ]
+            },
+            "badgeColor": "warn"
+           },
+           {
+            "type": "TextBlock",
+            "text": "badgeColor: danger",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Collapsible",
+            "title": "Collapsible",
+            "badge": "2",
+            "card": {
+             "type": "AdaptiveCard",
+             "body": [
+              {
+               "type": "TextBlock",
+               "text": "Content",
+               "spacing": "none"
+              }
+             ]
+            },
+            "badgeColor": "danger"
+           },
+           {
+            "type": "TextBlock",
+            "text": "badgeColor: info",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Collapsible",
+            "title": "Collapsible",
+            "badge": "2",
+            "card": {
+             "type": "AdaptiveCard",
+             "body": [
+              {
+               "type": "TextBlock",
+               "text": "Content",
+               "spacing": "none"
+              }
+             ]
+            },
+            "badgeColor": "info"
+           },
+           {
+            "type": "TextBlock",
+            "text": "badgeColor: grey",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Collapsible",
+            "title": "Collapsible",
+            "badge": "2",
+            "card": {
+             "type": "AdaptiveCard",
+             "body": [
+              {
+               "type": "TextBlock",
+               "text": "Content",
+               "spacing": "none"
+              }
+             ]
+            },
+            "badgeColor": "grey"
+           },
+           {
+            "type": "TextBlock",
+            "text": "badgeColor: live",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Collapsible",
+            "title": "Collapsible",
+            "badge": "2",
+            "card": {
+             "type": "AdaptiveCard",
+             "body": [
+              {
+               "type": "TextBlock",
+               "text": "Content",
+               "spacing": "none"
+              }
+             ]
+            },
+            "badgeColor": "live"
+           },
+           {
+            "type": "TextBlock",
+            "text": "badgeColor: link",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Collapsible",
+            "title": "Collapsible",
+            "badge": "2",
+            "card": {
+             "type": "AdaptiveCard",
+             "body": [
+              {
+               "type": "TextBlock",
+               "text": "Content",
+               "spacing": "none"
+              }
+             ]
+            },
+            "badgeColor": "link"
            },
            {
             "type": "TextBlock",
@@ -3065,29 +3695,6 @@
            },
            {
             "type": "TextBlock",
-            "text": "badgeColor: dark",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "Collapsible",
-            "title": "Collapsible",
-            "badge": "2",
-            "card": {
-             "type": "AdaptiveCard",
-             "body": [
-              {
-               "type": "TextBlock",
-               "text": "Content",
-               "spacing": "none"
-              }
-             ]
-            },
-            "badgeColor": "dark"
-           },
-           {
-            "type": "TextBlock",
             "text": "badgeColor: standard",
             "size": "small",
             "isSubtle": true,
@@ -3108,6 +3715,29 @@
              ]
             },
             "badgeColor": "standard"
+           },
+           {
+            "type": "TextBlock",
+            "text": "badgeColor: dark",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Collapsible",
+            "title": "Collapsible",
+            "badge": "2",
+            "card": {
+             "type": "AdaptiveCard",
+             "body": [
+              {
+               "type": "TextBlock",
+               "text": "Content",
+               "spacing": "none"
+              }
+             ]
+            },
+            "badgeColor": "dark"
            },
            {
             "type": "TextBlock",
@@ -3136,7 +3766,7 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
@@ -3168,7 +3798,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs12",
+             "id": "gvAttrs13",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Collapsible",
              "wrapCells": true,
@@ -3244,7 +3874,7 @@
             "type": "Tab",
             "title": "With alert badge",
             "badge": {
-             "color": "attention",
+             "color": "danger",
              "icon": "priority_high"
             },
             "items": [
@@ -3336,6 +3966,294 @@
            },
            {
             "type": "TextBlock",
+            "text": "color: brand",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "TabSet",
+            "id": "gvTabs14",
+            "tabs": [
+             {
+              "type": "Tab",
+              "title": "One",
+              "items": [
+               {
+                "type": "TextBlock",
+                "text": "One",
+                "spacing": "none"
+               }
+              ]
+             },
+             {
+              "type": "Tab",
+              "title": "Two",
+              "items": [
+               {
+                "type": "TextBlock",
+                "text": "Two",
+                "spacing": "none"
+               }
+              ]
+             }
+            ],
+            "color": "brand"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: ok",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "TabSet",
+            "id": "gvTabs15",
+            "tabs": [
+             {
+              "type": "Tab",
+              "title": "One",
+              "items": [
+               {
+                "type": "TextBlock",
+                "text": "One",
+                "spacing": "none"
+               }
+              ]
+             },
+             {
+              "type": "Tab",
+              "title": "Two",
+              "items": [
+               {
+                "type": "TextBlock",
+                "text": "Two",
+                "spacing": "none"
+               }
+              ]
+             }
+            ],
+            "color": "ok"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: warn",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "TabSet",
+            "id": "gvTabs16",
+            "tabs": [
+             {
+              "type": "Tab",
+              "title": "One",
+              "items": [
+               {
+                "type": "TextBlock",
+                "text": "One",
+                "spacing": "none"
+               }
+              ]
+             },
+             {
+              "type": "Tab",
+              "title": "Two",
+              "items": [
+               {
+                "type": "TextBlock",
+                "text": "Two",
+                "spacing": "none"
+               }
+              ]
+             }
+            ],
+            "color": "warn"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: danger",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "TabSet",
+            "id": "gvTabs17",
+            "tabs": [
+             {
+              "type": "Tab",
+              "title": "One",
+              "items": [
+               {
+                "type": "TextBlock",
+                "text": "One",
+                "spacing": "none"
+               }
+              ]
+             },
+             {
+              "type": "Tab",
+              "title": "Two",
+              "items": [
+               {
+                "type": "TextBlock",
+                "text": "Two",
+                "spacing": "none"
+               }
+              ]
+             }
+            ],
+            "color": "danger"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: info",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "TabSet",
+            "id": "gvTabs18",
+            "tabs": [
+             {
+              "type": "Tab",
+              "title": "One",
+              "items": [
+               {
+                "type": "TextBlock",
+                "text": "One",
+                "spacing": "none"
+               }
+              ]
+             },
+             {
+              "type": "Tab",
+              "title": "Two",
+              "items": [
+               {
+                "type": "TextBlock",
+                "text": "Two",
+                "spacing": "none"
+               }
+              ]
+             }
+            ],
+            "color": "info"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: grey",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "TabSet",
+            "id": "gvTabs19",
+            "tabs": [
+             {
+              "type": "Tab",
+              "title": "One",
+              "items": [
+               {
+                "type": "TextBlock",
+                "text": "One",
+                "spacing": "none"
+               }
+              ]
+             },
+             {
+              "type": "Tab",
+              "title": "Two",
+              "items": [
+               {
+                "type": "TextBlock",
+                "text": "Two",
+                "spacing": "none"
+               }
+              ]
+             }
+            ],
+            "color": "grey"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: live",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "TabSet",
+            "id": "gvTabs20",
+            "tabs": [
+             {
+              "type": "Tab",
+              "title": "One",
+              "items": [
+               {
+                "type": "TextBlock",
+                "text": "One",
+                "spacing": "none"
+               }
+              ]
+             },
+             {
+              "type": "Tab",
+              "title": "Two",
+              "items": [
+               {
+                "type": "TextBlock",
+                "text": "Two",
+                "spacing": "none"
+               }
+              ]
+             }
+            ],
+            "color": "live"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: link",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "TabSet",
+            "id": "gvTabs21",
+            "tabs": [
+             {
+              "type": "Tab",
+              "title": "One",
+              "items": [
+               {
+                "type": "TextBlock",
+                "text": "One",
+                "spacing": "none"
+               }
+              ]
+             },
+             {
+              "type": "Tab",
+              "title": "Two",
+              "items": [
+               {
+                "type": "TextBlock",
+                "text": "Two",
+                "spacing": "none"
+               }
+              ]
+             }
+            ],
+            "color": "link"
+           },
+           {
+            "type": "TextBlock",
             "text": "color: accent",
             "size": "small",
             "isSubtle": true,
@@ -3343,7 +4261,7 @@
            },
            {
             "type": "TabSet",
-            "id": "gvTabs13",
+            "id": "gvTabs22",
             "tabs": [
              {
               "type": "Tab",
@@ -3379,7 +4297,7 @@
            },
            {
             "type": "TabSet",
-            "id": "gvTabs14",
+            "id": "gvTabs23",
             "tabs": [
              {
               "type": "Tab",
@@ -3415,7 +4333,7 @@
            },
            {
             "type": "TabSet",
-            "id": "gvTabs15",
+            "id": "gvTabs24",
             "tabs": [
              {
               "type": "Tab",
@@ -3451,7 +4369,7 @@
            },
            {
             "type": "TabSet",
-            "id": "gvTabs16",
+            "id": "gvTabs25",
             "tabs": [
              {
               "type": "Tab",
@@ -3487,7 +4405,7 @@
            },
            {
             "type": "TabSet",
-            "id": "gvTabs17",
+            "id": "gvTabs26",
             "tabs": [
              {
               "type": "Tab",
@@ -3516,42 +4434,6 @@
            },
            {
             "type": "TextBlock",
-            "text": "color: dark",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "TabSet",
-            "id": "gvTabs18",
-            "tabs": [
-             {
-              "type": "Tab",
-              "title": "One",
-              "items": [
-               {
-                "type": "TextBlock",
-                "text": "One",
-                "spacing": "none"
-               }
-              ]
-             },
-             {
-              "type": "Tab",
-              "title": "Two",
-              "items": [
-               {
-                "type": "TextBlock",
-                "text": "Two",
-                "spacing": "none"
-               }
-              ]
-             }
-            ],
-            "color": "dark"
-           },
-           {
-            "type": "TextBlock",
             "text": "color: standard",
             "size": "small",
             "isSubtle": true,
@@ -3559,7 +4441,7 @@
            },
            {
             "type": "TabSet",
-            "id": "gvTabs19",
+            "id": "gvTabs27",
             "tabs": [
              {
               "type": "Tab",
@@ -3588,6 +4470,42 @@
            },
            {
             "type": "TextBlock",
+            "text": "color: dark",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "TabSet",
+            "id": "gvTabs28",
+            "tabs": [
+             {
+              "type": "Tab",
+              "title": "One",
+              "items": [
+               {
+                "type": "TextBlock",
+                "text": "One",
+                "spacing": "none"
+               }
+              ]
+             },
+             {
+              "type": "Tab",
+              "title": "Two",
+              "items": [
+               {
+                "type": "TextBlock",
+                "text": "Two",
+                "spacing": "none"
+               }
+              ]
+             }
+            ],
+            "color": "dark"
+           },
+           {
+            "type": "TextBlock",
             "text": "color: black",
             "size": "small",
             "isSubtle": true,
@@ -3595,7 +4513,7 @@
            },
            {
             "type": "TabSet",
-            "id": "gvTabs20",
+            "id": "gvTabs29",
             "tabs": [
              {
               "type": "Tab",
@@ -3637,7 +4555,7 @@
            },
            {
             "type": "TabSet",
-            "id": "gvTabs21",
+            "id": "gvTabs30",
             "tabs": [
              {
               "type": "Tab",
@@ -3668,12 +4586,12 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 9 of the 11 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 13 of the 15 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -3688,7 +4606,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: TabSet",
-          "subtitle": "7 working, 2 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "9 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -3700,7 +4618,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs22",
+             "id": "gvAttrs31",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.TabSet",
              "wrapCells": true,
@@ -3738,7 +4656,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Tab",
-          "subtitle": "4 working, 2 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "6 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -3750,7 +4668,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs23",
+             "id": "gvAttrs32",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Tab",
              "wrapCells": true,
@@ -3868,7 +4786,7 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
@@ -3894,13 +4812,13 @@
            "body": [
             {
              "type": "TextBlock",
-             "text": "Stepper has no description in the schema.",
+             "text": "A series of steps, shown one at a time.",
              "size": "small",
              "isSubtle": true,
              "spacing": "none"
             },
             {
-             "id": "gvAttrs24",
+             "id": "gvAttrs33",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Stepper",
              "wrapCells": true,
@@ -3944,13 +4862,13 @@
            "body": [
             {
              "type": "TextBlock",
-             "text": "Step has no description in the schema.",
+             "text": "One step in a Stepper, holding its own elements.",
              "size": "small",
              "isSubtle": true,
              "spacing": "none"
             },
             {
-             "id": "gvAttrs25",
+             "id": "gvAttrs34",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Step",
              "wrapCells": true,
@@ -4019,22 +4937,22 @@
            "label": "{{ item.name }}",
            "sublabel": [
             "{{ item.calories }} calories",
-            "Fat {{ item.fat }}g \u00b7 Carbs {{ item.carbs }}g"
+            "Fat {{ item.fat }}g · Carbs {{ item.carbs }}g"
            ],
            "stamp": "{{ item.calcium }} calcium",
            "badge": [
             {
              "text": "{{ item.iron }} iron",
-             "color": "accent"
+             "color": "brand"
             },
             {
              "text": "High fat",
-             "color": "warning",
+             "color": "warn",
              "showWhen": "item.fat > 10"
             },
             {
              "text": "Outline",
-             "color": "dark",
+             "color": "grey",
              "outline": true
             }
            ]
@@ -4055,18 +4973,18 @@
            "label": "{{ item.name }}",
            "sublabel": [
             "{{ item.calories }} calories",
-            "Fat {{ item.fat }}g \u00b7 Carbs {{ item.carbs }}g"
+            "Fat {{ item.fat }}g · Carbs {{ item.carbs }}g"
            ],
            "stamp": "{{ item.calcium }} calcium",
            "badgePosition": "top",
            "badge": [
             {
              "text": "Fire",
-             "color": "warning"
+             "color": "warn"
             },
             {
              "text": "{{ item.letter }}",
-             "color": "dark",
+             "color": "grey",
              "outline": true
             }
            ]
@@ -4142,6 +5060,46 @@
            },
            {
             "type": "TextBlock",
+            "text": "<b>listStyle</b>: every value",
+            "size": "small",
+            "spacing": "medium"
+           },
+           {
+            "type": "TextBlock",
+            "text": "listStyle: list",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "List",
+            "id": "gvList35",
+            "arrayPath": "data.foods",
+            "rowKey": "id",
+            "templates": {
+             "label": "{{ item.name }}"
+            },
+            "listStyle": "list"
+           },
+           {
+            "type": "TextBlock",
+            "text": "listStyle: card",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "List",
+            "id": "gvList36",
+            "arrayPath": "data.foods",
+            "rowKey": "id",
+            "templates": {
+             "label": "{{ item.name }}"
+            },
+            "listStyle": "card"
+           },
+           {
+            "type": "TextBlock",
             "text": "<b>selectionType</b>: every value",
             "size": "small",
             "spacing": "medium"
@@ -4155,7 +5113,7 @@
            },
            {
             "type": "List",
-            "id": "gvList26",
+            "id": "gvList37",
             "arrayPath": "data.foods",
             "rowKey": "id",
             "templates": {
@@ -4172,47 +5130,24 @@
            },
            {
             "type": "List",
-            "id": "gvList27",
+            "id": "gvList38",
             "arrayPath": "data.foods",
             "rowKey": "id",
             "templates": {
              "label": "{{ item.name }}"
             },
             "selectionType": "multi"
-           },
-           {
-            "type": "TextBlock",
-            "text": "<b>listStyle</b>: every value",
-            "size": "small",
-            "spacing": "medium"
-           },
-           {
-            "type": "TextBlock",
-            "text": "listStyle: list",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "List",
-            "id": "gvList28",
-            "arrayPath": "data.foods",
-            "rowKey": "id",
-            "templates": {
-             "label": "{{ item.name }}"
-            },
-            "listStyle": "list"
            }
           ]
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 22 of the 33 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 23 of the 35 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -4227,7 +5162,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: List",
-          "subtitle": "33 working, 2 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "35 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -4239,7 +5174,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs29",
+             "id": "gvAttrs39",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.List",
              "wrapCells": true,
@@ -4361,7 +5296,7 @@
            },
            {
             "type": "Table",
-            "id": "gvTable30",
+            "id": "gvTable40",
             "arrayPath": "data.foods",
             "rowKey": "id",
             "hideBottom": true,
@@ -4386,7 +5321,7 @@
            },
            {
             "type": "Table",
-            "id": "gvTable31",
+            "id": "gvTable41",
             "arrayPath": "data.foods",
             "rowKey": "id",
             "hideBottom": true,
@@ -4406,12 +5341,12 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 12 of the 22 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 13 of the 23 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -4426,7 +5361,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Table",
-          "subtitle": "22 working, 12 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "23 working, 10 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -4438,7 +5373,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs32",
+             "id": "gvAttrs42",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Table",
              "wrapCells": true,
@@ -4544,6 +5479,754 @@
            },
            {
             "type": "TextBlock",
+            "text": "<b>color</b>: every value",
+            "size": "small",
+            "spacing": "medium"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: brand",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup43",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "color": "brand"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: ok",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup44",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "color": "ok"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: warn",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup45",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "color": "warn"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: danger",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup46",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "color": "danger"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: info",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup47",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "color": "info"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: grey",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup48",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "color": "grey"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: live",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup49",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "color": "live"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: link",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup50",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "color": "link"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: accent",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup51",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "color": "accent"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: good",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup52",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "color": "good"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: warning",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup53",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "color": "warning"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: attention",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup54",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "color": "attention"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: light",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup55",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "color": "light"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: standard",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup56",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "color": "standard"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: dark",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup57",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "color": "dark"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: black",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup58",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "color": "black"
+           },
+           {
+            "type": "TextBlock",
+            "text": "<b>headerColor</b>: every value",
+            "size": "small",
+            "spacing": "medium"
+           },
+           {
+            "type": "TextBlock",
+            "text": "headerColor: brand",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup59",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "headerColor": "brand"
+           },
+           {
+            "type": "TextBlock",
+            "text": "headerColor: ok",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup60",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "headerColor": "ok"
+           },
+           {
+            "type": "TextBlock",
+            "text": "headerColor: warn",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup61",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "headerColor": "warn"
+           },
+           {
+            "type": "TextBlock",
+            "text": "headerColor: danger",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup62",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "headerColor": "danger"
+           },
+           {
+            "type": "TextBlock",
+            "text": "headerColor: info",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup63",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "headerColor": "info"
+           },
+           {
+            "type": "TextBlock",
+            "text": "headerColor: grey",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup64",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "headerColor": "grey"
+           },
+           {
+            "type": "TextBlock",
+            "text": "headerColor: live",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup65",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "headerColor": "live"
+           },
+           {
+            "type": "TextBlock",
+            "text": "headerColor: link",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup66",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "headerColor": "link"
+           },
+           {
+            "type": "TextBlock",
+            "text": "headerColor: accent",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup67",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "headerColor": "accent"
+           },
+           {
+            "type": "TextBlock",
+            "text": "headerColor: good",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup68",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "headerColor": "good"
+           },
+           {
+            "type": "TextBlock",
+            "text": "headerColor: warning",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup69",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "headerColor": "warning"
+           },
+           {
+            "type": "TextBlock",
+            "text": "headerColor: attention",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup70",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "headerColor": "attention"
+           },
+           {
+            "type": "TextBlock",
+            "text": "headerColor: light",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup71",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "headerColor": "light"
+           },
+           {
+            "type": "TextBlock",
+            "text": "headerColor: standard",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup72",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "headerColor": "standard"
+           },
+           {
+            "type": "TextBlock",
+            "text": "headerColor: dark",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup73",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "headerColor": "dark"
+           },
+           {
+            "type": "TextBlock",
+            "text": "headerColor: black",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "MarkupTable",
+            "id": "gvMarkup74",
+            "arrayPath": "data.foods",
+            "columns": [
+             {
+              "title": "Name",
+              "value": "{{ item.name }}"
+             },
+             {
+              "title": "Calories",
+              "value": "{{ item.calories }}"
+             }
+            ],
+            "headerColor": "black"
+           },
+           {
+            "type": "TextBlock",
             "text": "<b>orientation</b>: every value",
             "size": "small",
             "spacing": "medium"
@@ -4557,7 +6240,7 @@
            },
            {
             "type": "MarkupTable",
-            "id": "gvMarkup33",
+            "id": "gvMarkup75",
             "arrayPath": "data.foods",
             "columns": [
              {
@@ -4580,7 +6263,7 @@
            },
            {
             "type": "MarkupTable",
-            "id": "gvMarkup34",
+            "id": "gvMarkup76",
             "arrayPath": "data.foods",
             "columns": [
              {
@@ -4609,7 +6292,7 @@
            },
            {
             "type": "MarkupTable",
-            "id": "gvMarkup35",
+            "id": "gvMarkup77",
             "arrayPath": "data.foods",
             "columns": [
              {
@@ -4632,7 +6315,7 @@
            },
            {
             "type": "MarkupTable",
-            "id": "gvMarkup36",
+            "id": "gvMarkup78",
             "arrayPath": "data.foods",
             "columns": [
              {
@@ -4645,392 +6328,12 @@
              }
             ],
             "selectionType": "multi"
-           },
-           {
-            "type": "TextBlock",
-            "text": "<b>color</b>: every value",
-            "size": "small",
-            "spacing": "medium"
-           },
-           {
-            "type": "TextBlock",
-            "text": "color: accent",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "MarkupTable",
-            "id": "gvMarkup37",
-            "arrayPath": "data.foods",
-            "columns": [
-             {
-              "title": "Name",
-              "value": "{{ item.name }}"
-             },
-             {
-              "title": "Calories",
-              "value": "{{ item.calories }}"
-             }
-            ],
-            "color": "accent"
-           },
-           {
-            "type": "TextBlock",
-            "text": "color: good",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "MarkupTable",
-            "id": "gvMarkup38",
-            "arrayPath": "data.foods",
-            "columns": [
-             {
-              "title": "Name",
-              "value": "{{ item.name }}"
-             },
-             {
-              "title": "Calories",
-              "value": "{{ item.calories }}"
-             }
-            ],
-            "color": "good"
-           },
-           {
-            "type": "TextBlock",
-            "text": "color: warning",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "MarkupTable",
-            "id": "gvMarkup39",
-            "arrayPath": "data.foods",
-            "columns": [
-             {
-              "title": "Name",
-              "value": "{{ item.name }}"
-             },
-             {
-              "title": "Calories",
-              "value": "{{ item.calories }}"
-             }
-            ],
-            "color": "warning"
-           },
-           {
-            "type": "TextBlock",
-            "text": "color: attention",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "MarkupTable",
-            "id": "gvMarkup40",
-            "arrayPath": "data.foods",
-            "columns": [
-             {
-              "title": "Name",
-              "value": "{{ item.name }}"
-             },
-             {
-              "title": "Calories",
-              "value": "{{ item.calories }}"
-             }
-            ],
-            "color": "attention"
-           },
-           {
-            "type": "TextBlock",
-            "text": "color: light",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "MarkupTable",
-            "id": "gvMarkup41",
-            "arrayPath": "data.foods",
-            "columns": [
-             {
-              "title": "Name",
-              "value": "{{ item.name }}"
-             },
-             {
-              "title": "Calories",
-              "value": "{{ item.calories }}"
-             }
-            ],
-            "color": "light"
-           },
-           {
-            "type": "TextBlock",
-            "text": "color: dark",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "MarkupTable",
-            "id": "gvMarkup42",
-            "arrayPath": "data.foods",
-            "columns": [
-             {
-              "title": "Name",
-              "value": "{{ item.name }}"
-             },
-             {
-              "title": "Calories",
-              "value": "{{ item.calories }}"
-             }
-            ],
-            "color": "dark"
-           },
-           {
-            "type": "TextBlock",
-            "text": "color: standard",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "MarkupTable",
-            "id": "gvMarkup43",
-            "arrayPath": "data.foods",
-            "columns": [
-             {
-              "title": "Name",
-              "value": "{{ item.name }}"
-             },
-             {
-              "title": "Calories",
-              "value": "{{ item.calories }}"
-             }
-            ],
-            "color": "standard"
-           },
-           {
-            "type": "TextBlock",
-            "text": "color: black",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "MarkupTable",
-            "id": "gvMarkup44",
-            "arrayPath": "data.foods",
-            "columns": [
-             {
-              "title": "Name",
-              "value": "{{ item.name }}"
-             },
-             {
-              "title": "Calories",
-              "value": "{{ item.calories }}"
-             }
-            ],
-            "color": "black"
-           },
-           {
-            "type": "TextBlock",
-            "text": "<b>headerColor</b>: every value",
-            "size": "small",
-            "spacing": "medium"
-           },
-           {
-            "type": "TextBlock",
-            "text": "headerColor: accent",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "MarkupTable",
-            "id": "gvMarkup45",
-            "arrayPath": "data.foods",
-            "columns": [
-             {
-              "title": "Name",
-              "value": "{{ item.name }}"
-             },
-             {
-              "title": "Calories",
-              "value": "{{ item.calories }}"
-             }
-            ],
-            "headerColor": "accent"
-           },
-           {
-            "type": "TextBlock",
-            "text": "headerColor: good",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "MarkupTable",
-            "id": "gvMarkup46",
-            "arrayPath": "data.foods",
-            "columns": [
-             {
-              "title": "Name",
-              "value": "{{ item.name }}"
-             },
-             {
-              "title": "Calories",
-              "value": "{{ item.calories }}"
-             }
-            ],
-            "headerColor": "good"
-           },
-           {
-            "type": "TextBlock",
-            "text": "headerColor: warning",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "MarkupTable",
-            "id": "gvMarkup47",
-            "arrayPath": "data.foods",
-            "columns": [
-             {
-              "title": "Name",
-              "value": "{{ item.name }}"
-             },
-             {
-              "title": "Calories",
-              "value": "{{ item.calories }}"
-             }
-            ],
-            "headerColor": "warning"
-           },
-           {
-            "type": "TextBlock",
-            "text": "headerColor: attention",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "MarkupTable",
-            "id": "gvMarkup48",
-            "arrayPath": "data.foods",
-            "columns": [
-             {
-              "title": "Name",
-              "value": "{{ item.name }}"
-             },
-             {
-              "title": "Calories",
-              "value": "{{ item.calories }}"
-             }
-            ],
-            "headerColor": "attention"
-           },
-           {
-            "type": "TextBlock",
-            "text": "headerColor: light",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "MarkupTable",
-            "id": "gvMarkup49",
-            "arrayPath": "data.foods",
-            "columns": [
-             {
-              "title": "Name",
-              "value": "{{ item.name }}"
-             },
-             {
-              "title": "Calories",
-              "value": "{{ item.calories }}"
-             }
-            ],
-            "headerColor": "light"
-           },
-           {
-            "type": "TextBlock",
-            "text": "headerColor: dark",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "MarkupTable",
-            "id": "gvMarkup50",
-            "arrayPath": "data.foods",
-            "columns": [
-             {
-              "title": "Name",
-              "value": "{{ item.name }}"
-             },
-             {
-              "title": "Calories",
-              "value": "{{ item.calories }}"
-             }
-            ],
-            "headerColor": "dark"
-           },
-           {
-            "type": "TextBlock",
-            "text": "headerColor: standard",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "MarkupTable",
-            "id": "gvMarkup51",
-            "arrayPath": "data.foods",
-            "columns": [
-             {
-              "title": "Name",
-              "value": "{{ item.name }}"
-             },
-             {
-              "title": "Calories",
-              "value": "{{ item.calories }}"
-             }
-            ],
-            "headerColor": "standard"
-           },
-           {
-            "type": "TextBlock",
-            "text": "headerColor: black",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "MarkupTable",
-            "id": "gvMarkup52",
-            "arrayPath": "data.foods",
-            "columns": [
-             {
-              "title": "Name",
-              "value": "{{ item.name }}"
-             },
-             {
-              "title": "Calories",
-              "value": "{{ item.calories }}"
-             }
-            ],
-            "headerColor": "black"
            }
           ]
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
@@ -5062,7 +6365,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs53",
+             "id": "gvAttrs79",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.MarkupTable",
              "wrapCells": true,
@@ -5115,9 +6418,9 @@
             "type": "TimelineEntry",
             "showWhen": "item.type === 'note'",
             "title": "{{ item.title }}",
-            "subtitle": "{{ formatDate(item.when, 'DD MMM YYYY HH:mm') }} \u00b7 {{ item.by }}",
+            "subtitle": "{{ formatDate(item.when, 'DD MMM YYYY HH:mm') }} · {{ item.by }}",
             "icon": "notes",
-            "color": "accent",
+            "color": "brand",
             "items": [
              {
               "type": "TextBlock",
@@ -5130,16 +6433,15 @@
             "type": "TimelineEntry",
             "showWhen": "item.type === 'action'",
             "title": "{{ item.title }}",
-            "subtitle": "{{ formatDate(item.when, 'DD MMM YYYY HH:mm') }} \u00b7 {{ item.by }}",
+            "subtitle": "{{ formatDate(item.when, 'DD MMM YYYY HH:mm') }} · {{ item.by }}",
             "icon": "task_alt",
-            "color": "good",
+            "color": "ok",
             "items": [
              {
-              "type": "Chip",
-              "style": "badge",
-              "topSpacing": "none",
+              "type": "Tag",
+              "spacing": "none",
               "text": "{{ item.completed ? 'Complete' : 'Open' }}",
-              "color": "standard"
+              "color": "grey"
              },
              {
               "type": "TextBlock",
@@ -5166,6 +6468,174 @@
             "text": "<b>color</b>: every value",
             "size": "small",
             "spacing": "medium"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: brand",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Timeline",
+            "arrayPath": "data.timeline",
+            "items": [
+             {
+              "type": "TimelineEntry",
+              "title": "Timeline entry",
+              "subtitle": "Subtitle",
+              "icon": "notes",
+              "color": "brand",
+              "showWhen": "item.type === 'note'"
+             }
+            ]
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: ok",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Timeline",
+            "arrayPath": "data.timeline",
+            "items": [
+             {
+              "type": "TimelineEntry",
+              "title": "Timeline entry",
+              "subtitle": "Subtitle",
+              "icon": "notes",
+              "color": "ok",
+              "showWhen": "item.type === 'note'"
+             }
+            ]
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: warn",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Timeline",
+            "arrayPath": "data.timeline",
+            "items": [
+             {
+              "type": "TimelineEntry",
+              "title": "Timeline entry",
+              "subtitle": "Subtitle",
+              "icon": "notes",
+              "color": "warn",
+              "showWhen": "item.type === 'note'"
+             }
+            ]
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: danger",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Timeline",
+            "arrayPath": "data.timeline",
+            "items": [
+             {
+              "type": "TimelineEntry",
+              "title": "Timeline entry",
+              "subtitle": "Subtitle",
+              "icon": "notes",
+              "color": "danger",
+              "showWhen": "item.type === 'note'"
+             }
+            ]
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: info",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Timeline",
+            "arrayPath": "data.timeline",
+            "items": [
+             {
+              "type": "TimelineEntry",
+              "title": "Timeline entry",
+              "subtitle": "Subtitle",
+              "icon": "notes",
+              "color": "info",
+              "showWhen": "item.type === 'note'"
+             }
+            ]
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: grey",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Timeline",
+            "arrayPath": "data.timeline",
+            "items": [
+             {
+              "type": "TimelineEntry",
+              "title": "Timeline entry",
+              "subtitle": "Subtitle",
+              "icon": "notes",
+              "color": "grey",
+              "showWhen": "item.type === 'note'"
+             }
+            ]
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: live",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Timeline",
+            "arrayPath": "data.timeline",
+            "items": [
+             {
+              "type": "TimelineEntry",
+              "title": "Timeline entry",
+              "subtitle": "Subtitle",
+              "icon": "notes",
+              "color": "live",
+              "showWhen": "item.type === 'note'"
+             }
+            ]
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: link",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Timeline",
+            "arrayPath": "data.timeline",
+            "items": [
+             {
+              "type": "TimelineEntry",
+              "title": "Timeline entry",
+              "subtitle": "Subtitle",
+              "icon": "notes",
+              "color": "link",
+              "showWhen": "item.type === 'note'"
+             }
+            ]
            },
            {
             "type": "TextBlock",
@@ -5274,27 +6744,6 @@
            },
            {
             "type": "TextBlock",
-            "text": "color: dark",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "Timeline",
-            "arrayPath": "data.timeline",
-            "items": [
-             {
-              "type": "TimelineEntry",
-              "title": "Timeline entry",
-              "subtitle": "Subtitle",
-              "icon": "notes",
-              "color": "dark",
-              "showWhen": "item.type === 'note'"
-             }
-            ]
-           },
-           {
-            "type": "TextBlock",
             "text": "color: standard",
             "size": "small",
             "isSubtle": true,
@@ -5310,6 +6759,27 @@
               "subtitle": "Subtitle",
               "icon": "notes",
               "color": "standard",
+              "showWhen": "item.type === 'note'"
+             }
+            ]
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: dark",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Timeline",
+            "arrayPath": "data.timeline",
+            "items": [
+             {
+              "type": "TimelineEntry",
+              "title": "Timeline entry",
+              "subtitle": "Subtitle",
+              "icon": "notes",
+              "color": "dark",
               "showWhen": "item.type === 'note'"
              }
             ]
@@ -5339,7 +6809,7 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
@@ -5365,13 +6835,13 @@
            "body": [
             {
              "type": "TextBlock",
-             "text": "Timeline has no description in the schema.",
+             "text": "Shows TimelineEntry items in date order.",
              "size": "small",
              "isSubtle": true,
              "spacing": "none"
             },
             {
-             "id": "gvAttrs54",
+             "id": "gvAttrs80",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Timeline",
              "wrapCells": true,
@@ -5415,13 +6885,13 @@
            "body": [
             {
              "type": "TextBlock",
-             "text": "TimelineEntry has no description in the schema.",
+             "text": "One entry in a Timeline, with a title, subtitle, icon and its own elements.",
              "size": "small",
              "isSubtle": true,
              "spacing": "none"
             },
             {
-             "id": "gvAttrs55",
+             "id": "gvAttrs81",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.TimelineEntry",
              "wrapCells": true,
@@ -5521,7 +6991,7 @@
            },
            {
             "type": "Tree",
-            "id": "gvTree56",
+            "id": "gvTree82",
             "nodes": [
              {
               "label": "Parent",
@@ -5548,7 +7018,7 @@
            },
            {
             "type": "Tree",
-            "id": "gvTree57",
+            "id": "gvTree83",
             "nodes": [
              {
               "label": "Parent",
@@ -5570,12 +7040,12 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 4 of the 4 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 6 of the 6 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -5590,7 +7060,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Tree",
-          "subtitle": "4 working, 2 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "6 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -5602,7 +7072,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs58",
+             "id": "gvAttrs84",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Tree",
              "wrapCells": true,
@@ -5683,7 +7153,7 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
@@ -5715,7 +7185,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs59",
+             "id": "gvAttrs85",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.CardList",
              "wrapCells": true,
@@ -5792,6 +7262,158 @@
             "text": "<b>color</b>: every value",
             "size": "small",
             "spacing": "medium"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: brand",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Pagination",
+            "page": "data.page",
+            "totalPages": "data.totalPages",
+            "endpoint": {
+             "stateMachineName": "cardscript_getPaginatedData",
+             "input": {
+              "page": "$.page"
+             }
+            },
+            "color": "brand"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: ok",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Pagination",
+            "page": "data.page",
+            "totalPages": "data.totalPages",
+            "endpoint": {
+             "stateMachineName": "cardscript_getPaginatedData",
+             "input": {
+              "page": "$.page"
+             }
+            },
+            "color": "ok"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: warn",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Pagination",
+            "page": "data.page",
+            "totalPages": "data.totalPages",
+            "endpoint": {
+             "stateMachineName": "cardscript_getPaginatedData",
+             "input": {
+              "page": "$.page"
+             }
+            },
+            "color": "warn"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: danger",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Pagination",
+            "page": "data.page",
+            "totalPages": "data.totalPages",
+            "endpoint": {
+             "stateMachineName": "cardscript_getPaginatedData",
+             "input": {
+              "page": "$.page"
+             }
+            },
+            "color": "danger"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: info",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Pagination",
+            "page": "data.page",
+            "totalPages": "data.totalPages",
+            "endpoint": {
+             "stateMachineName": "cardscript_getPaginatedData",
+             "input": {
+              "page": "$.page"
+             }
+            },
+            "color": "info"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: grey",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Pagination",
+            "page": "data.page",
+            "totalPages": "data.totalPages",
+            "endpoint": {
+             "stateMachineName": "cardscript_getPaginatedData",
+             "input": {
+              "page": "$.page"
+             }
+            },
+            "color": "grey"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: live",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Pagination",
+            "page": "data.page",
+            "totalPages": "data.totalPages",
+            "endpoint": {
+             "stateMachineName": "cardscript_getPaginatedData",
+             "input": {
+              "page": "$.page"
+             }
+            },
+            "color": "live"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: link",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Pagination",
+            "page": "data.page",
+            "totalPages": "data.totalPages",
+            "endpoint": {
+             "stateMachineName": "cardscript_getPaginatedData",
+             "input": {
+              "page": "$.page"
+             }
+            },
+            "color": "link"
            },
            {
             "type": "TextBlock",
@@ -5890,25 +7512,6 @@
            },
            {
             "type": "TextBlock",
-            "text": "color: dark",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "Pagination",
-            "page": "data.page",
-            "totalPages": "data.totalPages",
-            "endpoint": {
-             "stateMachineName": "cardscript_getPaginatedData",
-             "input": {
-              "page": "$.page"
-             }
-            },
-            "color": "dark"
-           },
-           {
-            "type": "TextBlock",
             "text": "color: standard",
             "size": "small",
             "isSubtle": true,
@@ -5925,6 +7528,25 @@
              }
             },
             "color": "standard"
+           },
+           {
+            "type": "TextBlock",
+            "text": "color: dark",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Pagination",
+            "page": "data.page",
+            "totalPages": "data.totalPages",
+            "endpoint": {
+             "stateMachineName": "cardscript_getPaginatedData",
+             "input": {
+              "page": "$.page"
+             }
+            },
+            "color": "dark"
            },
            {
             "type": "TextBlock",
@@ -5949,7 +7571,7 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
@@ -5975,13 +7597,13 @@
            "body": [
             {
              "type": "TextBlock",
-             "text": "Pagination has no description in the schema.",
+             "text": "Page numbers for a paged list or table. Changing page calls a state machine (endpoint).",
              "size": "small",
              "isSubtle": true,
              "spacing": "none"
             },
             {
-             "id": "gvAttrs60",
+             "id": "gvAttrs86",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Pagination",
              "wrapCells": true,
@@ -6037,7 +7659,7 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
@@ -6063,13 +7685,13 @@
            "body": [
             {
              "type": "TextBlock",
-             "text": "LinearProgressBar has no description in the schema.",
+             "text": "A progress bar, filled from a value between 0 and 1 in card data.",
              "size": "small",
              "isSubtle": true,
              "spacing": "none"
             },
             {
-             "id": "gvAttrs61",
+             "id": "gvAttrs87",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.LinearProgressBar",
              "wrapCells": true,
@@ -6160,12 +7782,12 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 14 of the 19 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 16 of the 43 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -6180,7 +7802,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Map",
-          "subtitle": "19 working, 2 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "43 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -6192,7 +7814,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs62",
+             "id": "gvAttrs88",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Map",
              "wrapCells": true,
@@ -6253,12 +7875,12 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 9 of the 17 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 11 of the 39 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -6273,19 +7895,19 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Input.Map",
-          "subtitle": "17 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "39 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
             {
              "type": "TextBlock",
-             "text": "Input.Map has no description in the schema.",
+             "text": "A map to pick or move a location. Saves the marker position.",
              "size": "small",
              "isSubtle": true,
              "spacing": "none"
             },
             {
-             "id": "gvAttrs63",
+             "id": "gvAttrs89",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_Map",
              "wrapCells": true,
@@ -6342,7 +7964,7 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
@@ -6374,7 +7996,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs64",
+             "id": "gvAttrs90",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Graph",
              "wrapCells": true,
@@ -6431,12 +8053,12 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 3 of the 4 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 5 of the 7 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -6451,7 +8073,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Media",
-          "subtitle": "4 working, 9 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "7 working, 6 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -6463,7 +8085,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs65",
+             "id": "gvAttrs91",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Media",
              "wrapCells": true,
@@ -6518,8 +8140,7 @@
           "id": "galleryText",
           "type": "Input.Text",
           "title": "Title",
-          "subtitle": "Subtitle gives guidance under the title",
-          "placeholder": "Placeholder text",
+          "subtitle": "Subtitle is the hint: guidance under the title (use it instead of placeholder)",
           "tooltip": "Tooltip explains the field",
           "icon": "edit"
          },
@@ -6536,9 +8157,31 @@
          {
           "id": "galleryTextRegex",
           "type": "Input.Text",
-          "title": "Postcode (validation: postcode)",
+          "title": "Postcode (validation: postcode, width: postcode)",
+          "width": "postcode",
           "validation": {
            "postcode": true
+          }
+         },
+         {
+          "id": "galleryTextWidth10",
+          "type": "Input.Text",
+          "title": "width: 10",
+          "width": "10"
+         },
+         {
+          "id": "galleryTextWidth20",
+          "type": "Input.Text",
+          "title": "width: 20",
+          "width": "20"
+         },
+         {
+          "id": "galleryTextMessage",
+          "type": "Input.Text",
+          "title": "Required, with its own message",
+          "validation": {
+           "required": true,
+           "message": "Enter a reference number"
           }
          },
          {
@@ -6563,18 +8206,89 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "bordered": true,
           "spacing": "medium",
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 14 of the 17 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "Every value",
+            "weight": "bolder",
+            "spacing": "none"
+           },
+           {
+            "type": "TextBlock",
+            "text": "<b>width</b>: every value",
+            "size": "small",
+            "spacing": "medium"
+           },
+           {
+            "type": "TextBlock",
+            "text": "width: postcode",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Input.Text",
+            "id": "gvText92",
+            "title": "Text input",
+            "width": "postcode"
+           },
+           {
+            "type": "TextBlock",
+            "text": "width: 10",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Input.Text",
+            "id": "gvText93",
+            "title": "Text input",
+            "width": "10"
+           },
+           {
+            "type": "TextBlock",
+            "text": "width: 20",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Input.Text",
+            "id": "gvText94",
+            "title": "Text input",
+            "width": "20"
+           },
+           {
+            "type": "TextBlock",
+            "text": "width: full",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Input.Text",
+            "id": "gvText95",
+            "title": "Text input",
+            "width": "full"
+           }
+          ]
+         },
+         {
+          "type": "Container",
+          "color": "grey",
+          "spacing": "medium",
+          "items": [
+           {
+            "type": "TextBlock",
+            "text": "<b>Coverage:</b> the demos above use 15 of the 19 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
            {
             "type": "TextBlock",
-            "text": "<b>How to extend or improve:</b> Inputs are Quasar underlined fields: switch to bordered GOV.UK-style inputs (2px border, label above, hint, error message in red) and a 'width' option (postcode, 10/20/full). Errors should also feed an error summary at the top of the card.",
+            "text": "<b>How to extend or improve:</b> Every input shares one GOV.UK-style layout (sc-34877): label, hint, error message in red, then a 2px bordered input, with a red bar while it's in error. Validation runs on submit and when you leave a field you've typed in; the message goes as soon as the answer is valid. After a failed submit, 'There is a problem' at the top of the card links to each field. Still to do: autocomplete and a character count (sc-34883).",
             "size": "small",
             "spacing": "small"
            }
@@ -6583,7 +8297,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Input.Text",
-          "subtitle": "17 working, 6 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "19 working, 6 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -6595,7 +8309,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs66",
+             "id": "gvAttrs96",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_Text",
              "wrapCells": true,
@@ -6647,6 +8361,7 @@
           "min": 0,
           "max": 100,
           "prefix": "#",
+          "width": "10",
           "validation": {
            "minimum": 0,
            "maximum": 100
@@ -6660,18 +8375,18 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 9 of the 15 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 11 of the 17 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
            {
             "type": "TextBlock",
-            "text": "<b>How to extend or improve:</b> Add 'suffix' (units like m\u00b2, storeys), integer vs decimal, and use inputmode=numeric on phones instead of type=number.",
+            "text": "<b>How to extend or improve:</b> Add 'suffix' (units like m², storeys), integer vs decimal, and use inputmode=numeric on phones instead of type=number.",
             "size": "small",
             "spacing": "small"
            }
@@ -6680,7 +8395,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Input.Number",
-          "subtitle": "15 working, 4 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "17 working, 4 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -6692,7 +8407,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs67",
+             "id": "gvAttrs97",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_Number",
              "wrapCells": true,
@@ -6785,7 +8500,7 @@
            },
            {
             "type": "Input.TelephoneNumber",
-            "id": "gvPhone68",
+            "id": "gvPhone98",
             "title": "Phone number",
             "connectionType": "mobile"
            },
@@ -6798,20 +8513,78 @@
            },
            {
             "type": "Input.TelephoneNumber",
-            "id": "gvPhone69",
+            "id": "gvPhone99",
             "title": "Phone number",
             "connectionType": "landline"
+           },
+           {
+            "type": "TextBlock",
+            "text": "<b>width</b>: every value",
+            "size": "small",
+            "spacing": "medium"
+           },
+           {
+            "type": "TextBlock",
+            "text": "width: postcode",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Input.TelephoneNumber",
+            "id": "gvPhone100",
+            "title": "Phone number",
+            "width": "postcode"
+           },
+           {
+            "type": "TextBlock",
+            "text": "width: 10",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Input.TelephoneNumber",
+            "id": "gvPhone101",
+            "title": "Phone number",
+            "width": "10"
+           },
+           {
+            "type": "TextBlock",
+            "text": "width: 20",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Input.TelephoneNumber",
+            "id": "gvPhone102",
+            "title": "Phone number",
+            "width": "20"
+           },
+           {
+            "type": "TextBlock",
+            "text": "width: full",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Input.TelephoneNumber",
+            "id": "gvPhone103",
+            "title": "Phone number",
+            "width": "full"
            }
           ]
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 16 of the 46 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 19 of the 52 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -6826,7 +8599,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Input.Email",
-          "subtitle": "15 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "17 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -6838,7 +8611,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs70",
+             "id": "gvAttrs104",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_Email",
              "wrapCells": true,
@@ -6876,7 +8649,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Input.TelephoneNumber",
-          "subtitle": "16 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "18 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -6888,7 +8661,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs71",
+             "id": "gvAttrs105",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_TelephoneNumber",
              "wrapCells": true,
@@ -6926,7 +8699,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Input.Name",
-          "subtitle": "15 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "17 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -6938,7 +8711,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs72",
+             "id": "gvAttrs106",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_Name",
              "wrapCells": true,
@@ -7027,7 +8800,7 @@
            },
            {
             "type": "Input.Date",
-            "id": "gvDate73",
+            "id": "gvDate107",
             "title": "Date",
             "theme": "GDS"
            }
@@ -7035,12 +8808,12 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 19 of the 40 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 19 of the 43 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -7055,7 +8828,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Input.Date",
-          "subtitle": "16 working, 5 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "17 working, 5 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -7067,7 +8840,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs74",
+             "id": "gvAttrs108",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_Date",
              "wrapCells": true,
@@ -7105,7 +8878,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Input.DateTime",
-          "subtitle": "14 working, 2 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "15 working, 1 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -7117,7 +8890,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs75",
+             "id": "gvAttrs109",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_DateTime",
              "wrapCells": true,
@@ -7155,7 +8928,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Input.Time",
-          "subtitle": "10 working, 7 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "11 working, 7 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -7167,7 +8940,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs76",
+             "id": "gvAttrs110",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_Time",
              "wrapCells": true,
@@ -7253,7 +9026,7 @@
            },
            {
             "type": "Input.Toggle",
-            "id": "gvToggle77",
+            "id": "gvToggle111",
             "title": "Toggle",
             "style": "button"
            },
@@ -7266,7 +9039,7 @@
            },
            {
             "type": "Input.Toggle",
-            "id": "gvToggle78",
+            "id": "gvToggle112",
             "title": "Toggle",
             "style": "checkbox"
            }
@@ -7274,7 +9047,7 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
@@ -7306,7 +9079,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs79",
+             "id": "gvAttrs113",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_Toggle",
              "wrapCells": true,
@@ -7356,7 +9129,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs80",
+             "id": "gvAttrs114",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_Slider",
              "wrapCells": true,
@@ -7515,7 +9288,7 @@
            },
            {
             "type": "Input.ChoiceSet",
-            "id": "gvChoice81",
+            "id": "gvChoice115",
             "title": "Choice",
             "choices": [
              {
@@ -7538,7 +9311,7 @@
            },
            {
             "type": "Input.ChoiceSet",
-            "id": "gvChoice82",
+            "id": "gvChoice116",
             "title": "Choice",
             "choices": [
              {
@@ -7556,12 +9329,12 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 12 of the 20 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 12 of the 21 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -7576,7 +9349,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Input.ChoiceSet",
-          "subtitle": "20 working, 7 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "21 working, 7 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -7588,7 +9361,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs83",
+             "id": "gvAttrs117",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_ChoiceSet",
              "wrapCells": true,
@@ -7644,12 +9417,12 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 7 of the 11 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 9 of the 13 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -7664,7 +9437,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Input.Signature",
-          "subtitle": "11 working, 2 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "13 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -7676,7 +9449,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs84",
+             "id": "gvAttrs118",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_Signature",
              "wrapCells": true,
@@ -7736,7 +9509,7 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
@@ -7768,7 +9541,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs85",
+             "id": "gvAttrs119",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_FileUpload",
              "wrapCells": true,
@@ -7819,12 +9592,12 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 2 of the 3 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 4 of the 39 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -7839,19 +9612,19 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Input.Address",
-          "subtitle": "3 working, 2 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "39 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
             {
              "type": "TextBlock",
-             "text": "Lets a user enter an address.",
+             "text": "Lets a user find an address in the gazetteer, or enter one by hand. Writes the selected UPRN to `id`, plus addressLabel, selectedAddress, cannotFindAddress and the manual entry fields (all prefixed with `idPrefix_` when set). Required unless validation.required is false. By default the title is \"Find the address\" and the subtitle \"Start typing a postcode, street, building name or UPRN.\" (an empty subtitle hides it).",
              "size": "small",
              "isSubtle": true,
              "spacing": "none"
             },
             {
-             "id": "gvAttrs86",
+             "id": "gvAttrs120",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_Address",
              "wrapCells": true,
@@ -7902,7 +9675,7 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
@@ -7928,13 +9701,13 @@
            "body": [
             {
              "type": "TextBlock",
-             "text": "Input.Chat has no description in the schema.",
+             "text": "A chat-style thread of messages, with a box to add one.",
              "size": "small",
              "isSubtle": true,
              "spacing": "none"
             },
             {
-             "id": "gvAttrs87",
+             "id": "gvAttrs121",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_Chat",
              "wrapCells": true,
@@ -8021,12 +9794,12 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 10 of the 11 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 11 of the 12 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -8041,7 +9814,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Input.ApiLookup",
-          "subtitle": "11 working, 1 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "12 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -8053,7 +9826,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs88",
+             "id": "gvAttrs122",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_ApiLookup",
              "wrapCells": true,
@@ -8232,57 +10005,57 @@
           "actions": [
            {
             "type": "Action.PushCard",
-            "title": "color: accent",
-            "color": "accent",
+            "title": "color: brand",
+            "color": "brand",
             "stateMachineName": "cardscript_testLaunch",
             "input": {}
            },
            {
             "type": "Action.PushCard",
-            "title": "color: good",
-            "color": "good",
+            "title": "color: ok",
+            "color": "ok",
             "stateMachineName": "cardscript_testLaunch",
             "input": {}
            },
            {
             "type": "Action.PushCard",
-            "title": "color: warning",
-            "color": "warning",
+            "title": "color: warn",
+            "color": "warn",
             "stateMachineName": "cardscript_testLaunch",
             "input": {}
            },
            {
             "type": "Action.PushCard",
-            "title": "color: attention",
-            "color": "attention",
+            "title": "color: danger",
+            "color": "danger",
             "stateMachineName": "cardscript_testLaunch",
             "input": {}
            },
            {
             "type": "Action.PushCard",
-            "title": "color: light",
-            "color": "light",
+            "title": "color: info",
+            "color": "info",
             "stateMachineName": "cardscript_testLaunch",
             "input": {}
            },
            {
             "type": "Action.PushCard",
-            "title": "color: dark",
-            "color": "dark",
+            "title": "color: grey",
+            "color": "grey",
             "stateMachineName": "cardscript_testLaunch",
             "input": {}
            },
            {
             "type": "Action.PushCard",
-            "title": "color: standard",
-            "color": "standard",
+            "title": "color: live",
+            "color": "live",
             "stateMachineName": "cardscript_testLaunch",
             "input": {}
            },
            {
             "type": "Action.PushCard",
-            "title": "color: black",
-            "color": "black",
+            "title": "color: link",
+            "color": "link",
             "stateMachineName": "cardscript_testLaunch",
             "input": {}
            }
@@ -8331,6 +10104,110 @@
             "text": "<b>color</b>: every value",
             "size": "small",
             "spacing": "medium"
+           },
+           {
+            "type": "ActionSet",
+            "actionStyle": "buttons",
+            "actions": [
+             {
+              "type": "Action.PushCard",
+              "title": "color: brand",
+              "stateMachineName": "cardscript_testLaunch",
+              "input": {},
+              "color": "brand"
+             }
+            ]
+           },
+           {
+            "type": "ActionSet",
+            "actionStyle": "buttons",
+            "actions": [
+             {
+              "type": "Action.PushCard",
+              "title": "color: ok",
+              "stateMachineName": "cardscript_testLaunch",
+              "input": {},
+              "color": "ok"
+             }
+            ]
+           },
+           {
+            "type": "ActionSet",
+            "actionStyle": "buttons",
+            "actions": [
+             {
+              "type": "Action.PushCard",
+              "title": "color: warn",
+              "stateMachineName": "cardscript_testLaunch",
+              "input": {},
+              "color": "warn"
+             }
+            ]
+           },
+           {
+            "type": "ActionSet",
+            "actionStyle": "buttons",
+            "actions": [
+             {
+              "type": "Action.PushCard",
+              "title": "color: danger",
+              "stateMachineName": "cardscript_testLaunch",
+              "input": {},
+              "color": "danger"
+             }
+            ]
+           },
+           {
+            "type": "ActionSet",
+            "actionStyle": "buttons",
+            "actions": [
+             {
+              "type": "Action.PushCard",
+              "title": "color: info",
+              "stateMachineName": "cardscript_testLaunch",
+              "input": {},
+              "color": "info"
+             }
+            ]
+           },
+           {
+            "type": "ActionSet",
+            "actionStyle": "buttons",
+            "actions": [
+             {
+              "type": "Action.PushCard",
+              "title": "color: grey",
+              "stateMachineName": "cardscript_testLaunch",
+              "input": {},
+              "color": "grey"
+             }
+            ]
+           },
+           {
+            "type": "ActionSet",
+            "actionStyle": "buttons",
+            "actions": [
+             {
+              "type": "Action.PushCard",
+              "title": "color: live",
+              "stateMachineName": "cardscript_testLaunch",
+              "input": {},
+              "color": "live"
+             }
+            ]
+           },
+           {
+            "type": "ActionSet",
+            "actionStyle": "buttons",
+            "actions": [
+             {
+              "type": "Action.PushCard",
+              "title": "color: link",
+              "stateMachineName": "cardscript_testLaunch",
+              "input": {},
+              "color": "link"
+             }
+            ]
            },
            {
             "type": "ActionSet",
@@ -8403,10 +10280,10 @@
             "actions": [
              {
               "type": "Action.PushCard",
-              "title": "color: dark",
+              "title": "color: standard",
               "stateMachineName": "cardscript_testLaunch",
               "input": {},
-              "color": "dark"
+              "color": "standard"
              }
             ]
            },
@@ -8416,10 +10293,10 @@
             "actions": [
              {
               "type": "Action.PushCard",
-              "title": "color: standard",
+              "title": "color: dark",
               "stateMachineName": "cardscript_testLaunch",
               "input": {},
-              "color": "standard"
+              "color": "dark"
              }
             ]
            },
@@ -8485,12 +10362,12 @@
          },
          {
           "type": "Container",
-          "color": "light",
+          "color": "grey",
           "spacing": "medium",
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 74 of the 85 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 75 of the 77 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -8505,7 +10382,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: ActionSet",
-          "subtitle": "5 working, 7 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "7 working, 4 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -8517,7 +10394,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs89",
+             "id": "gvAttrs123",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.ActionSet",
              "wrapCells": true,
@@ -8555,7 +10432,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Action.Submit",
-          "subtitle": "9 working, 6 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "8 working, 6 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -8567,7 +10444,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs90",
+             "id": "gvAttrs124",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Action_Submit",
              "wrapCells": true,
@@ -8605,7 +10482,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Action.Cancel",
-          "subtitle": "7 working, 1 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "6 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -8617,7 +10494,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs91",
+             "id": "gvAttrs125",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Action_Cancel",
              "wrapCells": true,
@@ -8655,7 +10532,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Action.PushCard",
-          "subtitle": "9 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "8 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -8667,7 +10544,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs92",
+             "id": "gvAttrs126",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Action_PushCard",
              "wrapCells": true,
@@ -8705,7 +10582,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Action.ReplaceCard",
-          "subtitle": "9 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "8 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -8717,7 +10594,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs93",
+             "id": "gvAttrs127",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Action_ReplaceCard",
              "wrapCells": true,
@@ -8755,7 +10632,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Action.OpenUrl",
-          "subtitle": "8 working, 5 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "7 working, 5 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -8767,7 +10644,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs94",
+             "id": "gvAttrs128",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Action_OpenUrl",
              "wrapCells": true,
@@ -8805,19 +10682,19 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Action.CopyToClipboard",
-          "subtitle": "8 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "7 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
             {
              "type": "TextBlock",
-             "text": "Action.CopyToClipboard has no description in the schema.",
+             "text": "Copies text to the clipboard.",
              "size": "small",
              "isSubtle": true,
              "spacing": "none"
             },
             {
-             "id": "gvAttrs95",
+             "id": "gvAttrs129",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Action_CopyToClipboard",
              "wrapCells": true,
@@ -8855,19 +10732,19 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Action.ApiLookup",
-          "subtitle": "9 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "8 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
             {
              "type": "TextBlock",
-             "text": "Action.ApiLookup has no description in the schema.",
+             "text": "Runs a state machine and puts its result in the card data, without leaving the card.",
              "size": "small",
              "isSubtle": true,
              "spacing": "none"
             },
             {
-             "id": "gvAttrs96",
+             "id": "gvAttrs130",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Action_ApiLookup",
              "wrapCells": true,
@@ -8905,19 +10782,19 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Action.PrintCard",
-          "subtitle": "7 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "6 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
             {
              "type": "TextBlock",
-             "text": "Action.PrintCard has no description in the schema.",
+             "text": "Prints the card.",
              "size": "small",
              "isSubtle": true,
              "spacing": "none"
             },
             {
-             "id": "gvAttrs97",
+             "id": "gvAttrs131",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Action_PrintCard",
              "wrapCells": true,
@@ -8955,19 +10832,19 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Action.NextTab",
-          "subtitle": "7 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "6 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
             {
              "type": "TextBlock",
-             "text": "Action.NextTab has no description in the schema.",
+             "text": "Moves to the next tab in the TabSet.",
              "size": "small",
              "isSubtle": true,
              "spacing": "none"
             },
             {
-             "id": "gvAttrs98",
+             "id": "gvAttrs132",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Action_NextTab",
              "wrapCells": true,
@@ -9005,19 +10882,19 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Action.PreviousTab",
-          "subtitle": "7 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "6 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
             {
              "type": "TextBlock",
-             "text": "Action.PreviousTab has no description in the schema.",
+             "text": "Moves to the previous tab in the TabSet.",
              "size": "small",
              "isSubtle": true,
              "spacing": "none"
             },
             {
-             "id": "gvAttrs99",
+             "id": "gvAttrs133",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Action_PreviousTab",
              "wrapCells": true,
@@ -9069,8 +10946,14 @@
       },
       {
        "type": "TextBlock",
-       "text": "Cardscript started from Adaptive Cards. These parts of the current Adaptive Cards schema (1.6) are not in Cardscript yet. Each \"All attributes\" table in the other tabs also lists the Adaptive Cards attributes that component is missing.",
+       "text": "Cardscript started from Adaptive Cards. These Adaptive Cards 1.6 elements are not in Cardscript. Each has a decision: to add (with its story), covered another way, or not supported. The \"All attributes\" tables in the other tabs show the decision for each Adaptive Cards attribute a component does not have.",
        "spacing": "small"
+      },
+      {
+       "type": "TextBlock",
+       "text": "<b>RichTextBlock</b>: To add (sc-34759). Mixed formatting in one paragraph (bold, links, highlights) without HTML in a TextBlock.",
+       "size": "small",
+       "spacing": "medium"
       },
       {
        "type": "Collapsible",
@@ -9087,7 +10970,7 @@
           "spacing": "none"
          },
          {
-          "id": "gvAttrs100",
+          "id": "gvAttrs134",
           "type": "MarkupTable",
           "arrayPath": "data.attributes.RichTextBlock",
           "wrapCells": true,
@@ -9123,6 +11006,12 @@
        }
       },
       {
+       "type": "TextBlock",
+       "text": "<b>Action.ShowCard</b>: Covered by Collapsible. Collapsible shows a card inline when opened.",
+       "size": "small",
+       "spacing": "medium"
+      },
+      {
        "type": "Collapsible",
        "title": "All attributes: Action.ShowCard",
        "subtitle": "0 working, 10 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards only (missing)",
@@ -9137,7 +11026,7 @@
           "spacing": "none"
          },
          {
-          "id": "gvAttrs101",
+          "id": "gvAttrs135",
           "type": "MarkupTable",
           "arrayPath": "data.attributes.Action_ShowCard",
           "wrapCells": true,
@@ -9173,6 +11062,12 @@
        }
       },
       {
+       "type": "TextBlock",
+       "text": "<b>Action.Execute</b>: Not supported. Universal Actions for bots. Cardscript runs state machines with Action.Submit, Action.PushCard and Action.ApiLookup.",
+       "size": "small",
+       "spacing": "medium"
+      },
+      {
        "type": "Collapsible",
        "title": "All attributes: Action.Execute",
        "subtitle": "0 working, 12 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards only (missing)",
@@ -9187,7 +11082,7 @@
           "spacing": "none"
          },
          {
-          "id": "gvAttrs102",
+          "id": "gvAttrs136",
           "type": "MarkupTable",
           "arrayPath": "data.attributes.Action_Execute",
           "wrapCells": true,
@@ -9223,6 +11118,12 @@
        }
       },
       {
+       "type": "TextBlock",
+       "text": "<b>Action.ToggleVisibility</b>: To add (sc-34955). Show or hide elements with a button without a data field to drive showWhen.",
+       "size": "small",
+       "spacing": "medium"
+      },
+      {
        "type": "Collapsible",
        "title": "All attributes: Action.ToggleVisibility",
        "subtitle": "0 working, 10 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards only (missing)",
@@ -9237,7 +11138,7 @@
           "spacing": "none"
          },
          {
-          "id": "gvAttrs103",
+          "id": "gvAttrs137",
           "type": "MarkupTable",
           "arrayPath": "data.attributes.Action_ToggleVisibility",
           "wrapCells": true,
@@ -9299,7 +11200,7 @@
           "spacing": "none"
          },
          {
-          "id": "gvAttrs104",
+          "id": "gvAttrs138",
           "type": "MarkupTable",
           "arrayPath": "data.attributes.AdaptiveCard",
           "wrapCells": true,
