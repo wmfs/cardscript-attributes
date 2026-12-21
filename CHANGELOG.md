@@ -1,3 +1,9 @@
+## [1.10.0](https://github.com/wmfs/cardscript-attributes/compare/v1.9.0...v1.10.0) (2026-12-21)
+
+### New Feature(s) :rocket:
+
+* [sc-35116] Tag: merge Chip and List/FactSet/MarkupTable badges into one Tag element ([#11](https://github.com/wmfs/cardscript-attributes/issues/11)) ([a2d6b3b](https://github.com/wmfs/cardscript-attributes/commit/a2d6b3b1264fdf852488965efe5217df798aebd6))
+
 ## [1.9.0](https://github.com/wmfs/cardscript-attributes/compare/v1.8.0...v1.9.0) (2026-12-21)
 
 ### New Feature(s) :rocket:
