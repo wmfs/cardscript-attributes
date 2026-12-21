@@ -409,15 +409,15 @@
     "reason": "Mixed formatting in one paragraph (bold, links, highlights) without HTML in a TextBlock."
    }
   },
-  "Chip": {
+  "Tag": {
    "group": "Text and content",
    "origin": "Cardscript",
    "inSchema": true,
    "hasBuilder": true,
-   "description": "A chip to display some text.",
+   "description": "A status tag: short text, with an optional icon, on a tint of its colour.",
    "attributes": [
     {
-     "name": "color",
+     "name": "colour",
      "values": [
       "brand",
       "ok",
@@ -438,7 +438,7 @@
      ],
      "default": null,
      "type": "string",
-     "description": "Colour name: a design token (brand, ok, warn, danger, info, grey, live, link). The Adaptive Cards names (accent, good, warning, attention, light, standard, dark, black) still work.",
+     "description": "Colour name: a design token (brand, ok, warn, danger, info, grey, live, link). The Adaptive Cards names (accent, good, warning, attention, light, standard, dark, black) still work. Grey when not set.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -478,36 +478,109 @@
      "adaptiveCards": false
     },
     {
-     "name": "style",
-     "values": [
-      "badge"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Visual style.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
      "name": "text",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Text to be displayed in chip.",
+     "description": "Text to show in the tag.",
+     "status": "works",
+     "adaptiveCards": false
+    }
+   ]
+  },
+  "TagGroup": {
+   "group": "Text and content",
+   "origin": "Cardscript",
+   "inSchema": true,
+   "hasBuilder": true,
+   "description": "Several tags in one row, wrapping onto the next line when there is no room.",
+   "attributes": [
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
      "status": "works",
      "adaptiveCards": false
     },
     {
-     "name": "topSpacing",
+     "name": "spacing",
      "values": [
-      "medium",
       "none",
-      "small"
+      "small",
+      "default",
+      "medium",
+      "large",
+      "extraLarge",
+      "padding"
      ],
      "default": null,
      "type": "string",
-     "description": "Retired: use spacing.",
-     "status": "schemaOnly",
+     "description": "Space above and below the group.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tags",
+     "values": [],
+     "default": null,
+     "type": "array",
+     "description": "The tags, in order. Each takes the same attributes as a Tag, apart from type and spacing.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tags[].colour",
+     "values": [
+      "brand",
+      "ok",
+      "warn",
+      "danger",
+      "info",
+      "grey",
+      "live",
+      "link",
+      "accent",
+      "good",
+      "warning",
+      "attention",
+      "light",
+      "standard",
+      "dark",
+      "black"
+     ],
+     "default": null,
+     "type": "",
+     "description": "",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tags[].icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tags[].showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tags[].text",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Text to show or copy.",
+     "status": "works",
      "adaptiveCards": false
     }
    ]
@@ -519,6 +592,15 @@
    "hasBuilder": true,
    "description": "Shows a Material icon.",
    "attributes": [
+    {
+     "name": "altText",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "What the icon means, read by screen readers. Leave out when the icon is decorative (its meaning is in the text beside it): screen readers then skip it.",
+     "status": "works",
+     "adaptiveCards": false
+    },
     {
      "name": "color",
      "values": [
@@ -560,6 +642,20 @@
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "size",
+     "values": [
+      "small",
+      "default",
+      "large",
+      "extraLarge"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Icon size: small (20px), default (32px), large (48px) or extraLarge (64px).",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5375,7 +5471,7 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "A status tag beside the input's label, e.g. \"Missing risk factor\". Takes the same attributes as a Chip, apart from type and spacing.",
+     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", and for the tags in a TagGroup.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5629,7 +5725,7 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "A status tag beside the input's label, e.g. \"Missing risk factor\". Takes the same attributes as a Chip, apart from type and spacing.",
+     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", and for the tags in a TagGroup.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5865,7 +5961,7 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "A status tag beside the input's label, e.g. \"Missing risk factor\". Takes the same attributes as a Chip, apart from type and spacing.",
+     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", and for the tags in a TagGroup.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6052,7 +6148,7 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "A status tag beside the input's label, e.g. \"Missing risk factor\". Takes the same attributes as a Chip, apart from type and spacing.",
+     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", and for the tags in a TagGroup.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6227,7 +6323,7 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "A status tag beside the input's label, e.g. \"Missing risk factor\". Takes the same attributes as a Chip, apart from type and spacing.",
+     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", and for the tags in a TagGroup.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6393,7 +6489,7 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "A status tag beside the input's label, e.g. \"Missing risk factor\". Takes the same attributes as a Chip, apart from type and spacing.",
+     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", and for the tags in a TagGroup.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6621,7 +6717,7 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "A status tag beside the input's label, e.g. \"Missing risk factor\". Takes the same attributes as a Chip, apart from type and spacing.",
+     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", and for the tags in a TagGroup.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6746,7 +6842,7 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "A status tag beside the input's label, e.g. \"Missing risk factor\". Takes the same attributes as a Chip, apart from type and spacing.",
+     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", and for the tags in a TagGroup.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -7384,7 +7480,7 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "A status tag beside the input's label, e.g. \"Missing risk factor\". Takes the same attributes as a Chip, apart from type and spacing.",
+     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", and for the tags in a TagGroup.",
      "status": "works",
      "adaptiveCards": false
     },
