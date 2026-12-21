@@ -67,6 +67,7 @@ _Cardscript._ A status tag: short text, with an optional icon, on a tint of its 
 |---|---|---|---|---|
 | `color` | brand, ok, warn, danger, info, grey, live, link, accent, good, warning, attention, light, standard, dark, black |  | Works | Colour name: a design token (brand, ok, warn, danger, info, grey, live, link). The Adaptive Cards names (accent, good, warning, attention, light, standard, dark, black) still work. Grey when not set. |
 | `icon` | string |  | Works | Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button. |
+| `outline` | boolean |  | Works | A border and text in the colour, with no fill, e.g. for a tag on a tinted row. Filled when not set. |
 | `showWhen` | string |  | Works | Expression; the element shows only when it's true, for example data.count > 0. |
 | `spacing` | none, small, default, medium, large, extraLarge, padding |  | Works | Space above and below the tag. When not set, the tag has even space all round. |
 | `text` | string |  | Works | Text to show in the tag. |
@@ -82,6 +83,7 @@ _Cardscript._ Several tags in one row, wrapping onto the next line when there is
 | `tags` | array |  | Works | The tags, in order. Each takes the same attributes as a Tag, apart from type and spacing. |
 | `tags[].color` | brand, ok, warn, danger, info, grey, live, link, accent, good, warning, attention, light, standard, dark, black |  | Works | Colour name, mapped to a Quasar colour. |
 | `tags[].icon` | string |  | Works | Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button. |
+| `tags[].outline` | boolean |  | Works | Outlined rather than filled. |
 | `tags[].showWhen` | string |  | Works | Expression; the element shows only when it's true, for example data.count > 0. |
 | `tags[].text` | string |  | Works | Text to show or copy. |
 
@@ -180,7 +182,7 @@ _Adaptive Cards._ The FactSet element displays a series of facts (i.e. name/valu
 | `height` |  |  | Adaptive Cards only: Not supported | auto or stretch. Content sets the height. Use Column width for side-by-side layouts. |
 | `lang` |  |  | Adaptive Cards only: Not supported | Language of this element. Tymly is in English only. |
 | `requires` |  |  | Adaptive Cards only: Not supported | Host features this element needs. One host, Tymly, so there are no host features to check for. |
-| `facts[].badge` | object or array |  | Works | One badge or a list of badges, each with colour (or color) and showWhen. |
+| `facts[].badge` | array |  | Works | Tags shown under the fact. Each takes the same attributes as a Tag, apart from type and spacing. |
 | `facts[].choices` | array |  | Works | Options, each with title and value. |
 | `facts[].choicesPath` | string |  | Works | Path to options in card data (each needs title and value). |
 | `facts[].icon` | string |  | Works | Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button. |
@@ -388,12 +390,10 @@ _Cardscript._ Displays information in List format.
 | `templates` | object |  | Works | Templates to render when displaying the list items |
 | `validation` | object |  | Works | Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'. |
 | `templates.badge` | string or object or array |  | Works | Badge text, or one badge or a list of badges with text, color, icon, outline and showWhen. |
-| `templates.badgeColor` | brand, ok, warn, danger, info, grey, live, link, accent, good, warning, attention, light, standard, dark, black |  | Works | Colour name: a design token (brand, ok, warn, danger, info, grey, live, link). The Adaptive Cards names (accent, good, warning, attention, light, standard, dark, black) still work. |
 | `templates.label` | string |  | Works | Template to render for the label of the list item |
 | `templates.stamp` | string |  | Works | Template to render for the stamp of the list item |
 | `templates.sublabel` | string |  | Works | Template to render for the sublabel of the list item |
 | `templates.badge[].color` | brand, ok, warn, danger, info, grey, live, link, accent, good, warning, attention, light, standard, dark, black |  | Works | Colour name: a design token (brand, ok, warn, danger, info, grey, live, link). The Adaptive Cards names (accent, good, warning, attention, light, standard, dark, black) still work. |
-| `templates.badge[].colour` | brand, ok, warn, danger, info, grey, live, link, accent, good, warning, attention, light, standard, dark, black |  | Works | Colour name: a design token (brand, ok, warn, danger, info, grey, live, link). The Adaptive Cards names (accent, good, warning, attention, light, standard, dark, black) still work. Same as color. |
 | `templates.badge[].icon` | string |  | Works | Material icon name. |
 | `templates.badge[].outline` | boolean |  | Works | Outlined rather than filled. |
 | `templates.badge[].showWhen` | string |  | Works | Expression; the element shows only when it's true, for example data.count > 0. |
@@ -474,7 +474,7 @@ _Cardscript._ Displays information in table format.
 | `title` | string |  | Works | Label shown above or on the element. On actions it's the button text. |
 | `tooltip` | string |  | Works | Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name. |
 | `wrapCells` | boolean |  | Works | Wrap long text in cells. |
-| `columns[].badge` | object or array |  | Works | One badge or a list of badges, each with colour (or color) and showWhen. |
+| `columns[].badge` | array |  | Works | Tags shown in the cell. Each takes the same attributes as a Tag, apart from type and spacing. |
 | `columns[].choices` | array |  | Works | Options, each with title and value. |
 | `columns[].color` | brand, ok, warn, danger, info, grey, live, link, accent, good, warning, attention, light, standard, dark, black |  | Works | Colour name: a design token (brand, ok, warn, danger, info, grey, live, link). The Adaptive Cards names (accent, good, warning, attention, light, standard, dark, black) still work. |
 | `columns[].showLaunches` | boolean |  | Works | Show each item's launches as a menu or buttons. |
@@ -541,7 +541,7 @@ _Cardscript._ A container which opens a modal when clicked on to show a card.
 | `title` | string |  | Works | Label shown above or on the element. On actions it's the button text. |
 | `tooltip` | string |  | Works | Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name. |
 | `instanceTemplate.avatar` | string |  | Works | Avatar on each row: letter, icon or image. |
-| `instanceTemplate.badge` | object |  | Works | Badge or badges shown on the item. |
+| `instanceTemplate.badge` | array |  | Works | Tags shown on each record. Each takes the same attributes as a Tag, apart from type and spacing. |
 | `instanceTemplate.disableDelete` | boolean |  | Works | Stop rows being removed. |
 | `instanceTemplate.disableEdit` | boolean |  | Works | Stop rows being edited. |
 | `instanceTemplate.icon` | string |  | Works | Material icon name. |
@@ -723,7 +723,7 @@ _Adaptive Cards._ Lets a user enter text.
 | `showWhen` | string |  | Works | Expression; the element shows only when it's true, for example data.count > 0. |
 | `spacing` | none, small, default, medium, large, extraLarge, padding |  | Works | Controls the amount of spacing between this element and the preceding element. |
 | `subtitle` | string or array |  | Works | Smaller text shown under the title. Collapsible also takes a list, one line each. |
-| `tag` | object |  | Works | A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. "Missing risk factor", and for the tags in a TagGroup. |
+| `tag` | object |  | Works | A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. "Missing risk factor", for the tags in a TagGroup, and for the badge tags of a List, FactSet, MarkupTable and CardList. |
 | `title` | string |  | Works | Label shown above or on the element. On actions it's the button text. |
 | `tooltip` | string |  | Works | Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name. |
 | `validation` | object |  | Works | Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'. |
@@ -753,7 +753,7 @@ _Adaptive Cards._ Allows a user to enter a number.
 | `showWhen` | string |  | Works | Expression; the element shows only when it's true, for example data.count > 0. |
 | `spacing` | none, small, default, medium, large, extraLarge, padding |  | Works | Controls the amount of spacing between this element and the preceding element. |
 | `subtitle` | string or array |  | Works | Smaller text shown under the title. Collapsible also takes a list, one line each. |
-| `tag` | object |  | Works | A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. "Missing risk factor", and for the tags in a TagGroup. |
+| `tag` | object |  | Works | A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. "Missing risk factor", for the tags in a TagGroup, and for the badge tags of a List, FactSet, MarkupTable and CardList. |
 | `title` | string |  | Works | Label shown above or on the element. On actions it's the button text. |
 | `tooltip` | string |  | Works | Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name. |
 | `validation` | object |  | Works | Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'. |
@@ -782,7 +782,7 @@ _Cardscript._ Lets a user enter an email.
 | `showWhen` | string |  | Works | Expression; the element shows only when it's true, for example data.count > 0. |
 | `spacing` | none, small, default, medium, large, extraLarge, padding |  | Works | Controls the amount of spacing between this element and the preceding element. |
 | `subtitle` | string or array |  | Works | Smaller text shown under the title. Collapsible also takes a list, one line each. |
-| `tag` | object |  | Works | A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. "Missing risk factor", and for the tags in a TagGroup. |
+| `tag` | object |  | Works | A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. "Missing risk factor", for the tags in a TagGroup, and for the badge tags of a List, FactSet, MarkupTable and CardList. |
 | `title` | string |  | Works | Label shown above or on the element. On actions it's the button text. |
 | `tooltip` | string |  | Works | Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name. |
 | `validation` | object |  | Works | Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'. |
@@ -807,7 +807,7 @@ _Cardscript._ Lets a user enter a telephone number.
 | `showWhen` | string |  | Works | Expression; the element shows only when it's true, for example data.count > 0. |
 | `spacing` | none, small, default, medium, large, extraLarge, padding |  | Works | Controls the amount of spacing between this element and the preceding element. |
 | `subtitle` | string or array |  | Works | Smaller text shown under the title. Collapsible also takes a list, one line each. |
-| `tag` | object |  | Works | A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. "Missing risk factor", and for the tags in a TagGroup. |
+| `tag` | object |  | Works | A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. "Missing risk factor", for the tags in a TagGroup, and for the badge tags of a List, FactSet, MarkupTable and CardList. |
 | `title` | string |  | Works | Label shown above or on the element. On actions it's the button text. |
 | `tooltip` | string |  | Works | Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name. |
 | `validation` | object |  | Works | Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'. |
@@ -831,7 +831,7 @@ _Cardscript._ Lets a user enter a name.
 | `showWhen` | string |  | Works | Expression; the element shows only when it's true, for example data.count > 0. |
 | `spacing` | none, small, default, medium, large, extraLarge, padding |  | Works | Controls the amount of spacing between this element and the preceding element. |
 | `subtitle` | string or array |  | Works | Smaller text shown under the title. Collapsible also takes a list, one line each. |
-| `tag` | object |  | Works | A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. "Missing risk factor", and for the tags in a TagGroup. |
+| `tag` | object |  | Works | A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. "Missing risk factor", for the tags in a TagGroup, and for the badge tags of a List, FactSet, MarkupTable and CardList. |
 | `title` | string |  | Works | Label shown above or on the element. On actions it's the button text. |
 | `tooltip` | string |  | Works | Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name. |
 | `validation` | object |  | Works | Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'. |
@@ -854,7 +854,7 @@ _Adaptive Cards._ Lets a user choose a date.
 | `showWhen` | string |  | Works | Expression; the element shows only when it's true, for example data.count > 0. |
 | `spacing` | none, small, default, medium, large, extraLarge, padding |  | Works | Controls the amount of spacing between this element and the preceding element. |
 | `subtitle` | string or array |  | Works | Smaller text shown under the title. Collapsible also takes a list, one line each. |
-| `tag` | object |  | Works | A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. "Missing risk factor", and for the tags in a TagGroup. |
+| `tag` | object |  | Works | A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. "Missing risk factor", for the tags in a TagGroup, and for the badge tags of a List, FactSet, MarkupTable and CardList. |
 | `theme` | GDS |  | Works | Picker colour theme. |
 | `title` | string |  | Works | Label shown above or on the element. On actions it's the button text. |
 | `tooltip` | string |  | Works | Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name. |
@@ -882,7 +882,7 @@ _Cardscript._ Lets a user enter a telephone number.
 | `showWhen` | string |  | Works | Expression; the element shows only when it's true, for example data.count > 0. |
 | `spacing` | none, small, default, medium, large, extraLarge, padding |  | Works | Controls the amount of spacing between this element and the preceding element. |
 | `subtitle` | string or array |  | Works | Smaller text shown under the title. Collapsible also takes a list, one line each. |
-| `tag` | object |  | Works | A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. "Missing risk factor", and for the tags in a TagGroup. |
+| `tag` | object |  | Works | A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. "Missing risk factor", for the tags in a TagGroup, and for the badge tags of a List, FactSet, MarkupTable and CardList. |
 | `title` | string |  | Works | Label shown above or on the element. On actions it's the button text. |
 | `tooltip` | string |  | Works | Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name. |
 | `validation` | object |  | Works | Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'. |
@@ -901,7 +901,7 @@ _Adaptive Cards._ Lets a user select a time.
 | `showWhen` | string |  | Works | Expression; the element shows only when it's true, for example data.count > 0. |
 | `spacing` | none, small, default, medium, large, extraLarge, padding |  | Works | Controls the amount of spacing between this element and the preceding element. |
 | `subtitle` | string or array |  | Works | Smaller text shown under the title. Collapsible also takes a list, one line each. |
-| `tag` | object |  | Works | A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. "Missing risk factor", and for the tags in a TagGroup. |
+| `tag` | object |  | Works | A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. "Missing risk factor", for the tags in a TagGroup, and for the badge tags of a List, FactSet, MarkupTable and CardList. |
 | `title` | string |  | Works | Label shown above or on the element. On actions it's the button text. |
 | `tooltip` | string |  | Works | Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name. |
 | `validation` | object |  | Works | Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'. |
@@ -980,7 +980,7 @@ _Adaptive Cards._ Allows a user to input a Choice.
 | `spacing` | none, small, default, medium, large, extraLarge, padding |  | Works | Controls the amount of spacing between this element and the preceding element. |
 | `style` | compact, expanded | compact | Works | Style hint for Input.ChoiceSet. |
 | `subtitle` | string or array |  | Works | Smaller text shown under the title. Collapsible also takes a list, one line each. |
-| `tag` | object |  | Works | A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. "Missing risk factor", and for the tags in a TagGroup. |
+| `tag` | object |  | Works | A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. "Missing risk factor", for the tags in a TagGroup, and for the badge tags of a List, FactSet, MarkupTable and CardList. |
 | `title` | string |  | Works | Label shown above or on the element. On actions it's the button text. |
 | `tooltip` | string |  | Works | Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name. |
 | `validation` | object |  | Works | Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'. |
