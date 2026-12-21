@@ -6,7 +6,8 @@
   "Lists and tables",
   "Maps, graphs and media",
   "Inputs",
-  "Actions"
+  "Actions",
+  "Other"
  ],
  "components": {
   "TextBlock": {
@@ -165,7 +166,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Help text shown on an info icon.",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -447,7 +448,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name, for example home.",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -561,7 +562,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name, for example home.",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -632,7 +633,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name, for example home.",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -1300,7 +1301,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name, for example home.",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -1336,7 +1337,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Help text shown on an info icon.",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -2583,7 +2584,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name, for example home.",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -3054,7 +3055,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name, for example home.",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -3174,7 +3175,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Help text shown on an info icon.",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -3485,7 +3486,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name, for example home.",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -3667,7 +3668,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Help text shown on an info icon.",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -3765,7 +3766,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Help text shown on an info icon.",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -3880,7 +3881,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name, for example home.",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -4026,7 +4027,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name, for example home.",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -4107,7 +4108,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Help text shown on an info icon.",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5364,7 +5365,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name, for example home.",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5489,7 +5490,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Help text shown on an info icon.",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5627,7 +5628,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name, for example home.",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5743,7 +5744,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Help text shown on an info icon.",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5863,7 +5864,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name, for example home.",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5979,7 +5980,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Help text shown on an info icon.",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6050,7 +6051,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name, for example home.",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6166,7 +6167,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Help text shown on an info icon.",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6225,7 +6226,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name, for example home.",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6341,7 +6342,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Help text shown on an info icon.",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6391,7 +6392,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name, for example home.",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6518,7 +6519,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Help text shown on an info icon.",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6619,7 +6620,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name, for example home.",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6735,7 +6736,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Help text shown on an info icon.",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6780,7 +6781,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name, for example home.",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6860,7 +6861,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Help text shown on an info icon.",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -7054,7 +7055,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Help text shown on an info icon.",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -7081,7 +7082,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name, for example home.",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
      "status": "notImplemented",
      "adaptiveCards": false
     },
@@ -7191,7 +7192,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name, for example home.",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -7289,7 +7290,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Help text shown on an info icon.",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -7370,7 +7371,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name, for example home.",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -7498,7 +7499,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Help text shown on an info icon.",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -7654,7 +7655,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name, for example home.",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -7734,7 +7735,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Help text shown on an info icon.",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -7788,7 +7789,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name, for example home.",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -7904,7 +7905,7 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Help text shown on an info icon.",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -8297,13 +8298,17 @@
     {
      "name": "style",
      "values": [
-      "positive",
+      "start",
       "primary",
+      "secondary",
+      "quiet",
+      "warning",
+      "positive",
       "standard"
      ],
      "default": null,
      "type": "string",
-     "description": "Visual style.",
+     "description": "Button style: start (green, begins a form or task), primary (blue, the main action), secondary (outlined, e.g. Back or Cancel), quiet (text only, for minor actions) or warning (red, for destructive actions; say what it does, e.g. Delete audit). positive and standard, the Adaptive Cards names, still work as start and secondary. Left out, Submit is start, Cancel, NextTab and PreviousTab are secondary and other actions are primary. color changes the colour but keeps the style.",
      "status": "works",
      "adaptiveCards": true
     },
@@ -8314,6 +8319,24 @@
      "type": "string",
      "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "works",
+     "adaptiveCards": true
+    },
+    {
+     "name": "icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
+     "status": "schemaOnly",
      "adaptiveCards": true
     },
     {
@@ -8383,20 +8406,6 @@
       "decision": "notSupported",
       "reason": "One host, Tymly, so there are no host features to check for."
      }
-    },
-    {
-     "name": "tooltip",
-     "values": [],
-     "default": null,
-     "type": "",
-     "description": "Tooltip on the button.",
-     "status": "adaptiveCardsOnly",
-     "adaptiveCards": true,
-     "decision": {
-      "decision": "add",
-      "story": 34933,
-      "reason": "Help text on buttons, the same as the shared tooltip attribute."
-     }
     }
    ]
   },
@@ -8463,13 +8472,17 @@
     {
      "name": "style",
      "values": [
-      "positive",
+      "start",
       "primary",
+      "secondary",
+      "quiet",
+      "warning",
+      "positive",
       "standard"
      ],
      "default": null,
      "type": "string",
-     "description": "Visual style.",
+     "description": "Button style: start (green, begins a form or task), primary (blue, the main action), secondary (outlined, e.g. Back or Cancel), quiet (text only, for minor actions) or warning (red, for destructive actions; say what it does, e.g. Delete audit). positive and standard, the Adaptive Cards names, still work as start and secondary. Left out, Submit is start, Cancel, NextTab and PreviousTab are secondary and other actions are primary. color changes the colour but keeps the style.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -8480,6 +8493,24 @@
      "type": "string",
      "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
+     "status": "schemaOnly",
      "adaptiveCards": false
     }
    ]
@@ -8565,13 +8596,17 @@
     {
      "name": "style",
      "values": [
-      "positive",
+      "start",
       "primary",
+      "secondary",
+      "quiet",
+      "warning",
+      "positive",
       "standard"
      ],
      "default": null,
      "type": "string",
-     "description": "Visual style.",
+     "description": "Button style: start (green, begins a form or task), primary (blue, the main action), secondary (outlined, e.g. Back or Cancel), quiet (text only, for minor actions) or warning (red, for destructive actions; say what it does, e.g. Delete audit). positive and standard, the Adaptive Cards names, still work as start and secondary. Left out, Submit is start, Cancel, NextTab and PreviousTab are secondary and other actions are primary. color changes the colour but keeps the style.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -8582,6 +8617,24 @@
      "type": "string",
      "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
+     "status": "schemaOnly",
      "adaptiveCards": false
     }
    ]
@@ -8667,13 +8720,17 @@
     {
      "name": "style",
      "values": [
-      "positive",
+      "start",
       "primary",
+      "secondary",
+      "quiet",
+      "warning",
+      "positive",
       "standard"
      ],
      "default": null,
      "type": "string",
-     "description": "Visual style.",
+     "description": "Button style: start (green, begins a form or task), primary (blue, the main action), secondary (outlined, e.g. Back or Cancel), quiet (text only, for minor actions) or warning (red, for destructive actions; say what it does, e.g. Delete audit). positive and standard, the Adaptive Cards names, still work as start and secondary. Left out, Submit is start, Cancel, NextTab and PreviousTab are secondary and other actions are primary. color changes the colour but keeps the style.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -8684,6 +8741,24 @@
      "type": "string",
      "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
+     "status": "schemaOnly",
      "adaptiveCards": false
     }
    ]
@@ -8751,13 +8826,17 @@
     {
      "name": "style",
      "values": [
-      "positive",
+      "start",
       "primary",
+      "secondary",
+      "quiet",
+      "warning",
+      "positive",
       "standard"
      ],
      "default": null,
      "type": "string",
-     "description": "Visual style.",
+     "description": "Button style: start (green, begins a form or task), primary (blue, the main action), secondary (outlined, e.g. Back or Cancel), quiet (text only, for minor actions) or warning (red, for destructive actions; say what it does, e.g. Delete audit). positive and standard, the Adaptive Cards names, still work as start and secondary. Left out, Submit is start, Cancel, NextTab and PreviousTab are secondary and other actions are primary. color changes the colour but keeps the style.",
      "status": "works",
      "adaptiveCards": true
     },
@@ -8777,6 +8856,24 @@
      "type": "string",
      "description": "The URL to open.",
      "status": "works",
+     "adaptiveCards": true
+    },
+    {
+     "name": "icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
+     "status": "schemaOnly",
      "adaptiveCards": true
     },
     {
@@ -8831,20 +8928,6 @@
      "decision": {
       "decision": "notSupported",
       "reason": "One host, Tymly, so there are no host features to check for."
-     }
-    },
-    {
-     "name": "tooltip",
-     "values": [],
-     "default": null,
-     "type": "",
-     "description": "Tooltip on the button.",
-     "status": "adaptiveCardsOnly",
-     "adaptiveCards": true,
-     "decision": {
-      "decision": "add",
-      "story": 34933,
-      "reason": "Help text on buttons, the same as the shared tooltip attribute."
      }
     }
    ]
@@ -9066,13 +9149,17 @@
     {
      "name": "style",
      "values": [
-      "positive",
+      "start",
       "primary",
+      "secondary",
+      "quiet",
+      "warning",
+      "positive",
       "standard"
      ],
      "default": null,
      "type": "string",
-     "description": "Visual style.",
+     "description": "Button style: start (green, begins a form or task), primary (blue, the main action), secondary (outlined, e.g. Back or Cancel), quiet (text only, for minor actions) or warning (red, for destructive actions; say what it does, e.g. Delete audit). positive and standard, the Adaptive Cards names, still work as start and secondary. Left out, Submit is start, Cancel, NextTab and PreviousTab are secondary and other actions are primary. color changes the colour but keeps the style.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -9092,6 +9179,24 @@
      "type": "string",
      "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
+     "status": "schemaOnly",
      "adaptiveCards": false
     }
    ]
@@ -9177,13 +9282,17 @@
     {
      "name": "style",
      "values": [
-      "positive",
+      "start",
       "primary",
+      "secondary",
+      "quiet",
+      "warning",
+      "positive",
       "standard"
      ],
      "default": null,
      "type": "string",
-     "description": "Visual style.",
+     "description": "Button style: start (green, begins a form or task), primary (blue, the main action), secondary (outlined, e.g. Back or Cancel), quiet (text only, for minor actions) or warning (red, for destructive actions; say what it does, e.g. Delete audit). positive and standard, the Adaptive Cards names, still work as start and secondary. Left out, Submit is start, Cancel, NextTab and PreviousTab are secondary and other actions are primary. color changes the colour but keeps the style.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -9194,6 +9303,24 @@
      "type": "string",
      "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
+     "status": "schemaOnly",
      "adaptiveCards": false
     }
    ]
@@ -9261,13 +9388,17 @@
     {
      "name": "style",
      "values": [
-      "positive",
+      "start",
       "primary",
+      "secondary",
+      "quiet",
+      "warning",
+      "positive",
       "standard"
      ],
      "default": null,
      "type": "string",
-     "description": "Visual style.",
+     "description": "Button style: start (green, begins a form or task), primary (blue, the main action), secondary (outlined, e.g. Back or Cancel), quiet (text only, for minor actions) or warning (red, for destructive actions; say what it does, e.g. Delete audit). positive and standard, the Adaptive Cards names, still work as start and secondary. Left out, Submit is start, Cancel, NextTab and PreviousTab are secondary and other actions are primary. color changes the colour but keeps the style.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -9278,6 +9409,24 @@
      "type": "string",
      "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
+     "status": "schemaOnly",
      "adaptiveCards": false
     }
    ]
@@ -9345,13 +9494,17 @@
     {
      "name": "style",
      "values": [
-      "positive",
+      "start",
       "primary",
+      "secondary",
+      "quiet",
+      "warning",
+      "positive",
       "standard"
      ],
      "default": null,
      "type": "string",
-     "description": "Visual style.",
+     "description": "Button style: start (green, begins a form or task), primary (blue, the main action), secondary (outlined, e.g. Back or Cancel), quiet (text only, for minor actions) or warning (red, for destructive actions; say what it does, e.g. Delete audit). positive and standard, the Adaptive Cards names, still work as start and secondary. Left out, Submit is start, Cancel, NextTab and PreviousTab are secondary and other actions are primary. color changes the colour but keeps the style.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -9362,6 +9515,24 @@
      "type": "string",
      "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
+     "status": "schemaOnly",
      "adaptiveCards": false
     }
    ]
@@ -9429,13 +9600,17 @@
     {
      "name": "style",
      "values": [
-      "positive",
+      "start",
       "primary",
+      "secondary",
+      "quiet",
+      "warning",
+      "positive",
       "standard"
      ],
      "default": null,
      "type": "string",
-     "description": "Visual style.",
+     "description": "Button style: start (green, begins a form or task), primary (blue, the main action), secondary (outlined, e.g. Back or Cancel), quiet (text only, for minor actions) or warning (red, for destructive actions; say what it does, e.g. Delete audit). positive and standard, the Adaptive Cards names, still work as start and secondary. Left out, Submit is start, Cancel, NextTab and PreviousTab are secondary and other actions are primary. color changes the colour but keeps the style.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -9446,6 +9621,24 @@
      "type": "string",
      "description": "Label shown above or on the element. On actions it's the button text.",
      "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
+     "status": "schemaOnly",
      "adaptiveCards": false
     }
    ]
@@ -9807,6 +10000,117 @@
     "story": 34955,
     "reason": "Show or hide elements with a button without a data field to drive showWhen."
    }
+  },
+  "ButtonStyle": {
+   "group": "Other",
+   "origin": "Cardscript",
+   "inSchema": true,
+   "hasBuilder": false,
+   "description": "Button style: `start` (green, begins a form or task), `primary` (blue, the main action), `secondary` (outlined, e.g. Back or Cancel), `quiet` (text only, for minor actions) or `warning` (red, for destructive actions; say what it does, e.g. Delete audit). `positive` and `standard`, the Adaptive Cards names, still work as `start` and `secondary`. Left out, Submit is `start`, Cancel, NextTab and PreviousTab are `secondary` and other actions are `primary`. `color` changes the colour but keeps the style.",
+   "attributes": []
+  },
+  "Chip": {
+   "group": "Other",
+   "origin": "Cardscript",
+   "inSchema": true,
+   "hasBuilder": false,
+   "description": "Retired: use Tag. Kept until cardscript-to-quasar no longer builds it, then removed (sc-34765).",
+   "attributes": [
+    {
+     "name": "color",
+     "values": [
+      "brand",
+      "ok",
+      "warn",
+      "danger",
+      "info",
+      "grey",
+      "live",
+      "link",
+      "accent",
+      "good",
+      "warning",
+      "attention",
+      "light",
+      "standard",
+      "dark",
+      "black"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Colour name: a design token (brand, ok, warn, danger, info, grey, live, link). The Adaptive Cards names (accent, good, warning, attention, light, standard, dark, black) still work.",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
+     "name": "icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
+     "name": "spacing",
+     "values": [
+      "none",
+      "small",
+      "default",
+      "medium",
+      "large",
+      "extraLarge",
+      "padding"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Space above and below the tag. When not set, the tag has even space all round.",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
+     "name": "style",
+     "values": [
+      "badge"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Visual style.",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
+     "name": "text",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Text to be displayed in chip.",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
+     "name": "topSpacing",
+     "values": [
+      "medium",
+      "none",
+      "small"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Retired: use spacing.",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    }
+   ]
   }
  },
  "adaptiveCardsDecisions": {

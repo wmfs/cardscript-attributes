@@ -1,3 +1,10 @@
+## [1.8.0](https://github.com/wmfs/cardscript-attributes/compare/v1.7.1...v1.8.0) (2026-12-21)
+
+### Build system dependencies :hammer:
+
+* [sc-34933] regenerate the reference against cardscript-schema 1.51.0 and cardscript-to-quasar 1.288.0 ([cec22b8](https://github.com/wmfs/cardscript-attributes/commit/cec22b86d106039eb5a103657cb235f796796ef4))
+* **deps:** update [@wmfs](https://github.com/wmfs) deps ([5de0ae6](https://github.com/wmfs/cardscript-attributes/commit/5de0ae6b051259fffdf485e78dd98ee416b1ce32))
+
 ## [1.7.1](https://github.com/wmfs/cardscript-attributes/compare/v1.7.0...v1.7.1) (2026-12-18)
 
 ### Bug Fix(es) :bug:
