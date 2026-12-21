@@ -1,3 +1,9 @@
+## [1.9.0](https://github.com/wmfs/cardscript-attributes/compare/v1.8.0...v1.9.0) (2026-12-21)
+
+### New Feature(s) :rocket:
+
+* [sc-34765] Chip → Tag and TagGroup, and Icon size and altText ([#9](https://github.com/wmfs/cardscript-attributes/issues/9)) ([28c62da](https://github.com/wmfs/cardscript-attributes/commit/28c62dae2d982935056d08912e757289d4ef803a))
+
 ## [1.8.0](https://github.com/wmfs/cardscript-attributes/compare/v1.7.1...v1.8.0) (2026-12-21)
 
 ### Build system dependencies :hammer:
