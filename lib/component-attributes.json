@@ -1288,15 +1288,6 @@
      }
     },
     {
-     "name": "facts[].badge",
-     "values": [],
-     "default": null,
-     "type": "array",
-     "description": "Tags shown under the fact. Each takes the same attributes as a Tag, apart from type and spacing.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
      "name": "facts[].choices",
      "values": [],
      "default": null,
@@ -1338,6 +1329,15 @@
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "facts[].tags",
+     "values": [],
+     "default": null,
+     "type": "array",
+     "description": "Tags shown under the fact. Each takes the same attributes as a Tag, apart from type and spacing.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -2292,41 +2292,6 @@
    "description": "A container which expands when clicked on to show a card.",
    "attributes": [
     {
-     "name": "badge",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Text shown in a badge next to the title.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "badgeColor",
-     "values": [
-      "brand",
-      "ok",
-      "warn",
-      "danger",
-      "info",
-      "grey",
-      "live",
-      "link",
-      "accent",
-      "good",
-      "warning",
-      "attention",
-      "light",
-      "standard",
-      "dark",
-      "black"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Colour name: a design token (brand, ok, warn, danger, info, grey, live, link). The Adaptive Cards names (accent, good, warning, attention, light, standard, dark, black) still work.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
      "name": "card",
      "values": [],
      "default": null,
@@ -2354,11 +2319,82 @@
      "adaptiveCards": false
     },
     {
+     "name": "tags",
+     "values": [],
+     "default": null,
+     "type": "array",
+     "description": "Tags shown beside the title. Each takes the same attributes as a Tag, apart from type and spacing.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "title",
      "values": [],
      "default": null,
      "type": "string",
      "description": "Label shown above or on the element. On actions it's the button text.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tags[].color",
+     "values": [
+      "brand",
+      "ok",
+      "warn",
+      "danger",
+      "info",
+      "grey",
+      "live",
+      "link",
+      "accent",
+      "good",
+      "warning",
+      "attention",
+      "light",
+      "standard",
+      "dark",
+      "black"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Colour name, mapped to a Quasar colour.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tags[].icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tags[].outline",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Outlined rather than filled.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tags[].showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tags[].text",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Text to show or copy.",
      "status": "works",
      "adaptiveCards": false
     }
@@ -2865,15 +2901,6 @@
      "adaptiveCards": false
     },
     {
-     "name": "templates.badge",
-     "values": [],
-     "default": null,
-     "type": "string or object or array",
-     "description": "Badge text, or one badge or a list of badges with text, color, icon, outline and showWhen.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
      "name": "templates.label",
      "values": [],
      "default": null,
@@ -2901,7 +2928,16 @@
      "adaptiveCards": false
     },
     {
-     "name": "templates.badge[].color",
+     "name": "templates.tags",
+     "values": [],
+     "default": null,
+     "type": "array",
+     "description": "Tags shown on each item. Each takes the same attributes as a Tag, apart from type and spacing.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "templates.tags[].color",
      "values": [
       "brand",
       "ok",
@@ -2922,21 +2958,21 @@
      ],
      "default": null,
      "type": "string",
-     "description": "Colour name: a design token (brand, ok, warn, danger, info, grey, live, link). The Adaptive Cards names (accent, good, warning, attention, light, standard, dark, black) still work.",
+     "description": "Colour name, mapped to a Quasar colour.",
      "status": "works",
      "adaptiveCards": false
     },
     {
-     "name": "templates.badge[].icon",
+     "name": "templates.tags[].icon",
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Material icon name.",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
      "status": "works",
      "adaptiveCards": false
     },
     {
-     "name": "templates.badge[].outline",
+     "name": "templates.tags[].outline",
      "values": [],
      "default": null,
      "type": "boolean",
@@ -2945,7 +2981,7 @@
      "adaptiveCards": false
     },
     {
-     "name": "templates.badge[].showWhen",
+     "name": "templates.tags[].showWhen",
      "values": [],
      "default": null,
      "type": "string",
@@ -2954,7 +2990,7 @@
      "adaptiveCards": false
     },
     {
-     "name": "templates.badge[].text",
+     "name": "templates.tags[].text",
      "values": [],
      "default": null,
      "type": "string",
@@ -3300,8 +3336,8 @@
      "name": "columns[].flag",
      "values": [],
      "default": null,
-     "type": "string",
-     "description": "Show a flag on the item.",
+     "type": "object",
+     "description": "A tag shown in the cell when the row's field has value. Takes the same attributes as a Tag, apart from type, spacing and showWhen.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -3648,15 +3684,6 @@
      "adaptiveCards": false
     },
     {
-     "name": "columns[].badge",
-     "values": [],
-     "default": null,
-     "type": "array",
-     "description": "Tags shown in the cell. Each takes the same attributes as a Tag, apart from type and spacing.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
      "name": "columns[].choices",
      "values": [],
      "default": null,
@@ -3706,6 +3733,15 @@
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "columns[].tags",
+     "values": [],
+     "default": null,
+     "type": "array",
+     "description": "Tags shown in the cell. Each takes the same attributes as a Tag, apart from type and spacing.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -4029,7 +4065,7 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "Template for how each record is shown: title, subtitle, icon, avatar and badge.",
+     "description": "Template for how each record is shown: title, subtitle, icon, avatar and tags.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -4088,15 +4124,6 @@
      "adaptiveCards": false
     },
     {
-     "name": "instanceTemplate.badge",
-     "values": [],
-     "default": null,
-     "type": "array",
-     "description": "Tags shown on each record. Each takes the same attributes as a Tag, apart from type and spacing.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
      "name": "instanceTemplate.disableDelete",
      "values": [],
      "default": null,
@@ -4150,6 +4177,15 @@
      "default": null,
      "type": "string",
      "description": "Hint text under the title.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "instanceTemplate.tags",
+     "values": [],
+     "default": null,
+     "type": "array",
+     "description": "Tags shown on each record. Each takes the same attributes as a Tag, apart from type and spacing.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5438,7 +5474,7 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", for the tags in a TagGroup, and for the badge tags of a List, FactSet, MarkupTable and CardList.",
+     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", for the tags in a TagGroup, and for the tags of a List, FactSet, MarkupTable, CardList and Collapsible.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5692,7 +5728,7 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", for the tags in a TagGroup, and for the badge tags of a List, FactSet, MarkupTable and CardList.",
+     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", for the tags in a TagGroup, and for the tags of a List, FactSet, MarkupTable, CardList and Collapsible.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5928,7 +5964,7 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", for the tags in a TagGroup, and for the badge tags of a List, FactSet, MarkupTable and CardList.",
+     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", for the tags in a TagGroup, and for the tags of a List, FactSet, MarkupTable, CardList and Collapsible.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6115,7 +6151,7 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", for the tags in a TagGroup, and for the badge tags of a List, FactSet, MarkupTable and CardList.",
+     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", for the tags in a TagGroup, and for the tags of a List, FactSet, MarkupTable, CardList and Collapsible.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6290,7 +6326,7 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", for the tags in a TagGroup, and for the badge tags of a List, FactSet, MarkupTable and CardList.",
+     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", for the tags in a TagGroup, and for the tags of a List, FactSet, MarkupTable, CardList and Collapsible.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6456,7 +6492,7 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", for the tags in a TagGroup, and for the badge tags of a List, FactSet, MarkupTable and CardList.",
+     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", for the tags in a TagGroup, and for the tags of a List, FactSet, MarkupTable, CardList and Collapsible.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6684,7 +6720,7 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", for the tags in a TagGroup, and for the badge tags of a List, FactSet, MarkupTable and CardList.",
+     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", for the tags in a TagGroup, and for the tags of a List, FactSet, MarkupTable, CardList and Collapsible.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6809,7 +6845,7 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", for the tags in a TagGroup, and for the badge tags of a List, FactSet, MarkupTable and CardList.",
+     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", for the tags in a TagGroup, and for the tags of a List, FactSet, MarkupTable, CardList and Collapsible.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -7447,7 +7483,7 @@
      "values": [],
      "default": null,
      "type": "object",
-     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", for the tags in a TagGroup, and for the badge tags of a List, FactSet, MarkupTable and CardList.",
+     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", for the tags in a TagGroup, and for the tags of a List, FactSet, MarkupTable, CardList and Collapsible.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -9974,109 +10010,6 @@
    "hasBuilder": false,
    "description": "Button style: `start` (green, begins a form or task), `primary` (blue, the main action), `secondary` (outlined, e.g. Back or Cancel), `quiet` (text only, for minor actions) or `warning` (red, for destructive actions; say what it does, e.g. Delete audit). `positive` and `standard`, the Adaptive Cards names, still work as `start` and `secondary`. Left out, Submit is `start`, Cancel, NextTab and PreviousTab are `secondary` and other actions are `primary`. `color` changes the colour but keeps the style.",
    "attributes": []
-  },
-  "Chip": {
-   "group": "Other",
-   "origin": "Cardscript",
-   "inSchema": true,
-   "hasBuilder": false,
-   "description": "Retired: use Tag. Kept until cardscript-to-quasar no longer builds it, then removed (sc-34765).",
-   "attributes": [
-    {
-     "name": "color",
-     "values": [
-      "brand",
-      "ok",
-      "warn",
-      "danger",
-      "info",
-      "grey",
-      "live",
-      "link",
-      "accent",
-      "good",
-      "warning",
-      "attention",
-      "light",
-      "standard",
-      "dark",
-      "black"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Colour name: a design token (brand, ok, warn, danger, info, grey, live, link). The Adaptive Cards names (accent, good, warning, attention, light, standard, dark, black) still work.",
-     "status": "schemaOnly",
-     "adaptiveCards": false
-    },
-    {
-     "name": "icon",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
-     "status": "schemaOnly",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "schemaOnly",
-     "adaptiveCards": false
-    },
-    {
-     "name": "spacing",
-     "values": [
-      "none",
-      "small",
-      "default",
-      "medium",
-      "large",
-      "extraLarge",
-      "padding"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Space above and below the tag. When not set, the tag has even space all round.",
-     "status": "schemaOnly",
-     "adaptiveCards": false
-    },
-    {
-     "name": "style",
-     "values": [
-      "badge"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Visual style.",
-     "status": "schemaOnly",
-     "adaptiveCards": false
-    },
-    {
-     "name": "text",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Text to be displayed in chip.",
-     "status": "schemaOnly",
-     "adaptiveCards": false
-    },
-    {
-     "name": "topSpacing",
-     "values": [
-      "medium",
-      "none",
-      "small"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Retired: use spacing.",
-     "status": "schemaOnly",
-     "adaptiveCards": false
-    }
-   ]
   }
  },
  "adaptiveCardsDecisions": {
