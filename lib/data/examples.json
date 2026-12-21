@@ -903,7 +903,7 @@
            },
            {
             "type": "TextBlock",
-            "text": "<b>How to extend or improve:</b> One status style: pill, bold, tint of the colour with same-hue dark text, grey when no colour is set. Never use colour alone to give meaning: the text says what the tag means. List, FactSet and MarkupTable badges still have their own builder: move them onto Tag.",
+            "text": "<b>How to extend or improve:</b> One status style: pill, bold, tint of the colour with same-hue dark text, grey when no colour is set. Never use colour alone to give meaning: the text says what the tag means.",
             "size": "small",
             "spacing": "small"
            }
@@ -3347,16 +3347,24 @@
          },
          {
           "type": "Collapsible",
-          "title": "With subtitle and badge",
+          "title": "With subtitle and tags",
           "subtitle": "subtitle text",
-          "badge": "3",
-          "badgeColor": "danger",
+          "tags": [
+           {
+            "text": "3",
+            "color": "danger"
+           },
+           {
+            "text": "Draft",
+            "outline": true
+           }
+          ],
           "card": {
            "type": "AdaptiveCard",
            "body": [
             {
              "type": "TextBlock",
-             "text": "Badge shows a count.",
+             "text": "Tags beside the title, like a List's: a count, a status.",
              "spacing": "none"
             }
            ]
@@ -3404,7 +3412,12 @@
            {
             "type": "Collapsible",
             "title": "Collapsible",
-            "badge": "2",
+            "tags": [
+             {
+              "text": "2",
+              "color": "brand"
+             }
+            ],
             "card": {
              "type": "AdaptiveCard",
              "body": [
@@ -3414,8 +3427,7 @@
                "spacing": "none"
               }
              ]
-            },
-            "badgeColor": "brand"
+            }
            },
            {
             "type": "TextBlock",
@@ -3427,7 +3439,12 @@
            {
             "type": "Collapsible",
             "title": "Collapsible",
-            "badge": "2",
+            "tags": [
+             {
+              "text": "2",
+              "color": "ok"
+             }
+            ],
             "card": {
              "type": "AdaptiveCard",
              "body": [
@@ -3437,8 +3454,7 @@
                "spacing": "none"
               }
              ]
-            },
-            "badgeColor": "ok"
+            }
            },
            {
             "type": "TextBlock",
@@ -3450,7 +3466,12 @@
            {
             "type": "Collapsible",
             "title": "Collapsible",
-            "badge": "2",
+            "tags": [
+             {
+              "text": "2",
+              "color": "warn"
+             }
+            ],
             "card": {
              "type": "AdaptiveCard",
              "body": [
@@ -3460,8 +3481,7 @@
                "spacing": "none"
               }
              ]
-            },
-            "badgeColor": "warn"
+            }
            },
            {
             "type": "TextBlock",
@@ -3473,7 +3493,12 @@
            {
             "type": "Collapsible",
             "title": "Collapsible",
-            "badge": "2",
+            "tags": [
+             {
+              "text": "2",
+              "color": "danger"
+             }
+            ],
             "card": {
              "type": "AdaptiveCard",
              "body": [
@@ -3483,8 +3508,7 @@
                "spacing": "none"
               }
              ]
-            },
-            "badgeColor": "danger"
+            }
            },
            {
             "type": "TextBlock",
@@ -3496,7 +3520,12 @@
            {
             "type": "Collapsible",
             "title": "Collapsible",
-            "badge": "2",
+            "tags": [
+             {
+              "text": "2",
+              "color": "info"
+             }
+            ],
             "card": {
              "type": "AdaptiveCard",
              "body": [
@@ -3506,8 +3535,7 @@
                "spacing": "none"
               }
              ]
-            },
-            "badgeColor": "info"
+            }
            },
            {
             "type": "TextBlock",
@@ -3519,7 +3547,12 @@
            {
             "type": "Collapsible",
             "title": "Collapsible",
-            "badge": "2",
+            "tags": [
+             {
+              "text": "2",
+              "color": "grey"
+             }
+            ],
             "card": {
              "type": "AdaptiveCard",
              "body": [
@@ -3529,8 +3562,7 @@
                "spacing": "none"
               }
              ]
-            },
-            "badgeColor": "grey"
+            }
            },
            {
             "type": "TextBlock",
@@ -3542,7 +3574,12 @@
            {
             "type": "Collapsible",
             "title": "Collapsible",
-            "badge": "2",
+            "tags": [
+             {
+              "text": "2",
+              "color": "live"
+             }
+            ],
             "card": {
              "type": "AdaptiveCard",
              "body": [
@@ -3552,8 +3589,7 @@
                "spacing": "none"
               }
              ]
-            },
-            "badgeColor": "live"
+            }
            },
            {
             "type": "TextBlock",
@@ -3565,7 +3601,12 @@
            {
             "type": "Collapsible",
             "title": "Collapsible",
-            "badge": "2",
+            "tags": [
+             {
+              "text": "2",
+              "color": "link"
+             }
+            ],
             "card": {
              "type": "AdaptiveCard",
              "body": [
@@ -3575,8 +3616,7 @@
                "spacing": "none"
               }
              ]
-            },
-            "badgeColor": "link"
+            }
            },
            {
             "type": "TextBlock",
@@ -3588,7 +3628,12 @@
            {
             "type": "Collapsible",
             "title": "Collapsible",
-            "badge": "2",
+            "tags": [
+             {
+              "text": "2",
+              "color": "accent"
+             }
+            ],
             "card": {
              "type": "AdaptiveCard",
              "body": [
@@ -3598,8 +3643,7 @@
                "spacing": "none"
               }
              ]
-            },
-            "badgeColor": "accent"
+            }
            },
            {
             "type": "TextBlock",
@@ -3611,7 +3655,12 @@
            {
             "type": "Collapsible",
             "title": "Collapsible",
-            "badge": "2",
+            "tags": [
+             {
+              "text": "2",
+              "color": "good"
+             }
+            ],
             "card": {
              "type": "AdaptiveCard",
              "body": [
@@ -3621,8 +3670,7 @@
                "spacing": "none"
               }
              ]
-            },
-            "badgeColor": "good"
+            }
            },
            {
             "type": "TextBlock",
@@ -3634,7 +3682,12 @@
            {
             "type": "Collapsible",
             "title": "Collapsible",
-            "badge": "2",
+            "tags": [
+             {
+              "text": "2",
+              "color": "warning"
+             }
+            ],
             "card": {
              "type": "AdaptiveCard",
              "body": [
@@ -3644,8 +3697,7 @@
                "spacing": "none"
               }
              ]
-            },
-            "badgeColor": "warning"
+            }
            },
            {
             "type": "TextBlock",
@@ -3657,7 +3709,12 @@
            {
             "type": "Collapsible",
             "title": "Collapsible",
-            "badge": "2",
+            "tags": [
+             {
+              "text": "2",
+              "color": "attention"
+             }
+            ],
             "card": {
              "type": "AdaptiveCard",
              "body": [
@@ -3667,8 +3724,7 @@
                "spacing": "none"
               }
              ]
-            },
-            "badgeColor": "attention"
+            }
            },
            {
             "type": "TextBlock",
@@ -3680,7 +3736,12 @@
            {
             "type": "Collapsible",
             "title": "Collapsible",
-            "badge": "2",
+            "tags": [
+             {
+              "text": "2",
+              "color": "light"
+             }
+            ],
             "card": {
              "type": "AdaptiveCard",
              "body": [
@@ -3690,8 +3751,7 @@
                "spacing": "none"
               }
              ]
-            },
-            "badgeColor": "light"
+            }
            },
            {
             "type": "TextBlock",
@@ -3703,7 +3763,12 @@
            {
             "type": "Collapsible",
             "title": "Collapsible",
-            "badge": "2",
+            "tags": [
+             {
+              "text": "2",
+              "color": "standard"
+             }
+            ],
             "card": {
              "type": "AdaptiveCard",
              "body": [
@@ -3713,8 +3778,7 @@
                "spacing": "none"
               }
              ]
-            },
-            "badgeColor": "standard"
+            }
            },
            {
             "type": "TextBlock",
@@ -3726,7 +3790,12 @@
            {
             "type": "Collapsible",
             "title": "Collapsible",
-            "badge": "2",
+            "tags": [
+             {
+              "text": "2",
+              "color": "dark"
+             }
+            ],
             "card": {
              "type": "AdaptiveCard",
              "body": [
@@ -3736,8 +3805,7 @@
                "spacing": "none"
               }
              ]
-            },
-            "badgeColor": "dark"
+            }
            },
            {
             "type": "TextBlock",
@@ -3749,7 +3817,12 @@
            {
             "type": "Collapsible",
             "title": "Collapsible",
-            "badge": "2",
+            "tags": [
+             {
+              "text": "2",
+              "color": "black"
+             }
+            ],
             "card": {
              "type": "AdaptiveCard",
              "body": [
@@ -3759,8 +3832,7 @@
                "spacing": "none"
               }
              ]
-            },
-            "badgeColor": "black"
+            }
            }
           ]
          },
@@ -4921,7 +4993,7 @@
         "body": [
          {
           "type": "TextBlock",
-          "text": "listStyle: list with badges, stamp, launches, click to launch",
+          "text": "listStyle: list with tags, stamp, launches, click to launch",
           "size": "small",
           "weight": "bolder",
           "spacing": "medium"
@@ -4940,7 +5012,7 @@
             "Fat {{ item.fat }}g · Carbs {{ item.carbs }}g"
            ],
            "stamp": "{{ item.calcium }} calcium",
-           "badge": [
+           "tags": [
             {
              "text": "{{ item.iron }} iron",
              "color": "brand"
@@ -4977,7 +5049,7 @@
            ],
            "stamp": "{{ item.calcium }} calcium",
            "badgePosition": "top",
-           "badge": [
+           "tags": [
             {
              "text": "Fire",
              "color": "warn"
@@ -9994,7 +10066,88 @@
          },
          {
           "type": "TextBlock",
-          "text": "Button colours (color) and styles (style)",
+          "text": "Button styles (style): start, primary, secondary, quiet, warning",
+          "size": "small",
+          "weight": "bolder",
+          "spacing": "medium"
+         },
+         {
+          "type": "ActionSet",
+          "actionStyle": "buttons",
+          "actions": [
+           {
+            "type": "Action.PushCard",
+            "title": "Start now",
+            "style": "start",
+            "stateMachineName": "cardscript_testLaunch",
+            "input": {}
+           },
+           {
+            "type": "Action.PushCard",
+            "title": "Continue",
+            "style": "primary",
+            "stateMachineName": "cardscript_testLaunch",
+            "input": {}
+           },
+           {
+            "type": "Action.PushCard",
+            "title": "Back",
+            "style": "secondary",
+            "stateMachineName": "cardscript_testLaunch",
+            "input": {}
+           },
+           {
+            "type": "Action.PushCard",
+            "title": "Skip this step",
+            "style": "quiet",
+            "stateMachineName": "cardscript_testLaunch",
+            "input": {}
+           },
+           {
+            "type": "Action.PushCard",
+            "title": "Delete audit",
+            "style": "warning",
+            "stateMachineName": "cardscript_testLaunch",
+            "input": {}
+           }
+          ]
+         },
+         {
+          "type": "TextBlock",
+          "text": "Icons (icon) and tooltips (tooltip). With no title, an icon is a round button named by its tooltip",
+          "size": "small",
+          "weight": "bolder",
+          "spacing": "medium"
+         },
+         {
+          "type": "ActionSet",
+          "actionStyle": "buttons",
+          "actions": [
+           {
+            "type": "Action.PrintCard",
+            "title": "Print",
+            "icon": "print",
+            "style": "secondary",
+            "tooltip": "Print this card"
+           },
+           {
+            "type": "Action.CopyToClipboard",
+            "title": "Copy reference",
+            "icon": "content_copy",
+            "style": "quiet",
+            "text": "FSERF6/2025"
+           },
+           {
+            "type": "Action.PrintCard",
+            "icon": "print",
+            "style": "quiet",
+            "tooltip": "Print this card"
+           }
+          ]
+         },
+         {
+          "type": "TextBlock",
+          "text": "Button colours (color) and the old style names (positive, standard)",
           "size": "small",
           "weight": "bolder",
           "spacing": "medium"
@@ -10067,13 +10220,6 @@
           "actions": [
            {
             "type": "Action.PushCard",
-            "title": "style: standard",
-            "style": "standard",
-            "stateMachineName": "cardscript_testLaunch",
-            "input": {}
-           },
-           {
-            "type": "Action.PushCard",
             "title": "style: positive",
             "style": "positive",
             "stateMachineName": "cardscript_testLaunch",
@@ -10081,8 +10227,8 @@
            },
            {
             "type": "Action.PushCard",
-            "title": "style: primary",
-            "style": "primary",
+            "title": "style: standard",
+            "style": "standard",
             "stateMachineName": "cardscript_testLaunch",
             "input": {}
            }
@@ -10325,10 +10471,10 @@
             "actions": [
              {
               "type": "Action.PushCard",
-              "title": "style: positive",
+              "title": "style: start",
               "stateMachineName": "cardscript_testLaunch",
               "input": {},
-              "style": "positive"
+              "style": "start"
              }
             ]
            },
@@ -10342,6 +10488,58 @@
               "stateMachineName": "cardscript_testLaunch",
               "input": {},
               "style": "primary"
+             }
+            ]
+           },
+           {
+            "type": "ActionSet",
+            "actionStyle": "buttons",
+            "actions": [
+             {
+              "type": "Action.PushCard",
+              "title": "style: secondary",
+              "stateMachineName": "cardscript_testLaunch",
+              "input": {},
+              "style": "secondary"
+             }
+            ]
+           },
+           {
+            "type": "ActionSet",
+            "actionStyle": "buttons",
+            "actions": [
+             {
+              "type": "Action.PushCard",
+              "title": "style: quiet",
+              "stateMachineName": "cardscript_testLaunch",
+              "input": {},
+              "style": "quiet"
+             }
+            ]
+           },
+           {
+            "type": "ActionSet",
+            "actionStyle": "buttons",
+            "actions": [
+             {
+              "type": "Action.PushCard",
+              "title": "style: warning",
+              "stateMachineName": "cardscript_testLaunch",
+              "input": {},
+              "style": "warning"
+             }
+            ]
+           },
+           {
+            "type": "ActionSet",
+            "actionStyle": "buttons",
+            "actions": [
+             {
+              "type": "Action.PushCard",
+              "title": "style: positive",
+              "stateMachineName": "cardscript_testLaunch",
+              "input": {},
+              "style": "positive"
              }
             ]
            },
@@ -10373,7 +10571,7 @@
            },
            {
             "type": "TextBlock",
-            "text": "<b>How to extend or improve:</b> Map style names to the design system buttons: start (green, for beginning a form), secondary, quiet and warning (named destructive actions). Add icons, a confirmation option with named buttons ('Dismiss task' / 'Keep task') and an undo toast. Card-level 'actions' (bottom of every card) should support 'Continue' and 'Save as draft' wording.",
+            "text": "<b>How to extend or improve:</b> Card-level 'actions' (bottom of every card) take any title, so 'Continue' works as it is (this card uses it). Still to do: a 'Save as draft' action (needs a save action in the host app), a confirmation option with named buttons ('Dismiss task' / 'Keep task') and an undo toast.",
             "size": "small",
             "spacing": "small"
            }
@@ -10432,7 +10630,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Action.Submit",
-          "subtitle": "8 working, 6 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "8 working, 7 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -10482,7 +10680,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Action.Cancel",
-          "subtitle": "6 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "6 working, 2 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -10532,7 +10730,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Action.PushCard",
-          "subtitle": "8 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "8 working, 2 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -10582,7 +10780,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Action.ReplaceCard",
-          "subtitle": "8 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "8 working, 2 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -10632,7 +10830,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Action.OpenUrl",
-          "subtitle": "7 working, 5 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "7 working, 6 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -10682,7 +10880,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Action.CopyToClipboard",
-          "subtitle": "7 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "7 working, 2 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -10732,7 +10930,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Action.ApiLookup",
-          "subtitle": "8 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "8 working, 2 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -10782,7 +10980,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Action.PrintCard",
-          "subtitle": "6 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "6 working, 2 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -10832,7 +11030,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Action.NextTab",
-          "subtitle": "6 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "6 working, 2 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -10882,7 +11080,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Action.PreviousTab",
-          "subtitle": "6 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "6 working, 2 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -11234,6 +11432,56 @@
          }
         ]
        }
+      },
+      {
+       "type": "Collapsible",
+       "title": "All attributes: Chip",
+       "subtitle": "0 working, 7 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+       "card": {
+        "type": "AdaptiveCard",
+        "body": [
+         {
+          "type": "TextBlock",
+          "text": "Retired: use Tag. Kept until cardscript-to-quasar no longer builds it, then removed (sc-34765).",
+          "size": "small",
+          "isSubtle": true,
+          "spacing": "none"
+         },
+         {
+          "id": "gvAttrs139",
+          "type": "MarkupTable",
+          "arrayPath": "data.attributes.Chip",
+          "wrapCells": true,
+          "bordered": true,
+          "columns": [
+           {
+            "title": "Attribute",
+            "value": "<code>{{ item.name }}</code>"
+           },
+           {
+            "title": "Allowed values",
+            "value": "{{ item.valuesText }}"
+           },
+           {
+            "title": "Default",
+            "value": "{{ item.defaultText }}"
+           },
+           {
+            "title": "Status",
+            "value": "{{ item.statusText }}"
+           },
+           {
+            "title": "In gallery",
+            "value": "{{ item.shownText }}"
+           },
+           {
+            "title": "What it does",
+            "value": "{{ item.description }}"
+           }
+          ]
+         }
+        ]
+       }
       }
      ]
     }
@@ -11247,7 +11495,7 @@
   },
   {
    "type": "Action.Submit",
-   "title": "Submit"
+   "title": "Continue"
   }
  ],
  "$schema": "https://raw.githubusercontent.com/wmfs/cardscript-schema/master/lib/schema.json",
