@@ -5528,7 +5528,7 @@
      "adaptiveCards": true,
      "decision": {
       "decision": "notSupported",
-      "reason": "Put an ActionSet after the input, the GOV.UK pattern. Use Input.ApiLookup for search."
+      "reason": "Put an ActionSet after the input, the GOV.UK pattern. For a search, an Action.ApiLookup lookup (sc-35263)."
      }
     },
     {
@@ -7576,8 +7576,8 @@
      "adaptiveCards": true,
      "decision": {
       "decision": "covered",
-      "by": "Input.ChoiceSet.choicesPath and Input.ApiLookup",
-      "reason": "choicesPath reads options from card data; Input.ApiLookup searches a state machine."
+      "by": "Input.ChoiceSet.choicesPath and Action.ApiLookup",
+      "reason": "choicesPath reads options from card data; a lookup (Action.ApiLookup with searchAsYouType) searches a state machine."
      }
     }
    ]
@@ -7908,131 +7908,6 @@
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "validation",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
-     "status": "works",
-     "adaptiveCards": false
-    }
-   ]
-  },
-  "Input.ApiLookup": {
-   "group": "Inputs",
-   "origin": "Cardscript",
-   "inSchema": true,
-   "hasBuilder": true,
-   "description": "Lets a user look up a value via an API.",
-   "attributes": [
-    {
-     "name": "buttonText",
-     "values": [],
-     "default": "Go",
-     "type": "string",
-     "description": "Text to display for the button to launch the api lookup",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "ctxPaths",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Specify paths to data",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "endpoint",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "The endpoint to gather results from.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "id",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "parametersCard",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Root element in an Adaptive Card.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "resultsCard",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Root element in an Adaptive Card.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "resultsPerPage",
-     "values": [],
-     "default": 15,
-     "type": "integer",
-     "description": "Amount of results to show per page",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "separator",
-     "values": [],
-     "default": false,
-     "type": "boolean",
-     "description": "When true, draw a separating line at the top of the element.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showPagination",
-     "values": [],
-     "default": false,
-     "type": "boolean",
-     "description": "Whether or not to show pagination for the results",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "spacing",
-     "values": [
-      "none",
-      "small",
-      "default",
-      "medium",
-      "large",
-      "extraLarge",
-      "padding"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Controls the amount of spacing between this element and the preceding element.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -9272,6 +9147,78 @@
      "adaptiveCards": false
     },
     {
+     "name": "clearTitle",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "",
+     "status": "undocumented",
+     "adaptiveCards": false
+    },
+    {
+     "name": "ctxPaths",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "",
+     "status": "undocumented",
+     "adaptiveCards": false
+    },
+    {
+     "name": "debounce",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "",
+     "status": "undocumented",
+     "adaptiveCards": false
+    },
+    {
+     "name": "resultsPerPage",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "",
+     "status": "undocumented",
+     "adaptiveCards": false
+    },
+    {
+     "name": "searchAsYouType",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "",
+     "status": "undocumented",
+     "adaptiveCards": false
+    },
+    {
+     "name": "sendLocation",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "",
+     "status": "undocumented",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showClear",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "",
+     "status": "undocumented",
+     "adaptiveCards": false
+    },
+    {
+     "name": "validateInputs",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "",
+     "status": "undocumented",
+     "adaptiveCards": false
+    },
+    {
      "name": "icon",
      "values": [],
      "default": null,
@@ -10077,6 +10024,131 @@
      "adaptiveCards": false
     }
    ]
+  },
+  "Input.ApiLookup": {
+   "group": "Other",
+   "origin": "Cardscript",
+   "inSchema": true,
+   "hasBuilder": true,
+   "description": "Lets a user look up a value via an API.",
+   "attributes": [
+    {
+     "name": "id",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "separator",
+     "values": [],
+     "default": false,
+     "type": "boolean",
+     "description": "When true, draw a separating line at the top of the element.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "spacing",
+     "values": [
+      "none",
+      "small",
+      "default",
+      "medium",
+      "large",
+      "extraLarge",
+      "padding"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Controls the amount of spacing between this element and the preceding element.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "validation",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "buttonText",
+     "values": [],
+     "default": "Go",
+     "type": "string",
+     "description": "Text to display for the button to launch the api lookup",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
+     "name": "ctxPaths",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Specify paths to data",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
+     "name": "endpoint",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "The endpoint to gather results from.",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
+     "name": "parametersCard",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Root element in an Adaptive Card.",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
+     "name": "resultsCard",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Root element in an Adaptive Card.",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
+     "name": "resultsPerPage",
+     "values": [],
+     "default": 15,
+     "type": "integer",
+     "description": "Amount of results to show per page",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showPagination",
+     "values": [],
+     "default": false,
+     "type": "boolean",
+     "description": "Whether or not to show pagination for the results",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    }
+   ]
   }
  },
  "adaptiveCardsDecisions": {
@@ -10292,7 +10364,7 @@
    },
    "inlineAction": {
     "decision": "notSupported",
-    "reason": "Put an ActionSet after the input, the GOV.UK pattern. Use Input.ApiLookup for search."
+    "reason": "Put an ActionSet after the input, the GOV.UK pattern. For a search, an Action.ApiLookup lookup (sc-35263)."
    },
    "valueOn": {
     "decision": "notSupported",
@@ -10304,8 +10376,8 @@
    },
    "choices.data": {
     "decision": "covered",
-    "by": "Input.ChoiceSet.choicesPath and Input.ApiLookup",
-    "reason": "choicesPath reads options from card data; Input.ApiLookup searches a state machine."
+    "by": "Input.ChoiceSet.choicesPath and Action.ApiLookup",
+    "reason": "choicesPath reads options from card data; a lookup (Action.ApiLookup with searchAsYouType) searches a state machine."
    },
    "TextBlock.style": {
     "decision": "add",
