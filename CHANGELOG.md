@@ -1,3 +1,9 @@
+## [1.11.0](https://github.com/wmfs/cardscript-attributes/compare/v1.10.0...v1.11.0) (2026-12-21)
+
+### New Feature(s) :rocket:
+
+* [sc-35436] Reference lists tags, not badge; badgeColor removed ([#12](https://github.com/wmfs/cardscript-attributes/issues/12)) ([f7f47fe](https://github.com/wmfs/cardscript-attributes/commit/f7f47fe9e53078e3aaab05e6936ce9012a1d0f86))
+
 ## [1.10.0](https://github.com/wmfs/cardscript-attributes/compare/v1.9.0...v1.10.0) (2026-12-21)
 
 ### New Feature(s) :rocket:
