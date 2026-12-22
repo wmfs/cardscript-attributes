@@ -7960,7 +7960,7 @@
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 16 of the 19 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 15 of the 19 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -9431,217 +9431,44 @@
      "items": [
       {
        "type": "Collapsible",
-       "title": "Action.Execute",
-       "subtitle": "Runs something on the host and puts the result in the card, without leaving it",
+       "title": "Input.ApiLookup",
+       "subtitle": "Search form with results from a state machine",
        "card": {
         "type": "AdaptiveCard",
         "body": [
          {
-          "type": "TextBlock",
-          "text": "The host (in Tymly, a state machine) returns data, which goes into the card data. Name the outputs after what shows them. One action, many uses:",
-          "spacing": "none"
-         },
-         {
-          "type": "TextBlock",
-          "text": "Update in place: change data the card shows",
-          "size": "small",
-          "weight": "bolder",
-          "spacing": "medium"
-         },
-         {
-          "type": "TextBlock",
-          "text": "Number: {{ data.number === null || data.number === undefined ? 'none yet' : data.number }}",
-          "spacing": "none"
-         },
-         {
-          "type": "ActionSet",
-          "actionStyle": "buttons",
-          "actions": [
-           {
-            "type": "Action.Execute",
-            "title": "Add one",
-            "stateMachineName": "cardscript_incrementNumber",
-            "input": {
-             "number": "$.number"
+          "id": "galleryLookup",
+          "type": "Input.ApiLookup",
+          "showPagination": true,
+          "resultsPerPage": 2,
+          "buttonText": "Search",
+          "endpoint": {
+           "name": "cardscript_getPaginatedData"
+          },
+          "ctxPaths": {
+           "results": "results",
+           "totalHits": "totalHits"
+          },
+          "parametersCard": {
+           "type": "AdaptiveCard",
+           "body": [
+            {
+             "id": "galleryLookupQuery",
+             "type": "Input.Text",
+             "title": "Search term"
             }
-           }
-          ]
-         },
-         {
-          "type": "TextBlock",
-          "text": "Calculate: work out a value from inputs. disableWhen keeps it off until both are filled in",
-          "size": "small",
-          "weight": "bolder",
-          "spacing": "medium"
-         },
-         {
-          "id": "galleryQuantity",
-          "type": "Input.Number",
-          "title": "Quantity",
-          "min": 0
-         },
-         {
-          "id": "galleryUnitPrice",
-          "type": "Input.Number",
-          "title": "Unit price",
-          "prefix": "£",
-          "numberType": "decimal",
-          "min": 0
-         },
-         {
-          "type": "ActionSet",
-          "actionStyle": "buttons",
-          "actions": [
-           {
-            "type": "Action.Execute",
-            "title": "Work out total",
-            "stateMachineName": "cardscript_calculateTotal",
-            "input": {
-             "quantity": "$.galleryQuantity",
-             "unitPrice": "$.galleryUnitPrice"
-            },
-            "disableWhen": "!data.galleryQuantity || !data.galleryUnitPrice"
-           }
-          ]
-         },
-         {
-          "type": "TextBlock",
-          "text": "Total: £{{ data.galleryTotal }}",
-          "showWhen": "data.galleryTotal",
-          "weight": "bolder"
-         },
-         {
-          "type": "TextBlock",
-          "text": "Suggest: fill in a field from the host, which the user can still change",
-          "size": "small",
-          "weight": "bolder",
-          "spacing": "medium"
-         },
-         {
-          "id": "galleryFullName",
-          "type": "Input.Text",
-          "title": "Full name"
-         },
-         {
-          "type": "ActionSet",
-          "actionStyle": "buttons",
-          "actions": [
-           {
-            "type": "Action.Execute",
-            "title": "Suggest a username",
-            "style": "secondary",
-            "stateMachineName": "cardscript_suggestUsername",
-            "input": {
-             "fullName": "$.galleryFullName"
-            },
-            "disableWhen": "!data.galleryFullName"
-           }
-          ]
-         },
-         {
-          "id": "galleryUsername",
-          "type": "Input.Text",
-          "title": "Username"
-         },
-         {
-          "type": "TextBlock",
-          "text": "Check on the host: validateInputs checks the field in the card first, then the host says if it is OK",
-          "size": "small",
-          "weight": "bolder",
-          "spacing": "medium"
-         },
-         {
-          "id": "galleryCheckEmail",
-          "type": "Input.Email",
-          "title": "Email address",
-          "validation": {
-           "required": true
+           ]
+          },
+          "resultsCard": {
+           "type": "AdaptiveCard",
+           "body": [
+            {
+             "type": "TextBlock",
+             "text": "{{ data.galleryLookup.totalHits }} results",
+             "spacing": "none"
+            }
+           ]
           }
-         },
-         {
-          "type": "ActionSet",
-          "actionStyle": "buttons",
-          "actions": [
-           {
-            "type": "Action.Execute",
-            "title": "Check",
-            "stateMachineName": "cardscript_checkEmail",
-            "input": {
-             "email": "$.galleryCheckEmail"
-            },
-            "validateInputs": [
-             "galleryCheckEmail"
-            ]
-           }
-          ]
-         },
-         {
-          "type": "TextBlock",
-          "text": "{{ data.galleryEmailCheck && data.galleryEmailCheck.message }}",
-          "showWhen": "data.galleryEmailCheck && data.galleryEmailCheck.ok",
-          "color": "ok"
-         },
-         {
-          "type": "TextBlock",
-          "text": "{{ data.galleryEmailCheck && data.galleryEmailCheck.message }}",
-          "showWhen": "data.galleryEmailCheck && !data.galleryEmailCheck.ok",
-          "color": "danger"
-         },
-         {
-          "type": "TextBlock",
-          "text": "Search (a lookup): with an id and ctxPaths, results go to data.<id>; List and Pagination show them with lookup. Try \"ice\": it searches as you type",
-          "size": "small",
-          "weight": "bolder",
-          "spacing": "medium"
-         },
-         {
-          "type": "Container",
-          "bordered": true,
-          "items": [
-           {
-            "id": "galleryLookupQuery",
-            "type": "Input.Text",
-            "title": "Dessert",
-            "placeholder": "e.g. ice"
-           },
-           {
-            "type": "ActionSet",
-            "actionStyle": "buttons",
-            "horizontalAlignment": "right",
-            "actions": [
-             {
-              "type": "Action.Execute",
-              "id": "galleryLookup",
-              "title": "Search",
-              "stateMachineName": "cardscript_getPaginatedData",
-              "input": {
-               "query": "$.galleryLookupQuery"
-              },
-              "ctxPaths": {
-               "results": "results",
-               "totalHits": "totalHits"
-              },
-              "resultsPerPage": 2,
-              "searchAsYouType": true,
-              "showClear": true
-             }
-            ]
-           },
-           {
-            "id": "galleryLookupList",
-            "type": "List",
-            "lookup": "galleryLookup",
-            "notFoundText": "No desserts match",
-            "templates": {
-             "label": "{{ item.name }}",
-             "sublabel": "{{ item.calories }} calories"
-            }
-           },
-           {
-            "type": "Pagination",
-            "lookup": "galleryLookup"
-           }
-          ]
          },
          {
           "type": "Container",
@@ -9650,13 +9477,13 @@
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 13 of the 14 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 11 of the 12 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
            {
             "type": "TextBlock",
-            "text": "<b>How to extend or improve:</b> Not the Adaptive Cards Action.Execute (verb and data, the host replies with a card): host-neutral attribute names are in sc-35442. A run without ctxPaths still covers the page with a progress dialog; give it the button spinner lookups have.",
+            "text": "<b>How to extend or improve:</b> Powerful but heavy: results are a second card, styling is a grey bordered box. Add debounced search-as-you-type, a results 'rows' template, and loading and no-results states.",
             "size": "small",
             "spacing": "small"
            }
@@ -9664,14 +9491,14 @@
          },
          {
           "type": "Collapsible",
-          "title": "All attributes: Action.Execute",
-          "subtitle": "14 working, 6 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards only (missing)",
+          "title": "All attributes: Input.ApiLookup",
+          "subtitle": "12 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
             {
              "type": "TextBlock",
-             "text": "Action.Execute has no description in the schema.",
+             "text": "Lets a user look up a value via an API.",
              "size": "small",
              "isSubtle": true,
              "spacing": "none"
@@ -9679,7 +9506,7 @@
             {
              "id": "gvAttrs122",
              "type": "MarkupTable",
-             "arrayPath": "data.attributes.Action_Execute",
+             "arrayPath": "data.attributes.Input_ApiLookup",
              "wrapCells": true,
              "bordered": true,
              "columns": [
@@ -9768,8 +9595,8 @@
             "text": "Copied from the gallery"
            },
            {
-            "type": "Action.Execute",
-            "title": "Action.Execute (increment)",
+            "type": "Action.ApiLookup",
+            "title": "Action.ApiLookup (increment)",
             "stateMachineName": "cardscript_incrementNumber",
             "input": {
              "number": "$.number"
@@ -9788,7 +9615,7 @@
          },
          {
           "type": "TextBlock",
-          "text": "Number for the Execute action: {{ data.number }}",
+          "text": "Number for the ApiLookup action: {{ data.number }}",
           "size": "small",
           "weight": "bolder",
           "spacing": "medium"
@@ -11047,7 +10874,7 @@
       {
        "type": "Collapsible",
        "title": "All attributes: Action.Execute",
-       "subtitle": "14 working, 6 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards only (missing)",
+       "subtitle": "0 working, 12 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards only (missing)",
        "card": {
         "type": "AdaptiveCard",
         "body": [
@@ -11180,56 +11007,6 @@
           "id": "gvAttrs138",
           "type": "MarkupTable",
           "arrayPath": "data.attributes.AdaptiveCard",
-          "wrapCells": true,
-          "bordered": true,
-          "columns": [
-           {
-            "title": "Attribute",
-            "value": "<code>{{ item.name }}</code>"
-           },
-           {
-            "title": "Allowed values",
-            "value": "{{ item.valuesText }}"
-           },
-           {
-            "title": "Default",
-            "value": "{{ item.defaultText }}"
-           },
-           {
-            "title": "Status",
-            "value": "{{ item.statusText }}"
-           },
-           {
-            "title": "In gallery",
-            "value": "{{ item.shownText }}"
-           },
-           {
-            "title": "What it does",
-            "value": "{{ item.description }}"
-           }
-          ]
-         }
-        ]
-       }
-      },
-      {
-       "type": "Collapsible",
-       "title": "All attributes: Input.ApiLookup",
-       "subtitle": "12 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
-       "card": {
-        "type": "AdaptiveCard",
-        "body": [
-         {
-          "type": "TextBlock",
-          "text": "Lets a user look up a value via an API.",
-          "size": "small",
-          "isSubtle": true,
-          "spacing": "none"
-         },
-         {
-          "id": "gvAttrs139",
-          "type": "MarkupTable",
-          "arrayPath": "data.attributes.Input_ApiLookup",
           "wrapCells": true,
           "bordered": true,
           "columns": [
