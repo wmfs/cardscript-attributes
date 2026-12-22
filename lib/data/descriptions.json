@@ -61,6 +61,7 @@
 "listStyle": {"d": "list, card or media (full-width card, image on the left).", "t": "string"},
 "locked": {"d": "Marker can't be moved.", "t": "boolean"},
 "longitude": {"d": "Path to longitude in data.", "t": "string"},
+"mapStyleSwitch": {"d": "below or overlay: where the Streets / Satellite / 3D switch goes.", "t": "string"},
 "markdown": {"d": "Treat text as markdown.", "t": "boolean"},
 "markers": {"d": "Markers defined in the card.", "t": "array"},
 "markersArrayPath": {"d": "Path to an array of markers in data.", "t": "string"},
