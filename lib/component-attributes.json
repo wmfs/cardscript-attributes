@@ -10182,7 +10182,7 @@
      "default": null,
      "type": "string",
      "description": "Colour name: a design token (brand, ok, warn, danger, info, grey, live, link). The Adaptive Cards names (accent, good, warning, attention, light, standard, dark, black) still work.",
-     "status": "schemaOnly",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -10191,7 +10191,7 @@
      "default": null,
      "type": "string",
      "description": "Expression; the button is disabled while it's true, for example !data.agreed.",
-     "status": "schemaOnly",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -10200,7 +10200,7 @@
      "default": null,
      "type": "string",
      "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
-     "status": "schemaOnly",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -10209,7 +10209,7 @@
      "default": null,
      "type": "string",
      "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "schemaOnly",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -10218,7 +10218,7 @@
      "default": null,
      "type": "object",
      "description": "Input passed to the state machine. Values starting $. read card data.",
-     "status": "schemaOnly",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -10227,7 +10227,7 @@
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "schemaOnly",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -10236,7 +10236,7 @@
      "default": null,
      "type": "string",
      "description": "State machine to start.",
-     "status": "schemaOnly",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -10253,7 +10253,7 @@
      "default": null,
      "type": "string",
      "description": "Button style: start (green, begins a form or task), primary (blue, the main action), secondary (outlined, e.g. Back or Cancel), quiet (text only, for minor actions) or warning (red, for destructive actions; say what it does, e.g. Delete audit). positive and standard, the Adaptive Cards names, still work as start and secondary. Left out, Submit is start, Cancel, NextTab and PreviousTab are secondary and other actions are primary. color changes the colour but keeps the style.",
-     "status": "schemaOnly",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -10262,7 +10262,7 @@
      "default": null,
      "type": "string",
      "description": "Label shown above or on the element. On actions it's the button text.",
-     "status": "schemaOnly",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -10271,7 +10271,52 @@
      "default": null,
      "type": "string",
      "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
-     "status": "schemaOnly",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "data",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Extra values sent with the action.",
+     "status": "undocumented",
+     "adaptiveCards": false
+    },
+    {
+     "name": "ignoreValidation",
+     "values": [],
+     "default": false,
+     "type": "boolean",
+     "description": "Submit without checking validation.",
+     "status": "undocumented",
+     "adaptiveCards": false
+    },
+    {
+     "name": "text",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Text to show or copy.",
+     "status": "undocumented",
+     "adaptiveCards": false
+    },
+    {
+     "name": "url",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "",
+     "status": "undocumented",
+     "adaptiveCards": false
+    },
+    {
+     "name": "validateInputs",
+     "values": [],
+     "default": null,
+     "type": "",
+     "description": "",
+     "status": "undocumented",
      "adaptiveCards": false
     }
    ]
