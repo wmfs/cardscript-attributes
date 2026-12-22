@@ -49,7 +49,7 @@ describe('cardscript-attributes', function () {
   })
 
   it('lists Adaptive Cards elements Cardscript is missing', () => {
-    expect(attributes.components['Action.Execute'].origin).to.equal('Adaptive Cards only (missing)')
+    expect(attributes.components.RichTextBlock.origin).to.equal('Adaptive Cards only (missing)')
   })
 
   it('only marks usage when a usage card is given', () => {
