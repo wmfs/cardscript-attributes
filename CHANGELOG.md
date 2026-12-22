@@ -1,3 +1,9 @@
+## [1.13.0](https://github.com/wmfs/cardscript-attributes/compare/v1.12.0...v1.13.0) (2026-12-22)
+
+### New Feature(s) :rocket:
+
+* [sc-35263] Examples from the new gallery ([#14](https://github.com/wmfs/cardscript-attributes/issues/14)) ([74a80c6](https://github.com/wmfs/cardscript-attributes/commit/74a80c68192458d9dfa79f9a28298a76e6bc5590))
+
 ## [1.12.0](https://github.com/wmfs/cardscript-attributes/compare/v1.11.0...v1.12.0) (2026-12-22)
 
 ### New Feature(s) :rocket:
