@@ -897,7 +897,7 @@
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 5 of the 5 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 5 of the 6 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -912,7 +912,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Tag",
-          "subtitle": "5 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "6 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -1014,7 +1014,7 @@
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 7 of the 7 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 7 of the 8 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -1029,7 +1029,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: TagGroup",
-          "subtitle": "7 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "8 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -2277,7 +2277,19 @@
            {
             "title": "Address status",
             "value": "{{ data.property.status }}",
-            "icon": "verified"
+            "icon": "verified",
+            "tags": [
+             {
+              "text": "Checked",
+              "color": "ok",
+              "icon": "check"
+             },
+             {
+              "text": "Never shown",
+              "outline": true,
+              "showWhen": "data.property.notRecorded"
+             }
+            ]
            },
            {
             "title": "Not recorded (hidden when empty)",
@@ -2310,7 +2322,7 @@
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 9 of the 16 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 15 of the 21 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -2325,7 +2337,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: FactSet",
-          "subtitle": "16 working, 4 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "21 working, 4 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -3357,6 +3369,17 @@
            {
             "text": "Draft",
             "outline": true
+           },
+           {
+            "text": "Approved",
+            "color": "ok",
+            "icon": "verified",
+            "showWhen": "data.property.status === 'Approved'"
+           },
+           {
+            "text": "Never shown",
+            "color": "warn",
+            "showWhen": "data.property.notRecorded"
            }
           ],
           "card": {
@@ -3364,7 +3387,7 @@
            "body": [
             {
              "type": "TextBlock",
-             "text": "Tags beside the title, like a List's: a count, a status.",
+             "text": "Tags beside the title, like a List's: a count, a status. Icon and showWhen: \"Approved\" shows, \"Never shown\" is hidden.",
              "spacing": "none"
             }
            ]
@@ -3387,463 +3410,12 @@
          },
          {
           "type": "Container",
-          "bordered": true,
-          "spacing": "medium",
-          "items": [
-           {
-            "type": "TextBlock",
-            "text": "Every value",
-            "weight": "bolder",
-            "spacing": "none"
-           },
-           {
-            "type": "TextBlock",
-            "text": "<b>badgeColor</b>: every value",
-            "size": "small",
-            "spacing": "medium"
-           },
-           {
-            "type": "TextBlock",
-            "text": "badgeColor: brand",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "Collapsible",
-            "title": "Collapsible",
-            "tags": [
-             {
-              "text": "2",
-              "color": "brand"
-             }
-            ],
-            "card": {
-             "type": "AdaptiveCard",
-             "body": [
-              {
-               "type": "TextBlock",
-               "text": "Content",
-               "spacing": "none"
-              }
-             ]
-            }
-           },
-           {
-            "type": "TextBlock",
-            "text": "badgeColor: ok",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "Collapsible",
-            "title": "Collapsible",
-            "tags": [
-             {
-              "text": "2",
-              "color": "ok"
-             }
-            ],
-            "card": {
-             "type": "AdaptiveCard",
-             "body": [
-              {
-               "type": "TextBlock",
-               "text": "Content",
-               "spacing": "none"
-              }
-             ]
-            }
-           },
-           {
-            "type": "TextBlock",
-            "text": "badgeColor: warn",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "Collapsible",
-            "title": "Collapsible",
-            "tags": [
-             {
-              "text": "2",
-              "color": "warn"
-             }
-            ],
-            "card": {
-             "type": "AdaptiveCard",
-             "body": [
-              {
-               "type": "TextBlock",
-               "text": "Content",
-               "spacing": "none"
-              }
-             ]
-            }
-           },
-           {
-            "type": "TextBlock",
-            "text": "badgeColor: danger",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "Collapsible",
-            "title": "Collapsible",
-            "tags": [
-             {
-              "text": "2",
-              "color": "danger"
-             }
-            ],
-            "card": {
-             "type": "AdaptiveCard",
-             "body": [
-              {
-               "type": "TextBlock",
-               "text": "Content",
-               "spacing": "none"
-              }
-             ]
-            }
-           },
-           {
-            "type": "TextBlock",
-            "text": "badgeColor: info",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "Collapsible",
-            "title": "Collapsible",
-            "tags": [
-             {
-              "text": "2",
-              "color": "info"
-             }
-            ],
-            "card": {
-             "type": "AdaptiveCard",
-             "body": [
-              {
-               "type": "TextBlock",
-               "text": "Content",
-               "spacing": "none"
-              }
-             ]
-            }
-           },
-           {
-            "type": "TextBlock",
-            "text": "badgeColor: grey",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "Collapsible",
-            "title": "Collapsible",
-            "tags": [
-             {
-              "text": "2",
-              "color": "grey"
-             }
-            ],
-            "card": {
-             "type": "AdaptiveCard",
-             "body": [
-              {
-               "type": "TextBlock",
-               "text": "Content",
-               "spacing": "none"
-              }
-             ]
-            }
-           },
-           {
-            "type": "TextBlock",
-            "text": "badgeColor: live",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "Collapsible",
-            "title": "Collapsible",
-            "tags": [
-             {
-              "text": "2",
-              "color": "live"
-             }
-            ],
-            "card": {
-             "type": "AdaptiveCard",
-             "body": [
-              {
-               "type": "TextBlock",
-               "text": "Content",
-               "spacing": "none"
-              }
-             ]
-            }
-           },
-           {
-            "type": "TextBlock",
-            "text": "badgeColor: link",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "Collapsible",
-            "title": "Collapsible",
-            "tags": [
-             {
-              "text": "2",
-              "color": "link"
-             }
-            ],
-            "card": {
-             "type": "AdaptiveCard",
-             "body": [
-              {
-               "type": "TextBlock",
-               "text": "Content",
-               "spacing": "none"
-              }
-             ]
-            }
-           },
-           {
-            "type": "TextBlock",
-            "text": "badgeColor: accent",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "Collapsible",
-            "title": "Collapsible",
-            "tags": [
-             {
-              "text": "2",
-              "color": "accent"
-             }
-            ],
-            "card": {
-             "type": "AdaptiveCard",
-             "body": [
-              {
-               "type": "TextBlock",
-               "text": "Content",
-               "spacing": "none"
-              }
-             ]
-            }
-           },
-           {
-            "type": "TextBlock",
-            "text": "badgeColor: good",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "Collapsible",
-            "title": "Collapsible",
-            "tags": [
-             {
-              "text": "2",
-              "color": "good"
-             }
-            ],
-            "card": {
-             "type": "AdaptiveCard",
-             "body": [
-              {
-               "type": "TextBlock",
-               "text": "Content",
-               "spacing": "none"
-              }
-             ]
-            }
-           },
-           {
-            "type": "TextBlock",
-            "text": "badgeColor: warning",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "Collapsible",
-            "title": "Collapsible",
-            "tags": [
-             {
-              "text": "2",
-              "color": "warning"
-             }
-            ],
-            "card": {
-             "type": "AdaptiveCard",
-             "body": [
-              {
-               "type": "TextBlock",
-               "text": "Content",
-               "spacing": "none"
-              }
-             ]
-            }
-           },
-           {
-            "type": "TextBlock",
-            "text": "badgeColor: attention",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "Collapsible",
-            "title": "Collapsible",
-            "tags": [
-             {
-              "text": "2",
-              "color": "attention"
-             }
-            ],
-            "card": {
-             "type": "AdaptiveCard",
-             "body": [
-              {
-               "type": "TextBlock",
-               "text": "Content",
-               "spacing": "none"
-              }
-             ]
-            }
-           },
-           {
-            "type": "TextBlock",
-            "text": "badgeColor: light",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "Collapsible",
-            "title": "Collapsible",
-            "tags": [
-             {
-              "text": "2",
-              "color": "light"
-             }
-            ],
-            "card": {
-             "type": "AdaptiveCard",
-             "body": [
-              {
-               "type": "TextBlock",
-               "text": "Content",
-               "spacing": "none"
-              }
-             ]
-            }
-           },
-           {
-            "type": "TextBlock",
-            "text": "badgeColor: standard",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "Collapsible",
-            "title": "Collapsible",
-            "tags": [
-             {
-              "text": "2",
-              "color": "standard"
-             }
-            ],
-            "card": {
-             "type": "AdaptiveCard",
-             "body": [
-              {
-               "type": "TextBlock",
-               "text": "Content",
-               "spacing": "none"
-              }
-             ]
-            }
-           },
-           {
-            "type": "TextBlock",
-            "text": "badgeColor: dark",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "Collapsible",
-            "title": "Collapsible",
-            "tags": [
-             {
-              "text": "2",
-              "color": "dark"
-             }
-            ],
-            "card": {
-             "type": "AdaptiveCard",
-             "body": [
-              {
-               "type": "TextBlock",
-               "text": "Content",
-               "spacing": "none"
-              }
-             ]
-            }
-           },
-           {
-            "type": "TextBlock",
-            "text": "badgeColor: black",
-            "size": "small",
-            "isSubtle": true,
-            "spacing": "small"
-           },
-           {
-            "type": "Collapsible",
-            "title": "Collapsible",
-            "tags": [
-             {
-              "text": "2",
-              "color": "black"
-             }
-            ],
-            "card": {
-             "type": "AdaptiveCard",
-             "body": [
-              {
-               "type": "TextBlock",
-               "text": "Content",
-               "spacing": "none"
-              }
-             ]
-            }
-           }
-          ]
-         },
-         {
-          "type": "Container",
           "color": "grey",
           "spacing": "medium",
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 6 of the 6 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 10 of the 10 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -3858,7 +3430,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Collapsible",
-          "subtitle": "6 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "10 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -5020,6 +4592,7 @@
             {
              "text": "High fat",
              "color": "warn",
+             "icon": "warning",
              "showWhen": "item.fat > 10"
             },
             {
@@ -5219,7 +4792,7 @@
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 23 of the 35 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 24 of the 33 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -5234,7 +4807,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: List",
-          "subtitle": "35 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "33 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -5309,6 +4882,17 @@
            {
             "title": "Fat (g)",
             "field": "fat"
+           },
+           {
+            "title": "Iron",
+            "field": "iron",
+            "flag": {
+             "field": "iron",
+             "value": "1%",
+             "text": "Low",
+             "color": "warn",
+             "icon": "info"
+            }
            },
            {
             "title": "Calories per fat gram",
@@ -5418,7 +5002,7 @@
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 13 of the 23 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 19 of the 28 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -5433,7 +5017,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Table",
-          "subtitle": "23 working, 10 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "28 working, 10 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -5509,7 +5093,16 @@
            },
            {
             "title": "Iron",
-            "value": "{{ item.iron }}"
+            "value": "{{ item.iron }}",
+            "tags": [
+             {
+              "text": "Low",
+              "color": "warn",
+              "icon": "info",
+              "outline": true,
+              "showWhen": "item.iron === '1%'"
+             }
+            ]
            }
           ]
          },
@@ -6410,7 +6003,7 @@
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 18 of the 38 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 24 of the 43 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -6425,7 +6018,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: MarkupTable",
-          "subtitle": "38 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "43 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -7197,6 +6790,19 @@
           "editable": true,
           "instanceTitleTemplate": "{{ item.galleryContactName || 'New contact' }}",
           "instanceSubtitleTemplate": "{{ item.galleryContactRole }}",
+          "instanceTemplate": {
+           "title": "{{ item.galleryContactName || 'New contact' }}",
+           "subtitle": "{{ item.galleryContactRole }}",
+           "tags": [
+            {
+             "text": "Owner",
+             "color": "brand",
+             "icon": "person",
+             "outline": true,
+             "showWhen": "item.galleryContactRole === 'Owner'"
+            }
+           ]
+          },
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -7230,7 +6836,7 @@
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 7 of the 21 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 16 of the 26 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -7245,7 +6851,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: CardList",
-          "subtitle": "21 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "26 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -8354,7 +7960,7 @@
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 15 of the 19 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 16 of the 19 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -9825,44 +9431,217 @@
      "items": [
       {
        "type": "Collapsible",
-       "title": "Input.ApiLookup",
-       "subtitle": "Search form with results from a state machine",
+       "title": "Action.Execute",
+       "subtitle": "Runs something on the host and puts the result in the card, without leaving it",
        "card": {
         "type": "AdaptiveCard",
         "body": [
          {
-          "id": "galleryLookup",
-          "type": "Input.ApiLookup",
-          "showPagination": true,
-          "resultsPerPage": 2,
-          "buttonText": "Search",
-          "endpoint": {
-           "name": "cardscript_getPaginatedData"
-          },
-          "ctxPaths": {
-           "results": "results",
-           "totalHits": "totalHits"
-          },
-          "parametersCard": {
-           "type": "AdaptiveCard",
-           "body": [
-            {
-             "id": "galleryLookupQuery",
-             "type": "Input.Text",
-             "title": "Search term"
+          "type": "TextBlock",
+          "text": "The host (in Tymly, a state machine) returns data, which goes into the card data. Name the outputs after what shows them. One action, many uses:",
+          "spacing": "none"
+         },
+         {
+          "type": "TextBlock",
+          "text": "Update in place: change data the card shows",
+          "size": "small",
+          "weight": "bolder",
+          "spacing": "medium"
+         },
+         {
+          "type": "TextBlock",
+          "text": "Number: {{ data.number === null || data.number === undefined ? 'none yet' : data.number }}",
+          "spacing": "none"
+         },
+         {
+          "type": "ActionSet",
+          "actionStyle": "buttons",
+          "actions": [
+           {
+            "type": "Action.Execute",
+            "title": "Add one",
+            "stateMachineName": "cardscript_incrementNumber",
+            "input": {
+             "number": "$.number"
             }
-           ]
-          },
-          "resultsCard": {
-           "type": "AdaptiveCard",
-           "body": [
-            {
-             "type": "TextBlock",
-             "text": "{{ data.galleryLookup.totalHits }} results",
-             "spacing": "none"
-            }
-           ]
+           }
+          ]
+         },
+         {
+          "type": "TextBlock",
+          "text": "Calculate: work out a value from inputs. disableWhen keeps it off until both are filled in",
+          "size": "small",
+          "weight": "bolder",
+          "spacing": "medium"
+         },
+         {
+          "id": "galleryQuantity",
+          "type": "Input.Number",
+          "title": "Quantity",
+          "min": 0
+         },
+         {
+          "id": "galleryUnitPrice",
+          "type": "Input.Number",
+          "title": "Unit price",
+          "prefix": "£",
+          "numberType": "decimal",
+          "min": 0
+         },
+         {
+          "type": "ActionSet",
+          "actionStyle": "buttons",
+          "actions": [
+           {
+            "type": "Action.Execute",
+            "title": "Work out total",
+            "stateMachineName": "cardscript_calculateTotal",
+            "input": {
+             "quantity": "$.galleryQuantity",
+             "unitPrice": "$.galleryUnitPrice"
+            },
+            "disableWhen": "!data.galleryQuantity || !data.galleryUnitPrice"
+           }
+          ]
+         },
+         {
+          "type": "TextBlock",
+          "text": "Total: £{{ data.galleryTotal }}",
+          "showWhen": "data.galleryTotal",
+          "weight": "bolder"
+         },
+         {
+          "type": "TextBlock",
+          "text": "Suggest: fill in a field from the host, which the user can still change",
+          "size": "small",
+          "weight": "bolder",
+          "spacing": "medium"
+         },
+         {
+          "id": "galleryFullName",
+          "type": "Input.Text",
+          "title": "Full name"
+         },
+         {
+          "type": "ActionSet",
+          "actionStyle": "buttons",
+          "actions": [
+           {
+            "type": "Action.Execute",
+            "title": "Suggest a username",
+            "style": "secondary",
+            "stateMachineName": "cardscript_suggestUsername",
+            "input": {
+             "fullName": "$.galleryFullName"
+            },
+            "disableWhen": "!data.galleryFullName"
+           }
+          ]
+         },
+         {
+          "id": "galleryUsername",
+          "type": "Input.Text",
+          "title": "Username"
+         },
+         {
+          "type": "TextBlock",
+          "text": "Check on the host: validateInputs checks the field in the card first, then the host says if it is OK",
+          "size": "small",
+          "weight": "bolder",
+          "spacing": "medium"
+         },
+         {
+          "id": "galleryCheckEmail",
+          "type": "Input.Email",
+          "title": "Email address",
+          "validation": {
+           "required": true
           }
+         },
+         {
+          "type": "ActionSet",
+          "actionStyle": "buttons",
+          "actions": [
+           {
+            "type": "Action.Execute",
+            "title": "Check",
+            "stateMachineName": "cardscript_checkEmail",
+            "input": {
+             "email": "$.galleryCheckEmail"
+            },
+            "validateInputs": [
+             "galleryCheckEmail"
+            ]
+           }
+          ]
+         },
+         {
+          "type": "TextBlock",
+          "text": "{{ data.galleryEmailCheck && data.galleryEmailCheck.message }}",
+          "showWhen": "data.galleryEmailCheck && data.galleryEmailCheck.ok",
+          "color": "ok"
+         },
+         {
+          "type": "TextBlock",
+          "text": "{{ data.galleryEmailCheck && data.galleryEmailCheck.message }}",
+          "showWhen": "data.galleryEmailCheck && !data.galleryEmailCheck.ok",
+          "color": "danger"
+         },
+         {
+          "type": "TextBlock",
+          "text": "Search (a lookup): with an id and ctxPaths, results go to data.<id>; List and Pagination show them with lookup. Try \"ice\": it searches as you type",
+          "size": "small",
+          "weight": "bolder",
+          "spacing": "medium"
+         },
+         {
+          "type": "Container",
+          "bordered": true,
+          "items": [
+           {
+            "id": "galleryLookupQuery",
+            "type": "Input.Text",
+            "title": "Dessert",
+            "placeholder": "e.g. ice"
+           },
+           {
+            "type": "ActionSet",
+            "actionStyle": "buttons",
+            "horizontalAlignment": "right",
+            "actions": [
+             {
+              "type": "Action.Execute",
+              "id": "galleryLookup",
+              "title": "Search",
+              "stateMachineName": "cardscript_getPaginatedData",
+              "input": {
+               "query": "$.galleryLookupQuery"
+              },
+              "ctxPaths": {
+               "results": "results",
+               "totalHits": "totalHits"
+              },
+              "resultsPerPage": 2,
+              "searchAsYouType": true,
+              "showClear": true
+             }
+            ]
+           },
+           {
+            "id": "galleryLookupList",
+            "type": "List",
+            "lookup": "galleryLookup",
+            "notFoundText": "No desserts match",
+            "templates": {
+             "label": "{{ item.name }}",
+             "sublabel": "{{ item.calories }} calories"
+            }
+           },
+           {
+            "type": "Pagination",
+            "lookup": "galleryLookup"
+           }
+          ]
          },
          {
           "type": "Container",
@@ -9871,13 +9650,13 @@
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 11 of the 12 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 13 of the 14 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
            {
             "type": "TextBlock",
-            "text": "<b>How to extend or improve:</b> Powerful but heavy: results are a second card, styling is a grey bordered box. Add debounced search-as-you-type, a results 'rows' template, and loading and no-results states.",
+            "text": "<b>How to extend or improve:</b> Not the Adaptive Cards Action.Execute (verb and data, the host replies with a card): host-neutral attribute names are in sc-35442. A run without ctxPaths still covers the page with a progress dialog; give it the button spinner lookups have.",
             "size": "small",
             "spacing": "small"
            }
@@ -9885,14 +9664,14 @@
          },
          {
           "type": "Collapsible",
-          "title": "All attributes: Input.ApiLookup",
-          "subtitle": "12 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "title": "All attributes: Action.Execute",
+          "subtitle": "14 working, 6 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards only (missing)",
           "card": {
            "type": "AdaptiveCard",
            "body": [
             {
              "type": "TextBlock",
-             "text": "Lets a user look up a value via an API.",
+             "text": "Action.Execute has no description in the schema.",
              "size": "small",
              "isSubtle": true,
              "spacing": "none"
@@ -9900,7 +9679,7 @@
             {
              "id": "gvAttrs122",
              "type": "MarkupTable",
-             "arrayPath": "data.attributes.Input_ApiLookup",
+             "arrayPath": "data.attributes.Action_Execute",
              "wrapCells": true,
              "bordered": true,
              "columns": [
@@ -9989,8 +9768,8 @@
             "text": "Copied from the gallery"
            },
            {
-            "type": "Action.ApiLookup",
-            "title": "Action.ApiLookup (increment)",
+            "type": "Action.Execute",
+            "title": "Action.Execute (increment)",
             "stateMachineName": "cardscript_incrementNumber",
             "input": {
              "number": "$.number"
@@ -10009,7 +9788,7 @@
          },
          {
           "type": "TextBlock",
-          "text": "Number for the ApiLookup action: {{ data.number }}",
+          "text": "Number for the Execute action: {{ data.number }}",
           "size": "small",
           "weight": "bolder",
           "spacing": "medium"
@@ -11268,7 +11047,7 @@
       {
        "type": "Collapsible",
        "title": "All attributes: Action.Execute",
-       "subtitle": "0 working, 12 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards only (missing)",
+       "subtitle": "14 working, 6 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards only (missing)",
        "card": {
         "type": "AdaptiveCard",
         "body": [
@@ -11435,14 +11214,14 @@
       },
       {
        "type": "Collapsible",
-       "title": "All attributes: Chip",
-       "subtitle": "0 working, 7 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+       "title": "All attributes: Input.ApiLookup",
+       "subtitle": "12 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
        "card": {
         "type": "AdaptiveCard",
         "body": [
          {
           "type": "TextBlock",
-          "text": "Retired: use Tag. Kept until cardscript-to-quasar no longer builds it, then removed (sc-34765).",
+          "text": "Lets a user look up a value via an API.",
           "size": "small",
           "isSubtle": true,
           "spacing": "none"
@@ -11450,7 +11229,7 @@
          {
           "id": "gvAttrs139",
           "type": "MarkupTable",
-          "arrayPath": "data.attributes.Chip",
+          "arrayPath": "data.attributes.Input_ApiLookup",
           "wrapCells": true,
           "bordered": true,
           "columns": [
