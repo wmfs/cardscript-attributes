@@ -104,7 +104,7 @@
 "showLaunches": {"d": "Show each item's launches as a menu or buttons.", "t": "boolean"},
 "showLaunchesTitle": {"d": "Show a title above the launches.", "t": "boolean"},
 "showMarkerLabels": {"d": "List marker labels below the map.", "t": "boolean"},
-"showOnMap": {"d": "media list: a Show on map link that selects the item's marker on a Map in the card.", "t": "object"},
+"showOnMap": {"d": "media list: clicking or hovering an item selects or highlights its marker on a Map in the card.", "t": "object"},
 "showSingleLaunchAsButton": {"d": "Show a single launch as a button, not a menu.", "t": "boolean"},
 "showWhen": {"d": "Expression; the element shows only when it's true, for example data.count > 0.", "t": "string"},
 "side": {"d": "Which side of the line entries sit: left or right.", "t": "string"},
