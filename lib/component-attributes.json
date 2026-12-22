@@ -2789,6 +2789,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "lookup",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Id of the Action.Execute (with ctxPaths) whose results to show. Reads data.<id>.results unless arrayPath is given, and shows the number of results or \"No results\" (notFoundText) after a search.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "notFoundText",
      "values": [],
      "default": "0 results found",
@@ -3131,6 +3140,15 @@
      "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "lookup",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Id of the Action.Execute (with ctxPaths) whose results to show. Reads data.<id>.results unless arrayPath is given, and shows the number of results or \"No results\" (notFoundText) after a search.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "notFoundText",
@@ -4453,7 +4471,7 @@
    "origin": "Cardscript",
    "inSchema": true,
    "hasBuilder": true,
-   "description": "Page numbers for a paged list or table. Changing page calls a state machine (endpoint).",
+   "description": "Page numbers for a paged list or table. With `lookup`, pages through that lookup's results; otherwise changing page calls a state machine (endpoint).",
    "attributes": [
     {
      "name": "color",
@@ -4487,6 +4505,15 @@
      "default": null,
      "type": "object",
      "description": "State machine to call, with its input.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "lookup",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Id of the Action.Execute (with ctxPaths) to page through. Sets page, totalPages and endpoint, and disables the pages while searching.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -8236,6 +8263,19 @@
      "adaptiveCards": false
     },
     {
+     "name": "horizontalAlignment",
+     "values": [
+      "left",
+      "center",
+      "right"
+     ],
+     "default": "left",
+     "type": "string",
+     "description": "Buttons only: left (default), center or right.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "id",
      "values": [],
      "default": null,
@@ -9329,17 +9369,17 @@
   "Action.Execute": {
    "group": "Actions",
    "origin": "Adaptive Cards",
-   "inSchema": false,
+   "inSchema": true,
    "hasBuilder": true,
-   "description": "",
+   "description": "Asks the host to run something (in Tymly, a state machine) and puts the result in the card data, without leaving the card: refresh, calculate, suggest, validate or search. Unlike the Adaptive Cards Action.Execute (verb and data, the host replies with a card), it takes stateMachineName and input. With an `id` and `ctxPaths` it is a lookup: its search fields are ordinary inputs, its state is kept in `data.<id>` (`results`, `summary.totalHits`, `pagination`, `loading`, `searched`), and `List`, `Table` and `Pagination` show it with `lookup`.",
    "attributes": [
     {
      "name": "clearTitle",
      "values": [],
-     "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
+     "default": "Clear",
+     "type": "string",
+     "description": "Lookups: label for the Clear button.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -9364,26 +9404,26 @@
      ],
      "default": null,
      "type": "string",
-     "description": "Colour name, mapped to a Quasar colour.",
-     "status": "undocumented",
+     "description": "Colour name: a design token (brand, ok, warn, danger, info, grey, live, link). The Adaptive Cards names (accent, good, warning, attention, light, standard, dark, black) still work.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
      "name": "ctxPaths",
      "values": [],
      "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
+     "type": "object",
+     "description": "Makes this a lookup (needs id): where the state machine returns the results and the total. Results go to data.<id>.results, the total to data.<id>.summary.totalHits.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
      "name": "debounce",
      "values": [],
-     "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
+     "default": 500,
+     "type": "integer",
+     "description": "Lookups with searchAsYouType: milliseconds to wait after the last change.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -9392,7 +9432,7 @@
      "default": null,
      "type": "string",
      "description": "Expression; the button is disabled while it's true, for example !data.agreed.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -9401,7 +9441,7 @@
      "default": null,
      "type": "string",
      "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": true
     },
     {
@@ -9410,43 +9450,43 @@
      "default": null,
      "type": "object",
      "description": "Input passed to the state machine. Values starting $. read card data.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
      "name": "resultsPerPage",
      "values": [],
      "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
+     "type": "integer",
+     "description": "Lookups: results per page. The state machine gets page, offset and limit in its input.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
      "name": "searchAsYouType",
      "values": [],
-     "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
+     "default": false,
+     "type": "boolean",
+     "description": "Lookups: searches a moment after the search fields stop changing, as well as on the button.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
      "name": "sendLocation",
      "values": [],
-     "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
+     "default": false,
+     "type": "boolean",
+     "description": "Lookups: sends the user's location as $GEOLOCATION ({ lat, lng }, or null).",
+     "status": "works",
      "adaptiveCards": false
     },
     {
      "name": "showClear",
      "values": [],
-     "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
+     "default": false,
+     "type": "boolean",
+     "description": "Lookups: shows a Clear button that puts the search fields back to their defaults and clears the results.",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -9455,7 +9495,7 @@
      "default": null,
      "type": "string",
      "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
@@ -9464,16 +9504,24 @@
      "default": null,
      "type": "string",
      "description": "State machine to start.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": false
     },
     {
      "name": "style",
-     "values": [],
+     "values": [
+      "start",
+      "primary",
+      "secondary",
+      "quiet",
+      "warning",
+      "positive",
+      "standard"
+     ],
      "default": null,
      "type": "string",
-     "description": "Visual style.",
-     "status": "undocumented",
+     "description": "Button style: start (green, begins a form or task), primary (blue, the main action), secondary (outlined, e.g. Back or Cancel), quiet (text only, for minor actions) or warning (red, for destructive actions; say what it does, e.g. Delete audit). positive and standard, the Adaptive Cards names, still work as start and secondary. Left out, Submit is start, Cancel, NextTab and PreviousTab are secondary and other actions are primary. color changes the colour but keeps the style.",
+     "status": "works",
      "adaptiveCards": true
     },
     {
@@ -9482,17 +9530,35 @@
      "default": null,
      "type": "string",
      "description": "Label shown above or on the element. On actions it's the button text.",
-     "status": "undocumented",
+     "status": "works",
      "adaptiveCards": true
     },
     {
      "name": "validateInputs",
      "values": [],
      "default": null,
-     "type": "",
-     "description": "",
-     "status": "undocumented",
+     "type": "array",
+     "description": "Ids of the inputs to check before running. Only these are checked, not the whole card.",
+     "status": "works",
      "adaptiveCards": false
+    },
+    {
+     "name": "icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
+     "status": "schemaOnly",
+     "adaptiveCards": true
     },
     {
      "name": "associatedInputs",
@@ -9574,20 +9640,6 @@
      "decision": {
       "decision": "notSupported",
       "reason": "One host, Tymly, so there are no host features to check for."
-     }
-    },
-    {
-     "name": "tooltip",
-     "values": [],
-     "default": null,
-     "type": "",
-     "description": "Tooltip on the button.",
-     "status": "adaptiveCardsOnly",
-     "adaptiveCards": true,
-     "decision": {
-      "decision": "add",
-      "story": 34933,
-      "reason": "Help text on buttons, the same as the shared tooltip attribute."
      }
     },
     {
@@ -10105,7 +10157,7 @@
    "origin": "Cardscript",
    "inSchema": true,
    "hasBuilder": false,
-   "description": "Runs a state machine and puts its result in the card data, without leaving the card.",
+   "description": "Runs a state machine and puts its result in the card data, without leaving the card. Renamed Action.Execute. Removed in sc-35263: kept only until a cardscript-to-quasar without it is released, then deleted.",
    "attributes": [
     {
      "name": "color",
@@ -10236,53 +10288,9 @@
    "group": "Other",
    "origin": "Cardscript",
    "inSchema": true,
-   "hasBuilder": true,
-   "description": "Lets a user look up a value via an API.",
+   "hasBuilder": false,
+   "description": "Lets a user look up a value via an API. Use inputs and Action.Execute (lookups) instead. Removed in sc-35263: kept only until a cardscript-to-quasar without it is released, then deleted.",
    "attributes": [
-    {
-     "name": "id",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "separator",
-     "values": [],
-     "default": false,
-     "type": "boolean",
-     "description": "When true, draw a separating line at the top of the element.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "spacing",
-     "values": [
-      "none",
-      "small",
-      "default",
-      "medium",
-      "large",
-      "extraLarge",
-      "padding"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Controls the amount of spacing between this element and the preceding element.",
-     "status": "works",
-     "adaptiveCards": false
-    },
     {
      "name": "validation",
      "values": [],
@@ -10320,6 +10328,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "id",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
      "name": "parametersCard",
      "values": [],
      "default": null,
@@ -10347,11 +10364,46 @@
      "adaptiveCards": false
     },
     {
+     "name": "separator",
+     "values": [],
+     "default": false,
+     "type": "boolean",
+     "description": "When true, draw a separating line at the top of the element.",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
      "name": "showPagination",
      "values": [],
      "default": false,
      "type": "boolean",
      "description": "Whether or not to show pagination for the results",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "schemaOnly",
+     "adaptiveCards": false
+    },
+    {
+     "name": "spacing",
+     "values": [
+      "none",
+      "small",
+      "default",
+      "medium",
+      "large",
+      "extraLarge",
+      "padding"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Controls the amount of spacing between this element and the preceding element.",
      "status": "schemaOnly",
      "adaptiveCards": false
     }
