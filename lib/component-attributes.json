@@ -5626,14 +5626,23 @@
    "origin": "Adaptive Cards",
    "inSchema": true,
    "hasBuilder": true,
-   "description": "Lets a user enter text.",
+   "description": "Lets a user enter text: a single line, several lines (`isMultiline`), a telephone number or an email address (`style`).",
    "attributes": [
+    {
+     "name": "autocomplete",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Lets the browser fill in the answer. Only when the question is about the person using the form, never about someone else (a contact, the person being referred): name, email, tel, given-name, family-name, postal-code or another HTML autocomplete value.",
+     "status": "works",
+     "adaptiveCards": false
+    },
     {
      "name": "editor",
      "values": [],
      "default": false,
      "type": "boolean",
-     "description": "Whether the field should be a WYSIWYG (“what you see is what you get”) editor, if false then plain text field.",
+     "description": "Whether the field should be a WYSIWYG (“what you see is what you get”) editor, if false then plain text field. Only for style text: autocomplete, mask, placeholder, width and maxLength don’t apply to the editor.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5669,7 +5678,7 @@
      "values": [],
      "default": false,
      "type": "boolean",
-     "description": "If true, allow multiple lines of input.",
+     "description": "If true, allow multiple lines of input (a textarea that grows as you type). Only for style text.",
      "status": "works",
      "adaptiveCards": true
     },
@@ -5687,7 +5696,7 @@
      "values": [],
      "default": null,
      "type": "number",
-     "description": "Hint of maximum length characters to collect (may be ignored by some clients).",
+     "description": "The most characters the answer can have. Shows a character count under the input (“You have 20 characters remaining”), announced to screen readers, and adds a maxLength check, so the answer can’t be saved when it’s too long. The user can still type past it, as GOV.UK does. Not shown with editor.",
      "status": "works",
      "adaptiveCards": true
     },
@@ -5750,6 +5759,19 @@
      "default": null,
      "type": "string",
      "description": "Controls the amount of spacing between this element and the preceding element.",
+     "status": "works",
+     "adaptiveCards": true
+    },
+    {
+     "name": "style",
+     "values": [
+      "text",
+      "tel",
+      "email"
+     ],
+     "default": "text",
+     "type": "string",
+     "description": "What the user is entering in an Input.Text. tel and email set the input type, so phones show the right keyboard, and add the matching format check (telephoneNumber or email). Ignored with editor or isMultiline.",
      "status": "works",
      "adaptiveCards": true
     },
@@ -5884,20 +5906,6 @@
      "decision": {
       "decision": "notSupported",
       "reason": "One host, Tymly, so there are no host features to check for."
-     }
-    },
-    {
-     "name": "style",
-     "values": [],
-     "default": null,
-     "type": "",
-     "description": "Adaptive Cards style for this element (heading on TextBlock; good, attention, warning, accent on containers).",
-     "status": "adaptiveCardsOnly",
-     "adaptiveCards": true,
-     "decision": {
-      "decision": "covered",
-      "by": "Input.Email and Input.TelephoneNumber",
-      "reason": "Separate inputs for email and telephone. URL and password inputs are not needed."
      }
     }
    ]
@@ -6135,570 +6143,6 @@
       "decision": "notSupported",
       "reason": "One host, Tymly, so there are no host features to check for."
      }
-    }
-   ]
-  },
-  "Input.Email": {
-   "group": "Inputs",
-   "origin": "Cardscript",
-   "inSchema": true,
-   "hasBuilder": true,
-   "description": "Lets a user enter an email.",
-   "attributes": [
-    {
-     "name": "editor",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Use a rich text editor.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "fillMask",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Show the mask characters before typing.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "icon",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "id",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "isMultiline",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Multi-line text area.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "mask",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Input mask, for example ##-##-##.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "onChangeResetDataPaths",
-     "values": [],
-     "default": null,
-     "type": "array",
-     "description": "Data to reset when this value changes, as [path, value] pairs, for example [[\"data.priority\", null]].",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "placeholder",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Avoid: it disappears as soon as the user types, and is hard to read. Put guidance in subtitle instead.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "separator",
-     "values": [],
-     "default": false,
-     "type": "boolean",
-     "description": "When true, draw a separating line at the top of the element.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showUnder",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Shows this input under a choice of an Input.ChoiceSet before it in the same list of elements, while that choice is selected: under the radio or checkbox, or below a dropdown. Add showWhen only if there's another condition: both must be true.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "spacing",
-     "values": [
-      "none",
-      "small",
-      "default",
-      "medium",
-      "large",
-      "extraLarge",
-      "padding"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Controls the amount of spacing between this element and the preceding element.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "subtitle",
-     "values": [],
-     "default": null,
-     "type": "string or array",
-     "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "tag",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", for the tags in a TagGroup, and for the tags of a List, FactSet, MarkupTable, CardList and Collapsible.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "title",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Label shown above or on the element. On actions it's the button text.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "tooltip",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "validation",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "width",
-     "values": [
-      "postcode",
-      "10",
-      "20",
-      "full"
-     ],
-     "default": "full",
-     "type": "string",
-     "description": "How wide the input box is. Match it to the answer: postcode for a postcode, 10 or 20 for about that many characters, full for the width of the card.",
-     "status": "works",
-     "adaptiveCards": false
-    }
-   ]
-  },
-  "Input.TelephoneNumber": {
-   "group": "Inputs",
-   "origin": "Cardscript",
-   "inSchema": true,
-   "hasBuilder": true,
-   "description": "Lets a user enter a telephone number.",
-   "attributes": [
-    {
-     "name": "connectionType",
-     "values": [
-      "mobile",
-      "landline"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "What type of phone is this number related to?.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "editor",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Use a rich text editor.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "fillMask",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Show the mask characters before typing.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "icon",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "id",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "isMultiline",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Multi-line text area.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "mask",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Input mask, for example ##-##-##.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "onChangeResetDataPaths",
-     "values": [],
-     "default": null,
-     "type": "array",
-     "description": "Data to reset when this value changes, as [path, value] pairs, for example [[\"data.priority\", null]].",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "placeholder",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Avoid: it disappears as soon as the user types, and is hard to read. Put guidance in subtitle instead.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "separator",
-     "values": [],
-     "default": false,
-     "type": "boolean",
-     "description": "When true, draw a separating line at the top of the element.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showUnder",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Shows this input under a choice of an Input.ChoiceSet before it in the same list of elements, while that choice is selected: under the radio or checkbox, or below a dropdown. Add showWhen only if there's another condition: both must be true.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "spacing",
-     "values": [
-      "none",
-      "small",
-      "default",
-      "medium",
-      "large",
-      "extraLarge",
-      "padding"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Controls the amount of spacing between this element and the preceding element.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "subtitle",
-     "values": [],
-     "default": null,
-     "type": "string or array",
-     "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "tag",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", for the tags in a TagGroup, and for the tags of a List, FactSet, MarkupTable, CardList and Collapsible.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "title",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Label shown above or on the element. On actions it's the button text.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "tooltip",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "validation",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "width",
-     "values": [
-      "postcode",
-      "10",
-      "20",
-      "full"
-     ],
-     "default": "full",
-     "type": "string",
-     "description": "How wide the input box is. Match it to the answer: postcode for a postcode, 10 or 20 for about that many characters, full for the width of the card.",
-     "status": "works",
-     "adaptiveCards": false
-    }
-   ]
-  },
-  "Input.Name": {
-   "group": "Inputs",
-   "origin": "Cardscript",
-   "inSchema": true,
-   "hasBuilder": true,
-   "description": "Lets a user enter a name.",
-   "attributes": [
-    {
-     "name": "editor",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Use a rich text editor.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "fillMask",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Show the mask characters before typing.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "icon",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "id",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Unique id. For inputs it's the data property the value is saved to.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "isMultiline",
-     "values": [],
-     "default": null,
-     "type": "boolean",
-     "description": "Multi-line text area.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "mask",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Input mask, for example ##-##-##.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "onChangeResetDataPaths",
-     "values": [],
-     "default": null,
-     "type": "array",
-     "description": "Data to reset when this value changes, as [path, value] pairs, for example [[\"data.priority\", null]].",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "placeholder",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Avoid: it disappears as soon as the user types, and is hard to read. Put guidance in subtitle instead.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "separator",
-     "values": [],
-     "default": false,
-     "type": "boolean",
-     "description": "When true, draw a separating line at the top of the element.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showUnder",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Shows this input under a choice of an Input.ChoiceSet before it in the same list of elements, while that choice is selected: under the radio or checkbox, or below a dropdown. Add showWhen only if there's another condition: both must be true.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "showWhen",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "spacing",
-     "values": [
-      "none",
-      "small",
-      "default",
-      "medium",
-      "large",
-      "extraLarge",
-      "padding"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Controls the amount of spacing between this element and the preceding element.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "subtitle",
-     "values": [],
-     "default": null,
-     "type": "string or array",
-     "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "tag",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", for the tags in a TagGroup, and for the tags of a List, FactSet, MarkupTable, CardList and Collapsible.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "title",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Label shown above or on the element. On actions it's the button text.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "tooltip",
-     "values": [],
-     "default": null,
-     "type": "string",
-     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "validation",
-     "values": [],
-     "default": null,
-     "type": "object",
-     "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "width",
-     "values": [
-      "postcode",
-      "10",
-      "20",
-      "full"
-     ],
-     "default": "full",
-     "type": "string",
-     "description": "How wide the input box is. Match it to the answer: postcode for a postcode, 10 or 20 for about that many characters, full for the width of the card.",
-     "status": "works",
-     "adaptiveCards": false
     }
    ]
   },
@@ -10549,9 +9993,9 @@
     "reason": "Put the columns in a Container with a colour."
    },
    "Input.Text.style": {
-    "decision": "covered",
-    "by": "Input.Email and Input.TelephoneNumber",
-    "reason": "Separate inputs for email and telephone. URL and password inputs are not needed."
+    "decision": "add",
+    "story": 34883,
+    "reason": "text, tel or email: sets the keyboard and the format check. Replaces Input.Email and Input.TelephoneNumber. URL and password inputs are not needed."
    },
    "Input.Time.min": {
     "decision": "add",
