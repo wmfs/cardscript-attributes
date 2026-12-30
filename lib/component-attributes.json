@@ -1778,6 +1778,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "keepWhenHidden",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Keeps the answer when the input is hidden. Without it, an answer the user hides goes back to its default on submit. On a container, it keeps the answers that were showing in it when the container is hidden.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "padding",
      "values": [
       "none"
@@ -2001,6 +2010,15 @@
      "adaptiveCards": true
     },
     {
+     "name": "keepWhenHidden",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Keeps the answer when the input is hidden. Without it, an answer the user hides goes back to its default on submit. On a container, it keeps the answers that were showing in it when the container is hidden.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "separator",
      "values": [],
      "default": false,
@@ -2179,6 +2197,15 @@
      "description": "The card elements to include in the Column.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "keepWhenHidden",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Keeps the answer when the input is hidden. Without it, an answer the user hides goes back to its default on submit. On a container, it keeps the answers that were showing in it when the container is hidden.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "separator",
@@ -2363,6 +2390,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "keepWhenHidden",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Keeps the answer when the input is hidden. Without it, an answer the user hides goes back to its default on submit. On a container, it keeps the answers that were showing in it when the container is hidden.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "showWhen",
      "values": [],
      "default": null,
@@ -2514,6 +2550,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "keepWhenHidden",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Keeps the answer when the input is hidden. Without it, an answer the user hides goes back to its default on submit. On a container, it keeps the answers that were showing in it when the container is hidden.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "orientation",
      "values": [
       "vertical"
@@ -2601,6 +2646,15 @@
      "default": null,
      "type": "array",
      "description": "The card elements to include in the Tab.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "keepWhenHidden",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Keeps the answer when the input is hidden. Without it, an answer the user hides goes back to its default on submit. On a container, it keeps the answers that were showing in it when the container is hidden.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -5093,6 +5147,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "keepWhenHidden",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Keeps the answer when the input is hidden. Without it, an answer the user hides goes back to its default on submit. On a container, it keeps the answers that were showing in it when the container is hidden.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "labelFont",
      "values": [],
      "default": [
@@ -5683,6 +5746,15 @@
      "adaptiveCards": true
     },
     {
+     "name": "keepWhenHidden",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Keeps the answer when the input is hidden. Without it, an answer the user hides goes back to its default on submit. On a container, it keeps the answers that were showing in it when the container is hidden.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "mask",
      "values": [],
      "default": null,
@@ -5945,6 +6017,15 @@
      "adaptiveCards": true
     },
     {
+     "name": "keepWhenHidden",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Keeps the answer when the input is hidden. Without it, an answer the user hides goes back to its default on submit. On a container, it keeps the answers that were showing in it when the container is hidden.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "max",
      "values": [],
      "default": null,
@@ -6179,6 +6260,15 @@
      "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "keepWhenHidden",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Keeps the answer when the input is hidden. Without it, an answer the user hides goes back to its default on submit. On a container, it keeps the answers that were showing in it when the container is hidden.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "max",
@@ -6418,6 +6508,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "keepWhenHidden",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Keeps the answer when the input is hidden. Without it, an answer the user hides goes back to its default on submit. On a container, it keeps the answers that were showing in it when the container is hidden.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "max",
      "values": [],
      "default": null,
@@ -6586,6 +6685,15 @@
      "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "keepWhenHidden",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Keeps the answer when the input is hidden. Without it, an answer the user hides goes back to its default on submit. On a container, it keeps the answers that were showing in it when the container is hidden.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "separator",
@@ -6795,6 +6903,15 @@
      "description": "Unique id. For inputs it's the data property the value is saved to.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "keepWhenHidden",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Keeps the answer when the input is hidden. Without it, an answer the user hides goes back to its default on submit. On a container, it keeps the answers that were showing in it when the container is hidden.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "separator",
@@ -7017,6 +7134,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "keepWhenHidden",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Keeps the answer when the input is hidden. Without it, an answer the user hides goes back to its default on submit. On a container, it keeps the answers that were showing in it when the container is hidden.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "max",
      "values": [],
      "default": 5,
@@ -7219,6 +7345,15 @@
      "default": null,
      "type": "boolean",
      "description": "Keep the choice colour when selected.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "keepWhenHidden",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Keeps the answer when the input is hidden. Without it, an answer the user hides goes back to its default on submit. On a container, it keeps the answers that were showing in it when the container is hidden.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -7507,6 +7642,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "keepWhenHidden",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Keeps the answer when the input is hidden. Without it, an answer the user hides goes back to its default on submit. On a container, it keeps the answers that were showing in it when the container is hidden.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "saveText",
      "values": [],
      "default": null,
@@ -7659,6 +7803,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "keepWhenHidden",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Keeps the answer when the input is hidden. Without it, an answer the user hides goes back to its default on submit. On a container, it keeps the answers that were showing in it when the container is hidden.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "maxFiles",
      "values": [],
      "default": null,
@@ -7789,6 +7942,15 @@
      "default": null,
      "type": "string",
      "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "keepWhenHidden",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Keeps the answer when the input is hidden. Without it, an answer the user hides goes back to its default on submit. On a container, it keeps the answers that were showing in it when the container is hidden.",
      "status": "works",
      "adaptiveCards": false
     },
