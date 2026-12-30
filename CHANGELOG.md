@@ -1,3 +1,52 @@
+## [1.15.0](https://github.com/wmfs/cardscript-attributes/compare/v1.14.0...v1.15.0) (2026-12-30)
+
+### New Feature(s) :rocket:
+
+* [sc-34906] Input.ChoiceSet: fieldset, choice hints, 'None of these', conditional reveal and touch targets ([#15](https://github.com/wmfs/cardscript-attributes/issues/15)) ([43a7bb8](https://github.com/wmfs/cardscript-attributes/commit/43a7bb8739f4c0a1a37edec25fa46afebf4ce50e))
+
+## [1.14.0](https://github.com/wmfs/cardscript-attributes/compare/v1.13.0...v1.14.0) (2026-12-23)
+
+### Build system dependencies :hammer:
+
+* **deps:** update cardscript-schema and cardscript-to-quasar, regenerate attribute reference ([c71a0a0](https://github.com/wmfs/cardscript-attributes/commit/c71a0a02bf755b33498c9eb14e7f8e225efd2c5e))
+
+## [1.13.0](https://github.com/wmfs/cardscript-attributes/compare/v1.12.0...v1.13.0) (2026-12-22)
+
+### New Feature(s) :rocket:
+
+* [sc-35263] Examples from the new gallery ([#14](https://github.com/wmfs/cardscript-attributes/issues/14)) ([74a80c6](https://github.com/wmfs/cardscript-attributes/commit/74a80c68192458d9dfa79f9a28298a76e6bc5590))
+
+## [1.12.0](https://github.com/wmfs/cardscript-attributes/compare/v1.11.0...v1.12.0) (2026-12-22)
+
+### New Feature(s) :rocket:
+
+* [sc-35263] Retire Input.ApiLookup: move cards to independent inputs and Action.ApiLookup ([#13](https://github.com/wmfs/cardscript-attributes/issues/13)) ([943cd51](https://github.com/wmfs/cardscript-attributes/commit/943cd51fb35170c93386eb70e446918dba2a0635))
+
+## [1.11.0](https://github.com/wmfs/cardscript-attributes/compare/v1.10.0...v1.11.0) (2026-12-21)
+
+### New Feature(s) :rocket:
+
+* [sc-35436] Reference lists tags, not badge; badgeColor removed ([#12](https://github.com/wmfs/cardscript-attributes/issues/12)) ([f7f47fe](https://github.com/wmfs/cardscript-attributes/commit/f7f47fe9e53078e3aaab05e6936ce9012a1d0f86))
+
+## [1.10.0](https://github.com/wmfs/cardscript-attributes/compare/v1.9.0...v1.10.0) (2026-12-21)
+
+### New Feature(s) :rocket:
+
+* [sc-35116] Tag: merge Chip and List/FactSet/MarkupTable badges into one Tag element ([#11](https://github.com/wmfs/cardscript-attributes/issues/11)) ([a2d6b3b](https://github.com/wmfs/cardscript-attributes/commit/a2d6b3b1264fdf852488965efe5217df798aebd6))
+
+## [1.9.0](https://github.com/wmfs/cardscript-attributes/compare/v1.8.0...v1.9.0) (2026-12-21)
+
+### New Feature(s) :rocket:
+
+* [sc-34765] Chip → Tag and TagGroup, and Icon size and altText ([#9](https://github.com/wmfs/cardscript-attributes/issues/9)) ([28c62da](https://github.com/wmfs/cardscript-attributes/commit/28c62dae2d982935056d08912e757289d4ef803a))
+
+## [1.8.0](https://github.com/wmfs/cardscript-attributes/compare/v1.7.1...v1.8.0) (2026-12-21)
+
+### Build system dependencies :hammer:
+
+* [sc-34933] regenerate the reference against cardscript-schema 1.51.0 and cardscript-to-quasar 1.288.0 ([cec22b8](https://github.com/wmfs/cardscript-attributes/commit/cec22b86d106039eb5a103657cb235f796796ef4))
+* **deps:** update [@wmfs](https://github.com/wmfs) deps ([5de0ae6](https://github.com/wmfs/cardscript-attributes/commit/5de0ae6b051259fffdf485e78dd98ee416b1ce32))
+
 ## [1.7.1](https://github.com/wmfs/cardscript-attributes/compare/v1.7.0...v1.7.1) (2026-12-18)
 
 ### Bug Fix(es) :bug:
