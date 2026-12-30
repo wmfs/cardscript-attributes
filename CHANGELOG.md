@@ -1,3 +1,9 @@
+## [1.15.0](https://github.com/wmfs/cardscript-attributes/compare/v1.14.0...v1.15.0) (2026-12-30)
+
+### New Feature(s) :rocket:
+
+* [sc-34906] Input.ChoiceSet: fieldset, choice hints, 'None of these', conditional reveal and touch targets ([#15](https://github.com/wmfs/cardscript-attributes/issues/15)) ([43a7bb8](https://github.com/wmfs/cardscript-attributes/commit/43a7bb8739f4c0a1a37edec25fa46afebf4ce50e))
+
 ## [1.14.0](https://github.com/wmfs/cardscript-attributes/compare/v1.13.0...v1.14.0) (2026-12-23)
 
 ### Build system dependencies :hammer:
