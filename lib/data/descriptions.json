@@ -37,7 +37,7 @@
 "headerColor": {"d": "Colour of the header row.", "t": "string"},
 "hideBottom": {"d": "Hide the table footer (paging).", "t": "boolean"},
 "hideHeader": {"d": "Hide the header row.", "t": "boolean"},
-"hideSelectAllPrompt": {"d": "Hide the 'Select all' option.", "t": "boolean"},
+"hideSelectAllPrompt": {"d": "Hide the \"Select all that apply.\" hint on a multi-select.", "t": "boolean"},
 "horizontalAlignment": {"d": "left, center or right.", "t": "string"},
 "icon": {"d": "Material icon name.", "t": "string"},
 "id": {"d": "Unique id. For inputs it's the data property the value is saved to.", "t": "string"},

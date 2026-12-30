@@ -5255,6 +5255,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "showUnder",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Shows this input under a choice of an Input.ChoiceSet before it in the same list of elements, while that choice is selected: under the radio or checkbox, or below a dropdown. Add showWhen only if there's another condition: both must be true.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "showWhen",
      "values": [],
      "default": null,
@@ -5710,6 +5719,15 @@
      "adaptiveCards": true
     },
     {
+     "name": "showUnder",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Shows this input under a choice of an Input.ChoiceSet before it in the same list of elements, while that choice is selected: under the radio or checkbox, or below a dropdown. Add showWhen only if there's another condition: both must be true.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "showWhen",
      "values": [],
      "default": null,
@@ -5964,6 +5982,15 @@
      "adaptiveCards": true
     },
     {
+     "name": "showUnder",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Shows this input under a choice of an Input.ChoiceSet before it in the same list of elements, while that choice is selected: under the radio or checkbox, or below a dropdown. Add showWhen only if there's another condition: both must be true.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "showWhen",
      "values": [],
      "default": null,
@@ -6200,6 +6227,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "showUnder",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Shows this input under a choice of an Input.ChoiceSet before it in the same list of elements, while that choice is selected: under the radio or checkbox, or below a dropdown. Add showWhen only if there's another condition: both must be true.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "showWhen",
      "values": [],
      "default": null,
@@ -6387,6 +6423,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "showUnder",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Shows this input under a choice of an Input.ChoiceSet before it in the same list of elements, while that choice is selected: under the radio or checkbox, or below a dropdown. Add showWhen only if there's another condition: both must be true.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "showWhen",
      "values": [],
      "default": null,
@@ -6562,6 +6607,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "showUnder",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Shows this input under a choice of an Input.ChoiceSet before it in the same list of elements, while that choice is selected: under the radio or checkbox, or below a dropdown. Add showWhen only if there's another condition: both must be true.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "showWhen",
      "values": [],
      "default": null,
@@ -6726,6 +6780,15 @@
      "description": "When true, draw a separating line at the top of the element.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "showUnder",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Shows this input under a choice of an Input.ChoiceSet before it in the same list of elements, while that choice is selected: under the radio or checkbox, or below a dropdown. Add showWhen only if there's another condition: both must be true.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "showWhen",
@@ -6956,6 +7019,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "showUnder",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Shows this input under a choice of an Input.ChoiceSet before it in the same list of elements, while that choice is selected: under the radio or checkbox, or below a dropdown. Add showWhen only if there's another condition: both must be true.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "showWhen",
      "values": [],
      "default": null,
@@ -7079,6 +7151,15 @@
      "description": "When true, draw a separating line at the top of the element.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "showUnder",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Shows this input under a choice of an Input.ChoiceSet before it in the same list of elements, while that choice is selected: under the radio or checkbox, or below a dropdown. Add showWhen only if there's another condition: both must be true.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "showWhen",
@@ -7279,6 +7360,15 @@
      "description": "When true, draw a separating line at the top of the element.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "showUnder",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Shows this input under a choice of an Input.ChoiceSet before it in the same list of elements, while that choice is selected: under the radio or checkbox, or below a dropdown. Add showWhen only if there's another condition: both must be true.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "showWhen",
@@ -7510,6 +7600,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "showUnder",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Shows this input under a choice of an Input.ChoiceSet before it in the same list of elements, while that choice is selected: under the radio or checkbox, or below a dropdown. Add showWhen only if there's another condition: both must be true.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "showWhen",
      "values": [],
      "default": null,
@@ -7639,7 +7738,7 @@
      "values": [],
      "default": null,
      "type": "boolean",
-     "description": "Hide the 'Select all' option.",
+     "description": "Hide the \"Select all that apply.\" hint on a multi-select.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -7680,6 +7779,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "noneOption",
+     "values": [],
+     "default": false,
+     "type": "object",
+     "description": "Adds a \"None of these\" option to the end of a multi-select. Selecting it clears the other choices, and selecting another choice clears it. true for the default text, or an object to change it.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "onChangeResetDataPaths",
      "values": [],
      "default": null,
@@ -7705,6 +7813,15 @@
      "description": "When true, draw a separating line at the top of the element.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "showUnder",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Shows this input under a choice of an Input.ChoiceSet before it in the same list of elements, while that choice is selected: under the radio or checkbox, or below a dropdown. Add showWhen only if there's another condition: both must be true.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "showWhen",
@@ -7793,8 +7910,8 @@
      "name": "value",
      "values": [],
      "default": null,
-     "type": "string",
-     "description": "The initial choice (or set of choices) that should be selected. For multi-select, specify a comma-separated string of values.",
+     "type": "string or number or boolean or null or array",
+     "description": "The choice selected at the start. For multi-select, a list of values or a comma-separated string.",
      "status": "works",
      "adaptiveCards": true
     },
@@ -7960,6 +8077,15 @@
      "default": false,
      "type": "boolean",
      "description": "When true, draw a separating line at the top of the element.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showUnder",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Shows this input under a choice of an Input.ChoiceSet before it in the same list of elements, while that choice is selected: under the radio or checkbox, or below a dropdown. Add showWhen only if there's another condition: both must be true.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -8134,6 +8260,15 @@
      "adaptiveCards": false
     },
     {
+     "name": "showUnder",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Shows this input under a choice of an Input.ChoiceSet before it in the same list of elements, while that choice is selected: under the radio or checkbox, or below a dropdown. Add showWhen only if there's another condition: both must be true.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "showWhen",
      "values": [],
      "default": null,
@@ -8210,6 +8345,15 @@
      "default": null,
      "type": "string",
      "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showUnder",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Shows this input under a choice of an Input.ChoiceSet before it in the same list of elements, while that choice is selected: under the radio or checkbox, or below a dropdown. Add showWhen only if there's another condition: both must be true.",
      "status": "works",
      "adaptiveCards": false
     },
