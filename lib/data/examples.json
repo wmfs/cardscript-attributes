@@ -3043,7 +3043,7 @@
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 12 of the 14 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 12 of the 15 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -3058,7 +3058,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Container",
-          "subtitle": "14 working, 9 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "15 working, 9 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -3221,7 +3221,7 @@
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 10 of the 12 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 10 of the 14 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -3236,7 +3236,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: ColumnSet",
-          "subtitle": "5 working, 9 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "6 working, 9 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -3286,7 +3286,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Column",
-          "subtitle": "7 working, 8 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "8 working, 8 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -3415,7 +3415,7 @@
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 10 of the 10 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 10 of the 11 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -3430,7 +3430,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Collapsible",
-          "subtitle": "10 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "11 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -4235,7 +4235,7 @@
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 13 of the 15 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 13 of the 17 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -4250,7 +4250,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: TabSet",
-          "subtitle": "9 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "10 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -4300,7 +4300,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Tab",
-          "subtitle": "6 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "7 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -7558,7 +7558,7 @@
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 11 of the 40 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 11 of the 41 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -7573,7 +7573,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Input.Map",
-          "subtitle": "40 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "41 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -8031,7 +8031,7 @@
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 20 of the 22 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 20 of the 23 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -8046,7 +8046,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Input.Text",
-          "subtitle": "22 working, 5 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "23 working, 5 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -8129,7 +8129,7 @@
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 11 of the 18 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 11 of the 19 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -8144,7 +8144,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Input.Number",
-          "subtitle": "18 working, 4 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "19 working, 4 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -8196,7 +8196,7 @@
       },
       {
        "type": "Collapsible",
-       "title": "Input.Date, Input.DateTime and Input.Time",
+       "title": "Input.Date, Input.DateTime, Input.Time and Input.DateRange",
        "subtitle": "Dates and times",
        "card": {
         "type": "AdaptiveCard",
@@ -8204,20 +8204,52 @@
          {
           "id": "galleryDate",
           "type": "Input.Date",
-          "title": "Date (min today)",
+          "title": "Date",
+          "subtitle": "Today or later: min $TODAY",
           "min": "$TODAY",
           "clearable": true
+         },
+         {
+          "id": "galleryDateBoxes",
+          "type": "Input.Date",
+          "style": "boxes",
+          "title": "Date of birth",
+          "subtitle": "For example, 27 3 1985. Style boxes, max $TODAY",
+          "max": "$TODAY"
          },
          {
           "id": "galleryDateTime",
           "type": "Input.DateTime",
           "title": "Date and time",
+          "subtitle": "Up to this minute: max $NOW",
+          "max": "$NOW",
           "withSeconds": false
+         },
+         {
+          "id": "galleryDateTimeTo",
+          "type": "Input.DateTime",
+          "title": "Date and time to",
+          "subtitle": "The same as or after the one above: min $.galleryDateTime",
+          "min": "$.galleryDateTime"
          },
          {
           "id": "galleryTime",
           "type": "Input.Time",
-          "title": "Time"
+          "title": "Time",
+          "subtitle": "From 09:00 to 17:00",
+          "min": "09:00",
+          "max": "17:00"
+         },
+         {
+          "id": "galleryDateRange",
+          "type": "Input.DateRange",
+          "title": "Date range",
+          "subtitle": "Up to today, 90 days at most. Leave one end empty for an open range",
+          "startId": "galleryRangeStart",
+          "endId": "galleryRangeEnd",
+          "max": "$TODAY",
+          "maxDays": 90,
+          "clearable": true
          },
          {
           "type": "Container",
@@ -8232,13 +8264,13 @@
            },
            {
             "type": "TextBlock",
-            "text": "<b>theme</b>: every value",
+            "text": "<b>autocomplete</b>: every value",
             "size": "small",
             "spacing": "medium"
            },
            {
             "type": "TextBlock",
-            "text": "theme: GDS",
+            "text": "autocomplete: bday",
             "size": "small",
             "isSubtle": true,
             "spacing": "small"
@@ -8247,7 +8279,39 @@
             "type": "Input.Date",
             "id": "gvDate101",
             "title": "Date",
-            "theme": "GDS"
+            "autocomplete": "bday"
+           },
+           {
+            "type": "TextBlock",
+            "text": "<b>style</b>: every value",
+            "size": "small",
+            "spacing": "medium"
+           },
+           {
+            "type": "TextBlock",
+            "text": "style: picker",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Input.Date",
+            "id": "gvDate102",
+            "title": "Date",
+            "style": "picker"
+           },
+           {
+            "type": "TextBlock",
+            "text": "style: boxes",
+            "size": "small",
+            "isSubtle": true,
+            "spacing": "small"
+           },
+           {
+            "type": "Input.Date",
+            "id": "gvDate103",
+            "title": "Date",
+            "style": "boxes"
            }
           ]
          },
@@ -8258,13 +8322,13 @@
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 19 of the 46 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 39 of the 75 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
            {
             "type": "TextBlock",
-            "text": "<b>How to extend or improve:</b> Pop-up pickers only: add the GOV.UK three-box day/month/year option for known dates (dates of birth, audit dates) and typed entry.",
+            "text": "<b>How to extend or improve:</b> Type a date or choose it. Use style boxes for dates people know or copy, such as a date of birth, and picker for recent and future dates. min and max are checked in the picker, when typed and on submit. Use Input.DateRange for a period, instead of two dates.",
             "size": "small",
             "spacing": "small"
            }
@@ -8273,19 +8337,19 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Input.Date",
-          "subtitle": "18 working, 5 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "20 working, 6 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
             {
              "type": "TextBlock",
-             "text": "Lets a user choose a date.",
+             "text": "Lets a user type or choose a date.",
              "size": "small",
              "isSubtle": true,
              "spacing": "none"
             },
             {
-             "id": "gvAttrs102",
+             "id": "gvAttrs104",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_Date",
              "wrapCells": true,
@@ -8323,19 +8387,19 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Input.DateTime",
-          "subtitle": "16 working, 1 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "20 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
             {
              "type": "TextBlock",
-             "text": "Lets a user enter a telephone number.",
+             "text": "Lets a user type or choose a date and time.",
              "size": "small",
              "isSubtle": true,
              "spacing": "none"
             },
             {
-             "id": "gvAttrs103",
+             "id": "gvAttrs105",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_DateTime",
              "wrapCells": true,
@@ -8373,21 +8437,71 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Input.Time",
-          "subtitle": "12 working, 7 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "17 working, 5 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
             {
              "type": "TextBlock",
-             "text": "Lets a user select a time.",
+             "text": "Lets a user type or choose a time.",
              "size": "small",
              "isSubtle": true,
              "spacing": "none"
             },
             {
-             "id": "gvAttrs104",
+             "id": "gvAttrs106",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_Time",
+             "wrapCells": true,
+             "bordered": true,
+             "columns": [
+              {
+               "title": "Attribute",
+               "value": "<code>{{ item.name }}</code>"
+              },
+              {
+               "title": "Allowed values",
+               "value": "{{ item.valuesText }}"
+              },
+              {
+               "title": "Default",
+               "value": "{{ item.defaultText }}"
+              },
+              {
+               "title": "Status",
+               "value": "{{ item.statusText }}"
+              },
+              {
+               "title": "In gallery",
+               "value": "{{ item.shownText }}"
+              },
+              {
+               "title": "What it does",
+               "value": "{{ item.description }}"
+              }
+             ]
+            }
+           ]
+          }
+         },
+         {
+          "type": "Collapsible",
+          "title": "All attributes: Input.DateRange",
+          "subtitle": "18 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "card": {
+           "type": "AdaptiveCard",
+           "body": [
+            {
+             "type": "TextBlock",
+             "text": "Lets a user type or choose a start date, an end date or both, in one field. For filters and periods. Each end is saved as its own answer.",
+             "size": "small",
+             "isSubtle": true,
+             "spacing": "none"
+            },
+            {
+             "id": "gvAttrs107",
+             "type": "MarkupTable",
+             "arrayPath": "data.attributes.Input_DateRange",
              "wrapCells": true,
              "bordered": true,
              "columns": [
@@ -8471,7 +8585,7 @@
            },
            {
             "type": "Input.Toggle",
-            "id": "gvToggle105",
+            "id": "gvToggle108",
             "title": "Toggle",
             "style": "button"
            },
@@ -8484,7 +8598,7 @@
            },
            {
             "type": "Input.Toggle",
-            "id": "gvToggle106",
+            "id": "gvToggle109",
             "title": "Toggle",
             "style": "checkbox"
            }
@@ -8497,7 +8611,7 @@
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 16 of the 24 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 16 of the 26 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -8512,7 +8626,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Input.Toggle",
-          "subtitle": "10 working, 8 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "11 working, 8 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -8524,7 +8638,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs107",
+             "id": "gvAttrs110",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_Toggle",
              "wrapCells": true,
@@ -8562,7 +8676,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Input.Slider",
-          "subtitle": "14 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "15 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -8574,7 +8688,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs108",
+             "id": "gvAttrs111",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_Slider",
              "wrapCells": true,
@@ -8805,7 +8919,7 @@
            },
            {
             "type": "Input.ChoiceSet",
-            "id": "gvChoice109",
+            "id": "gvChoice112",
             "title": "Choice",
             "choices": [
              {
@@ -8828,7 +8942,7 @@
            },
            {
             "type": "Input.ChoiceSet",
-            "id": "gvChoice110",
+            "id": "gvChoice113",
             "title": "Choice",
             "choices": [
              {
@@ -8851,7 +8965,7 @@
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 15 of the 23 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 15 of the 24 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -8866,7 +8980,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Input.ChoiceSet",
-          "subtitle": "23 working, 7 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
+          "subtitle": "24 working, 7 schema-only, unbuilt or Adaptive Cards only. Origin: Adaptive Cards",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -8878,7 +8992,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs111",
+             "id": "gvAttrs114",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_ChoiceSet",
              "wrapCells": true,
@@ -8939,7 +9053,7 @@
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 9 of the 14 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 9 of the 15 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -8954,7 +9068,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Input.Signature",
-          "subtitle": "14 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "15 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -8966,7 +9080,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs112",
+             "id": "gvAttrs115",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_Signature",
              "wrapCells": true,
@@ -9031,7 +9145,7 @@
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 9 of the 18 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 9 of the 19 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -9046,7 +9160,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Input.FileUpload",
-          "subtitle": "18 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "19 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -9058,7 +9172,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs113",
+             "id": "gvAttrs116",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_FileUpload",
              "wrapCells": true,
@@ -9141,7 +9255,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs114",
+             "id": "gvAttrs117",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_Address",
              "wrapCells": true,
@@ -9197,7 +9311,7 @@
           "items": [
            {
             "type": "TextBlock",
-            "text": "<b>Coverage:</b> the demos above use 2 of the 4 working attributes. The tables below list every attribute, its allowed values and whether it works.",
+            "text": "<b>Coverage:</b> the demos above use 2 of the 5 working attributes. The tables below list every attribute, its allowed values and whether it works.",
             "size": "small",
             "spacing": "none"
            },
@@ -9212,7 +9326,7 @@
          {
           "type": "Collapsible",
           "title": "All attributes: Input.Chat",
-          "subtitle": "4 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
+          "subtitle": "5 working, 0 schema-only, unbuilt or Adaptive Cards only. Origin: Cardscript",
           "card": {
            "type": "AdaptiveCard",
            "body": [
@@ -9224,7 +9338,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs115",
+             "id": "gvAttrs118",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Input_Chat",
              "wrapCells": true,
@@ -9517,7 +9631,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs116",
+             "id": "gvAttrs119",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Action_Execute",
              "wrapCells": true,
@@ -10211,7 +10325,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs117",
+             "id": "gvAttrs120",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.ActionSet",
              "wrapCells": true,
@@ -10261,7 +10375,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs118",
+             "id": "gvAttrs121",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Action_Submit",
              "wrapCells": true,
@@ -10311,7 +10425,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs119",
+             "id": "gvAttrs122",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Action_Cancel",
              "wrapCells": true,
@@ -10361,7 +10475,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs120",
+             "id": "gvAttrs123",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Action_PushCard",
              "wrapCells": true,
@@ -10411,7 +10525,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs121",
+             "id": "gvAttrs124",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Action_ReplaceCard",
              "wrapCells": true,
@@ -10461,7 +10575,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs122",
+             "id": "gvAttrs125",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Action_OpenUrl",
              "wrapCells": true,
@@ -10511,7 +10625,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs123",
+             "id": "gvAttrs126",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Action_CopyToClipboard",
              "wrapCells": true,
@@ -10561,7 +10675,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs124",
+             "id": "gvAttrs127",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Action_Execute",
              "wrapCells": true,
@@ -10611,7 +10725,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs125",
+             "id": "gvAttrs128",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Action_PrintCard",
              "wrapCells": true,
@@ -10661,7 +10775,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs126",
+             "id": "gvAttrs129",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Action_NextTab",
              "wrapCells": true,
@@ -10711,7 +10825,7 @@
              "spacing": "none"
             },
             {
-             "id": "gvAttrs127",
+             "id": "gvAttrs130",
              "type": "MarkupTable",
              "arrayPath": "data.attributes.Action_PreviousTab",
              "wrapCells": true,
@@ -10787,7 +10901,7 @@
           "spacing": "none"
          },
          {
-          "id": "gvAttrs128",
+          "id": "gvAttrs131",
           "type": "MarkupTable",
           "arrayPath": "data.attributes.RichTextBlock",
           "wrapCells": true,
@@ -10843,7 +10957,7 @@
           "spacing": "none"
          },
          {
-          "id": "gvAttrs129",
+          "id": "gvAttrs132",
           "type": "MarkupTable",
           "arrayPath": "data.attributes.Action_ShowCard",
           "wrapCells": true,
@@ -10899,7 +11013,7 @@
           "spacing": "none"
          },
          {
-          "id": "gvAttrs130",
+          "id": "gvAttrs133",
           "type": "MarkupTable",
           "arrayPath": "data.attributes.Action_ToggleVisibility",
           "wrapCells": true,
@@ -10961,7 +11075,7 @@
           "spacing": "none"
          },
          {
-          "id": "gvAttrs131",
+          "id": "gvAttrs134",
           "type": "MarkupTable",
           "arrayPath": "data.attributes.AdaptiveCard",
           "wrapCells": true,

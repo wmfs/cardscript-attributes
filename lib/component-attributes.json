@@ -6232,14 +6232,25 @@
    "origin": "Adaptive Cards",
    "inSchema": true,
    "hasBuilder": true,
-   "description": "Lets a user choose a date.",
+   "description": "Lets a user type or choose a date.",
    "attributes": [
+    {
+     "name": "autocomplete",
+     "values": [
+      "bday"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Lets the browser fill in the date of birth of the person using the form. Never for someone else's (a contact, the person being referred). Only with style boxes.",
+     "status": "works",
+     "adaptiveCards": false
+    },
     {
      "name": "clearable",
      "values": [],
-     "default": null,
+     "default": false,
      "type": "boolean",
-     "description": "Whether the user can clear the data.",
+     "description": "Whether to show a button that clears the answer.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6275,16 +6286,16 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "Hint of maximum value expressed in ISO-8601 format (may be ignored by some clients).",
+     "description": "Latest date allowed: $TODAY, a date (2026-01-31), or a $. path to another answer or a date in the card's data (no limit while it's empty). Checked in the picker, when typed and on submit.",
      "status": "works",
      "adaptiveCards": true
     },
     {
      "name": "min",
      "values": [],
-     "default": "1900/01/01",
+     "default": null,
      "type": "string",
-     "description": "Hint of minimum value expressed in ISO-8601 format (may be ignored by some clients).",
+     "description": "Earliest date allowed: $TODAY, a date (2026-01-31), or a $. path to another answer or a date in the card's data (no limit while it's empty). Checked in the picker, when typed and on submit.",
      "status": "works",
      "adaptiveCards": true
     },
@@ -6351,6 +6362,18 @@
      "adaptiveCards": true
     },
     {
+     "name": "style",
+     "values": [
+      "picker",
+      "boxes"
+     ],
+     "default": "picker",
+     "type": "string",
+     "description": "How a date is entered. picker: one box to type in, with a calendar button. For recent and future dates, where the day of the week helps. boxes: a box each for day, month and year, with no calendar (GOV.UK date input). For dates people know or copy, e.g. a date of birth.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "subtitle",
      "values": [],
      "default": null,
@@ -6365,17 +6388,6 @@
      "default": null,
      "type": "object",
      "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", for the tags in a TagGroup, and for the tags of a List, FactSet, MarkupTable, CardList and Collapsible.",
-     "status": "works",
-     "adaptiveCards": false
-    },
-    {
-     "name": "theme",
-     "values": [
-      "GDS"
-     ],
-     "default": null,
-     "type": "string",
-     "description": "Picker colour theme.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6411,9 +6423,20 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "The initial value for this field expressed in ISO-8601 format.",
+     "description": "The starting value: a date (2026-01-31), or $TODAY.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "theme",
+     "values": [
+      "GDS"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Replaced by style boxes, and ignored. To be removed once cards have moved.",
+     "status": "schemaOnly",
+     "adaptiveCards": false
     },
     {
      "name": "fallback",
@@ -6487,8 +6510,17 @@
    "origin": "Cardscript",
    "inSchema": true,
    "hasBuilder": true,
-   "description": "Lets a user enter a telephone number.",
+   "description": "Lets a user type or choose a date and time.",
    "attributes": [
+    {
+     "name": "clearable",
+     "values": [],
+     "default": false,
+     "type": "boolean",
+     "description": "Whether to show a button that clears the answer.",
+     "status": "works",
+     "adaptiveCards": false
+    },
     {
      "name": "icon",
      "values": [],
@@ -6520,8 +6552,8 @@
      "name": "max",
      "values": [],
      "default": null,
-     "type": "number or string",
-     "description": "Highest value allowed. For dates, a date or $TODAY.",
+     "type": "string",
+     "description": "Latest date and time allowed: $NOW (this minute), $TODAY (any time today), a date, a date and time (2026-01-31T09:00:00), or a $. path to another answer or a date in the card's data (no limit while it's empty). Checked in the picker, when typed and on submit.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6529,8 +6561,8 @@
      "name": "min",
      "values": [],
      "default": null,
-     "type": "number or string",
-     "description": "Lowest value allowed. For dates, a date or $TODAY.",
+     "type": "string",
+     "description": "Earliest date and time allowed: $NOW (this minute), $TODAY (any time today), a date, a date and time (2026-01-31T09:00:00), or a $. path to another answer or a date in the card's data (no limit while it's empty). Checked in the picker, when typed and on submit.",
      "status": "works",
      "adaptiveCards": false
     },
@@ -6597,6 +6629,18 @@
      "adaptiveCards": false
     },
     {
+     "name": "style",
+     "values": [
+      "picker",
+      "boxes"
+     ],
+     "default": "picker",
+     "type": "string",
+     "description": "How a date is entered. picker: one box to type in, with a calendar button. For recent and future dates, where the day of the week helps. boxes: a box each for day, month and year, with no calendar (GOV.UK date input). For dates people know or copy, e.g. a date of birth.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
      "name": "subtitle",
      "values": [],
      "default": null,
@@ -6642,21 +6686,21 @@
      "adaptiveCards": false
     },
     {
-     "name": "withSeconds",
+     "name": "value",
      "values": [],
-     "default": false,
-     "type": "boolean",
-     "description": "Whether to display and allow the user to enter seconds",
+     "default": null,
+     "type": "string",
+     "description": "The starting value: a date and time (2026-01-31T09:00:00), or $TODAY for the date and time the card is opened.",
      "status": "works",
      "adaptiveCards": false
     },
     {
-     "name": "clearable",
+     "name": "withSeconds",
      "values": [],
-     "default": null,
+     "default": false,
      "type": "boolean",
-     "description": "Show a button to clear the value.",
-     "status": "notImplemented",
+     "description": "Whether to show seconds and let the user enter them.",
+     "status": "works",
      "adaptiveCards": false
     }
    ]
@@ -6666,8 +6710,17 @@
    "origin": "Adaptive Cards",
    "inSchema": true,
    "hasBuilder": true,
-   "description": "Lets a user select a time.",
+   "description": "Lets a user type or choose a time.",
    "attributes": [
+    {
+     "name": "clearable",
+     "values": [],
+     "default": false,
+     "type": "boolean",
+     "description": "Whether to show a button that clears the answer.",
+     "status": "works",
+     "adaptiveCards": false
+    },
     {
      "name": "icon",
      "values": [],
@@ -6694,6 +6747,24 @@
      "description": "Keeps the answer when the input is hidden. Without it, an answer the user hides goes back to its default on submit. On a container, it keeps the answers that were showing in it when the container is hidden.",
      "status": "works",
      "adaptiveCards": false
+    },
+    {
+     "name": "max",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Latest time allowed: A time (09:00), $NOW (this minute), or a $. path to another answer (no limit while it's empty). Checked in the picker, when typed and on submit.",
+     "status": "works",
+     "adaptiveCards": true
+    },
+    {
+     "name": "min",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Earliest time allowed: A time (09:00), $NOW (this minute), or a $. path to another answer (no limit while it's empty). Checked in the picker, when typed and on submit.",
+     "status": "works",
+     "adaptiveCards": true
     },
     {
      "name": "separator",
@@ -6789,9 +6860,18 @@
      "values": [],
      "default": null,
      "type": "string",
-     "description": "The initial value for this field expressed in ISO-8601 format.",
+     "description": "The starting value, e.g. 09:00.",
      "status": "works",
      "adaptiveCards": true
+    },
+    {
+     "name": "withSeconds",
+     "values": [],
+     "default": false,
+     "type": "boolean",
+     "description": "Whether to show seconds and let the user enter them.",
+     "status": "works",
+     "adaptiveCards": false
     },
     {
      "name": "fallback",
@@ -6833,34 +6913,6 @@
      }
     },
     {
-     "name": "max",
-     "values": [],
-     "default": null,
-     "type": "",
-     "description": "Highest value.",
-     "status": "adaptiveCardsOnly",
-     "adaptiveCards": true,
-     "decision": {
-      "decision": "add",
-      "story": 24678,
-      "reason": "Latest time, including now. The builder has it commented out."
-     }
-    },
-    {
-     "name": "min",
-     "values": [],
-     "default": null,
-     "type": "",
-     "description": "Lowest value.",
-     "status": "adaptiveCardsOnly",
-     "adaptiveCards": true,
-     "decision": {
-      "decision": "add",
-      "story": 24678,
-      "reason": "Earliest time, including now. The builder has it commented out."
-     }
-    },
-    {
      "name": "placeholder",
      "values": [],
      "default": null,
@@ -6885,6 +6937,185 @@
       "decision": "notSupported",
       "reason": "One host, Tymly, so there are no host features to check for."
      }
+    }
+   ]
+  },
+  "Input.DateRange": {
+   "group": "Inputs",
+   "origin": "Cardscript",
+   "inSchema": true,
+   "hasBuilder": true,
+   "description": "Lets a user type or choose a start date, an end date or both, in one field. For filters and periods. Each end is saved as its own answer.",
+   "attributes": [
+    {
+     "name": "clearable",
+     "values": [],
+     "default": false,
+     "type": "boolean",
+     "description": "Whether to show a button that clears both dates.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "endId",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Where the end date is saved, e.g. endDate. The range includes the whole of this day. Not the id of another element.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "icon",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Material icon name, for example home. On actions it shows before the title; with no title the action is a round icon button.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "id",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Unique id. For inputs it's the data property the value is saved to.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "keepWhenHidden",
+     "values": [],
+     "default": null,
+     "type": "boolean",
+     "description": "Keeps the answer when the input is hidden. Without it, an answer the user hides goes back to its default on submit. On a container, it keeps the answers that were showing in it when the container is hidden.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "max",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Latest date allowed, for both ends: $TODAY, a date (2026-01-31), or a $. path to another answer or a date in the card's data (no limit while it's empty). Checked in the calendar, when typed and on submit.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "maxDays",
+     "values": [],
+     "default": null,
+     "type": "integer",
+     "description": "The most days the range can cover, counting both ends. No limit if left out. A range with one end left open isn't limited.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "min",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Earliest date allowed, for both ends: $TODAY, a date (2026-01-31), or a $. path to another answer or a date in the card's data (no limit while it's empty). Checked in the calendar, when typed and on submit.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "separator",
+     "values": [],
+     "default": false,
+     "type": "boolean",
+     "description": "When true, draw a separating line at the top of the element.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showUnder",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Shows this input under a choice of an Input.ChoiceSet before it in the same list of elements, while that choice is selected: under the radio or checkbox, or below a dropdown. Add showWhen only if there's another condition: both must be true.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "showWhen",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Expression; the element shows only when it's true, for example data.count > 0.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "spacing",
+     "values": [
+      "none",
+      "small",
+      "default",
+      "medium",
+      "large",
+      "extraLarge",
+      "padding"
+     ],
+     "default": null,
+     "type": "string",
+     "description": "Controls the amount of spacing between this element and the preceding element.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "startId",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Where the start date is saved, e.g. startDate. Not the id of another element.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "subtitle",
+     "values": [],
+     "default": null,
+     "type": "string or array",
+     "description": "Smaller text shown under the title. Collapsible also takes a list, one line each.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tag",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "A tag: the same attributes as a Tag, apart from type and spacing. Used for an input's tag beside its label, e.g. \"Missing risk factor\", for the tags in a TagGroup, and for the tags of a List, FactSet, MarkupTable, CardList and Collapsible.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "title",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Label shown above or on the element. On actions it's the button text.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "tooltip",
+     "values": [],
+     "default": null,
+     "type": "string",
+     "description": "Help text. Inputs show it on an info icon. Actions show it when the pointer is over the button, and an icon-only button uses it as its name.",
+     "status": "works",
+     "adaptiveCards": false
+    },
+    {
+     "name": "validation",
+     "values": [],
+     "default": null,
+     "type": "object",
+     "description": "Rules checked before the card can be submitted. Expressions use the card data, for example data.source === 'OTHER'.",
+     "status": "works",
+     "adaptiveCards": false
     }
    ]
   },
@@ -10158,16 +10389,6 @@
     "decision": "add",
     "story": 34883,
     "reason": "text, tel or email: sets the keyboard and the format check. Replaces Input.Email and Input.TelephoneNumber. URL and password inputs are not needed."
-   },
-   "Input.Time.min": {
-    "decision": "add",
-    "story": 24678,
-    "reason": "Earliest time, including now. The builder has it commented out."
-   },
-   "Input.Time.max": {
-    "decision": "add",
-    "story": 24678,
-    "reason": "Latest time, including now. The builder has it commented out."
    }
   }
  }
